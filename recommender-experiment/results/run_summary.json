@@ -1,0 +1,15 @@
+{
+  "best_model_by_ndcg": "User-KNN-k50",
+  "best_metrics": {
+    "Model": "User-KNN-k50",
+    "Precision@10": 0.024389216512215667,
+    "Recall@10": 0.2438921651221567,
+    "NDCG@10": 0.1589789988147034,
+    "Coverage": 0.7553763440860215,
+    "EvaluatedUsers": 4748,
+    "TrainSeconds": 0.0,
+    "RecommendSeconds": 6.585429299999987,
+    "Parameters": "{\"neighbors\": 50, \"similarity\": \"cosine\"}"
+  },
+  "total_runtime_seconds": 25.288430300000073
+}

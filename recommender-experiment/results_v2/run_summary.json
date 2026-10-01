@@ -1,0 +1,176 @@
+{
+  "config": {
+    "seed": 20250923,
+    "top_n": 10,
+    "min_user_interactions": 5,
+    "min_game_interactions": 5,
+    "max_eval_users": 5000,
+    "knn_values": [
+      20,
+      50,
+      100
+    ],
+    "als_factors": 64,
+    "als_regularization": 0.01,
+    "als_iterations": 20,
+    "bpr_factors": 64,
+    "bpr_regularization": 0.01,
+    "bpr_learning_rate": 0.01,
+    "bpr_iterations": 50,
+    "playtime_alphas": [
+      1.0,
+      5.0
+    ]
+  },
+  "execution_threads": 1,
+  "environment": {
+    "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "pandas": "3.0.6",
+    "numpy": "2.5.3"
+  },
+  "profile": {
+    "raw_reviews": 1048148,
+    "positive_review_rows_before_game_filter": 797570,
+    "positive_rows_missing_user_or_appid": 0,
+    "positive_review_rows_for_games": 658575,
+    "duplicate_positive_user_game_rows_removed": 6,
+    "positive_interactions_before_core_filter": 658569,
+    "positive_unique_users_before_core_filter": 475616,
+    "positive_unique_games_before_core_filter": 74188,
+    "positive_user_interactions_distribution": {
+      "mean": 1.3846653602906547,
+      "median": 1.0,
+      "p25": 1.0,
+      "p75": 1.0,
+      "max": 727
+    },
+    "positive_game_interactions_distribution": {
+      "mean": 8.87702862996711,
+      "median": 2.0,
+      "p25": 1.0,
+      "p75": 8.0,
+      "max": 100
+    },
+    "positive_rows_with_invalid_timestamp_before_game_filter": 0,
+    "positive_interactions_with_invalid_timestamp_for_games": 0,
+    "timestamp_column": "timestamp_created",
+    "timestamp_unit": "Unix seconds, UTC",
+    "timestamp_policy": "non-numeric, non-positive, or out-of-range timestamps are excluded from temporal data only",
+    "duplicate_timestamp_policy": "earliest valid positive review timestamp for a user/App ID pair",
+    "filtering": {
+      "method": "iterative user/game 5-core on deduplicated positive game reviews",
+      "min_user_interactions": 5,
+      "min_game_interactions": 5,
+      "random": {
+        "users": 2354,
+        "games": 3228,
+        "interactions": 35324,
+        "rounds": 12
+      },
+      "temporal": {
+        "users": 2354,
+        "games": 3228,
+        "interactions": 35324,
+        "rounds": 12
+      }
+    }
+  },
+  "splits": {
+    "random": {
+      "users": 2354,
+      "games_before_holdout": 3228,
+      "interactions": 35324,
+      "train_interactions": 32970,
+      "test_interactions": 2354,
+      "evaluation_users": 2354,
+      "train_catalog_games": 3228,
+      "held_out_games_unseen_by_any_training_user": 0,
+      "best_by_ndcg": "User-KNN-k20",
+      "holdout": "one seeded random interaction per user"
+    },
+    "temporal": {
+      "users": 2354,
+      "games_before_holdout": 3228,
+      "interactions": 35324,
+      "train_interactions": 32970,
+      "test_interactions": 2354,
+      "evaluation_users": 2354,
+      "train_catalog_games": 3220,
+      "held_out_games_unseen_by_any_training_user": 49,
+      "best_by_ndcg": "User-KNN-k50",
+      "holdout": "most recent positive review per user; App ID breaks timestamp ties"
+    }
+  },
+  "comparison_to_v1": {
+    "v1_available": true,
+    "v1_best_by_ndcg": "User-KNN-k50",
+    "models": {
+      "User-KNN-k20": {
+        "v1_recall": 0.2377843302443134,
+        "v1_ndcg": 0.1559966453995573,
+        "positive_random_recall": 0.3610875106202209,
+        "positive_random_ndcg": 0.23826956614076722,
+        "positive_temporal_recall": 0.23279524214103653,
+        "positive_temporal_ndcg": 0.13822626949648376
+      },
+      "User-KNN-k50": {
+        "v1_recall": 0.2438921651221567,
+        "v1_ndcg": 0.1589789988147034,
+        "positive_random_recall": 0.3564146134239592,
+        "positive_random_ndcg": 0.2333806686870711,
+        "positive_temporal_recall": 0.23916737468139337,
+        "positive_temporal_ndcg": 0.13898349447950237
+      },
+      "ALS-Playtime-alpha5": {
+        "v1_recall": 0.233150800336984,
+        "v1_ndcg": 0.140149392838532,
+        "positive_random_recall": 0.3695836873406967,
+        "positive_random_ndcg": 0.23098889306068446,
+        "positive_temporal_recall": 0.22897196261682243,
+        "positive_temporal_ndcg": 0.12496209557114678
+      },
+      "User-KNN-k100": {
+        "v1_recall": 0.237363100252738,
+        "v1_ndcg": 0.1536078595236779,
+        "positive_random_recall": 0.3470688190314358,
+        "positive_random_ndcg": 0.2296903510273227,
+        "positive_temporal_recall": 0.23491928632115547,
+        "positive_temporal_ndcg": 0.1365655441839025
+      },
+      "ALS-Playtime-alpha1": {
+        "v1_recall": 0.2146166807076663,
+        "v1_ndcg": 0.1274670299306273,
+        "positive_random_recall": 0.3576890399320306,
+        "positive_random_ndcg": 0.2242024912607618,
+        "positive_temporal_recall": 0.20900594732370434,
+        "positive_temporal_ndcg": 0.11774830024049106
+      },
+      "ALS-Binary": {
+        "v1_recall": 0.1562763268744734,
+        "v1_ndcg": 0.0954556604476638,
+        "positive_random_recall": 0.2820730671197961,
+        "positive_random_ndcg": 0.1760027034954428,
+        "positive_temporal_recall": 0.1745964316057774,
+        "positive_temporal_ndcg": 0.09769682648766917
+      },
+      "BPR": {
+        "v1_recall": 0.0322240943555181,
+        "v1_ndcg": 0.0172833663209099,
+        "positive_random_recall": 0.06032285471537808,
+        "positive_random_ndcg": 0.03429117401743876,
+        "positive_temporal_recall": 0.038232795242141036,
+        "positive_temporal_ndcg": 0.017128370375448905
+      },
+      "Popularity": {
+        "v1_recall": 0.0128475147430497,
+        "v1_ndcg": 0.0070808434214926,
+        "positive_random_recall": 0.027187765505522515,
+        "positive_random_ndcg": 0.014954519834815879,
+        "positive_temporal_recall": 0.015717926932880204,
+        "positive_temporal_ndcg": 0.006405162677609961
+      }
+    }
+  },
+  "runtime_seconds": 15.307551700000204
+}
