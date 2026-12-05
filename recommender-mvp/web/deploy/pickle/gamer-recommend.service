@@ -1,0 +1,28 @@
+[Unit]
+Description=Roguelike recommendation MVP
+After=network.target
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Service]
+Type=simple
+User=gamer-recommend
+Group=gamer-recommend
+WorkingDirectory=/opt/gamer-recommend/current
+EnvironmentFile=/etc/gamer-recommend/web.env
+ExecStart=/opt/gamer-recommend/runtime/node /opt/gamer-recommend/current/recommender-mvp/web/server.mjs
+Restart=on-failure
+RestartSec=3s
+TimeoutStopSec=25s
+StateDirectory=gamer-recommend
+StateDirectoryMode=0700
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target
