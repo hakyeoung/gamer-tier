@@ -1,0 +1,671 @@
+{
+  "document_type": "development_feature_packet",
+  "schema_version": "development-feature-packet/1",
+  "feature_definition_version": "0.10",
+  "dataset_role": "development_only",
+  "games": [
+    {
+      "appid": 588650,
+      "name": "Dead Cells",
+      "edition_scope": "Normal 솔로의 일반 생물군계·보스와 런 간 세이브 진행. Steam PC 기본판, 공식 Update 35.9(2026-06-15) 문서 기준. 실행 빌드 번호는 미측정.",
+      "dimensions": {
+        "D1": {
+          "description": "2D 캐릭터를 이동·점프시키고 무기 공격과 구르기를 직접 입력한다. 장착 스킬은 플레이어가 사용하고 일부 설치 스킬은 설치 뒤 자체 공격을 수행한다.",
+          "status": "confirmed",
+          "scope": "기본 PC 솔로 / 활성 전투·탐험",
+          "note": "점프·구르기 입력 및 보조 자동 공격은 dc_D2·dc_assist. 설치형 스킬은 상점의 전투 도구 사례에 한정.",
+          "evidence_ref": "dc_D1"
+        },
+        "D2": {
+          "description": "활성 전투와 탐험에서 이동·점프·회피·공격이 실시간으로 진행되고 적과 함정의 움직임에 맞춰 즉시 입력한다.",
+          "status": "confirmed",
+          "scope": "기본 PC 솔로 / 활성 전투와 생물군계 탐험",
+          "note": "dc_D1·dc_D3의 실행 국면과 대조. 일시정지 중 예약 명령은 미확인.",
+          "evidence_ref": "dc_D2"
+        },
+        "D3": {
+          "description": "런마다 달라지는 횡스크롤 생물군계를 훑으며 플랫폼·함정·적을 넘고, 적에 맞춰 무기를 사용하거나 구른다. 구역의 출구를 찾아 갈 수 있는 다음 생물군계를 선택하며 보스까지 전진한다. 룬을 얻은 후 일부 갈림길이 새로 열린다.",
+          "status": "confirmed",
+          "scope": "기본 PC 솔로 / 생물군계 탐험·교전·다음 지역 선택",
+          "note": "dc_route·dc_runes의 룬 관문 사례 포함. 두 활동 모두 반복된다. 플레이 시간의 상대 비중은 미측정.",
+          "evidence_ref": "dc_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "런 중 무기·스킬을 얻어 장착·교체하고 장비를 강화하거나 접사를 다시 굴린다. 동시 장착, 조건부 효과, 상태 상호작용은 구별한다.",
+            "status": "partial",
+            "scope": "기본 PC 솔로 / 런 중 장비 구성",
+            "note": "슬롯 종류·양손 사례와 기름+불 사례 확인. 장비별 처리 순서·덮어쓰기·별도 조합 절차의 범위는 미확인.",
+            "evidence_ref": "dc_D4"
+          },
+          "growth_operations": [
+            {
+              "id": "dc_acquire",
+              "targets": [
+                "weapon",
+                "skill"
+              ],
+              "action": "acquire",
+              "phases": [
+                "in_run",
+                "shop"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "available_actions_change",
+                  "status": "confirmed",
+                  "value": "장착 무기와 스킬에 따라 공격 또는 설치 수단이 달라진다.",
+                  "evidence_refs": [
+                    "dc_D1",
+                    "dc_loot"
+                  ],
+                  "limits": []
+                }
+              ],
+              "status": "confirmed",
+              "value": "생물군계에서 적의 드롭·상자 또는 상점을 통해 무기·스킬을 얻어 장착할 수 있다.",
+              "evidence_refs": [
+                "dc_D4",
+                "dc_loot",
+                "dc_gear"
+              ],
+              "limits": []
+            },
+            {
+              "id": "dc_replace",
+              "targets": [
+                "weapon",
+                "skill"
+              ],
+              "action": "replace",
+              "phases": [
+                "in_run"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "해당 슬롯의 활성 장비가 바뀐다.",
+                  "evidence_refs": [
+                    "dc_D4",
+                    "dc_gear"
+                  ],
+                  "limits": []
+                }
+              ],
+              "status": "confirmed",
+              "value": "획득 UI에서 장착한 무기 또는 액티브를 새 장비로 교체할 수 있다.",
+              "evidence_refs": [
+                "dc_D4"
+              ],
+              "limits": []
+            },
+            {
+              "id": "dc_upgrade",
+              "targets": [
+                "equipment"
+              ],
+              "action": "upgrade",
+              "phases": [
+                "in_run",
+                "between_regions"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "stat_change",
+                  "status": "confirmed",
+                  "value": "같은 장비의 품질을 높여 장비 성능을 바꿀 수 있다.",
+                  "evidence_refs": [
+                    "dc_forge"
+                  ],
+                  "limits": []
+                }
+              ],
+              "status": "confirmed",
+              "value": "Minor Forge에서 장비 품질을 높일 수 있다.",
+              "evidence_refs": [
+                "dc_forge"
+              ],
+              "limits": []
+            },
+            {
+              "id": "dc_refine",
+              "targets": [
+                "equipment"
+              ],
+              "action": "remove_refine",
+              "phases": [
+                "in_run",
+                "between_regions"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "장비의 접사 구성이 다시 결정된다.",
+                  "evidence_refs": [
+                    "dc_forge"
+                  ],
+                  "limits": []
+                }
+              ],
+              "status": "confirmed",
+              "value": "Minor Forge에서 보유 장비의 접사를 다시 굴릴 수 있다.",
+              "evidence_refs": [
+                "dc_forge"
+              ],
+              "limits": []
+            }
+          ],
+          "unresolved_actions": [],
+          "configuration_context": [
+            {
+              "status": "confirmed",
+              "value": "일반 장착 무기 두 개와 스킬 두 개가 공존한다. 양손 무기는 무기 슬롯 두 개를 쓴다.",
+              "evidence_refs": [
+                "dc_gear",
+                "dc_loot"
+              ],
+              "limits": []
+            },
+            {
+              "status": "confirmed",
+              "value": "일부 장비의 추가 피해는 적의 출혈 상태를 조건으로 한다. 장착 여부와 피해 발동을 구별한다.",
+              "evidence_refs": [
+                "dc_loot"
+              ],
+              "limits": []
+            },
+            {
+              "status": "confirmed",
+              "value": "기름이 묻은 적에 불이 적용되면 불붙은 기름 효과가 발생한다.",
+              "evidence_refs": [
+                "dc_oil"
+              ],
+              "limits": [
+                "해당 상태 사례. 장비 자체의 합성과 구별."
+              ]
+            },
+            {
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "동종 접사의 중첩·덮어쓰기나 별도 합성 절차의 일반 규칙은 미확인.",
+                "장착·교체와 각 효과 발동을 같은 장비 세트에서 비교."
+              ]
+            }
+          ]
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "개별 런은 여러 생물군계와 보스를 이어 진행한다. 일반 사망으로 런의 장비·세포 등을 잃고, 해금한 경로와 능력은 이후 시도에 남는다.",
+            "status": "partial",
+            "scope": "기본 PC 솔로 / 런 ↔ 세이브 진행",
+            "note": "장비·세포·납품 전 설계도 손실과 해금을 분리. 수동 포기와 골드 보존량 전부는 미확인.",
+            "evidence_ref": "dc_D5"
+          },
+          "challenge_units": [
+            {
+              "id": "run",
+              "kind": "run",
+              "parent_unit_id": null,
+              "status": "confirmed",
+              "value": "수감동부터 출발해 지역과 보스를 거치는 한 도전. 다음 구역 진입은 같은 런 내부 진행이다.",
+              "evidence_refs": [
+                "dc_D5",
+                "dc_route"
+              ],
+              "limits": [
+                "생물군계는 run의 구성 구간으로 설명했다. unit.kind 전용값은 없다."
+              ]
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "dc_death_reset",
+              "trigger": "death",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "confirmed",
+                "value": "일반 사망 시 현재 런의 무기·스킬·변이·두루마리·미지출 세포와 수집가 미납품 설계도를 잃는다.",
+                "evidence_refs": [
+                  "dc_death",
+                  "dc_blueprint"
+                ],
+                "limits": []
+              },
+              "retained_state": {
+                "status": "partial",
+                "value": "해금된 무기·경로·룬 및 조건부 골드 보존이 확인된다.",
+                "evidence_refs": [
+                  "dc_D5",
+                  "dc_death",
+                  "dc_runes"
+                ],
+                "limits": [
+                  "골드 보존량의 전 단계와 납품 후 부분 투자 기록은 미검수.",
+                  "Gold Reserves 적용 전후와 설계도 납품 전·후를 같은 빌드에서 확인."
+                ]
+              }
+            },
+            {
+              "id": "dc_abandonment",
+              "trigger": "abandonment",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "메뉴에서 현 런을 종료하는 사건의 손실은 미확인.",
+                  "사망과 메뉴 포기의 결과를 따로 비교."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "메뉴 포기 시 저장 시점 및 지급은 미확인.",
+                  "보유 골드·세포와 해금 상태를 비교."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [
+            {
+              "id": "dc_unlock_access",
+              "kind": "content_access",
+              "from_unit_id": "run",
+              "to_unit_id": "run",
+              "state": {
+                "status": "confirmed",
+                "value": "해금한 경로와 무기는 후속 런에 접근할 수 있다.",
+                "evidence_refs": [
+                  "dc_D5",
+                  "dc_blueprint",
+                  "dc_route"
+                ],
+                "limits": []
+              },
+              "condition": {
+                "status": "confirmed",
+                "value": "장비는 설계도 납품 후 세포 비용을 채워 해금한다. 경로는 대상별 조건이 다르다.",
+                "evidence_refs": [
+                  "dc_blueprint",
+                  "dc_route"
+                ],
+                "limits": []
+              }
+            },
+            {
+              "id": "dc_rune_power",
+              "kind": "existing_power",
+              "from_unit_id": "run",
+              "to_unit_id": "run",
+              "state": {
+                "status": "confirmed",
+                "value": "획득한 덩굴 룬은 이후 도전에서 사용 가능한 이동 능력이다.",
+                "evidence_refs": [
+                  "dc_runes"
+                ],
+                "limits": []
+              },
+              "condition": {
+                "status": "confirmed",
+                "value": "덩굴 룬을 획득해야 한다.",
+                "evidence_refs": [
+                  "dc_runes"
+                ],
+                "limits": []
+              }
+            },
+            {
+              "id": "dc_gold_reserve",
+              "kind": "conditional_carryover",
+              "from_unit_id": "run",
+              "to_unit_id": "run",
+              "state": {
+                "status": "confirmed",
+                "value": "Gold Reserves 업그레이드가 있으면 골드가 일부 남을 수 있다.",
+                "evidence_refs": [
+                  "dc_death"
+                ],
+                "limits": []
+              },
+              "condition": {
+                "status": "confirmed",
+                "value": "사망 시 적용되는 보존 한도는 구매한 Gold Reserves 단계에 따른다.",
+                "evidence_refs": [
+                  "dc_death"
+                ],
+                "limits": []
+              }
+            }
+          ],
+          "progression": [
+            {
+              "id": "dc_blueprint_progress",
+              "kind": "content_unlock",
+              "unit_id": "run",
+              "targets": [
+                "weapon",
+                "skill"
+              ],
+              "condition": {
+                "status": "confirmed",
+                "value": "수집가에게 설계도를 전달하고 세포 비용을 채운다.",
+                "evidence_refs": [
+                  "dc_blueprint"
+                ],
+                "limits": []
+              },
+              "effect": {
+                "status": "confirmed",
+                "value": "해금 후 장비가 추후 획득 후보가 된다.",
+                "evidence_refs": [
+                  "dc_blueprint"
+                ],
+                "limits": []
+              }
+            },
+            {
+              "id": "dc_flask_progress",
+              "kind": "power_development",
+              "unit_id": "run",
+              "targets": [
+                "equipment"
+              ],
+              "condition": {
+                "status": "confirmed",
+                "value": "수집가에게 세포를 내고 Health Flask를 해금한다.",
+                "evidence_refs": [
+                  "dc_runes"
+                ],
+                "limits": []
+              },
+              "effect": {
+                "status": "confirmed",
+                "value": "이후 도전에도 체력 회복 물약 기능을 사용할 수 있다.",
+                "evidence_refs": [
+                  "dc_runes"
+                ],
+                "limits": []
+              }
+            }
+          ],
+          "unresolved": [
+            {
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "보스 셀별 해금·골드의 예외 및 보유한 설계도의 투자 저장 시점은 전수 미검수.",
+                "기본 런에서 사망, 메뉴 포기, 새 런 시작을 나누어 확인."
+              ]
+            }
+          ]
+        },
+        "D6A": {
+          "description": "장비 설명의 효과 아이콘 및 치명타 HUD 피드백 옵션이 있다. 월드맵은 확인한 생물군계의 상태와 연결 경로 정보를 제공한다.",
+          "status": "partial",
+          "scope": "기본 PC 솔로 / 장비 설명·HUD·탐험 지도",
+          "note": "지도는 dc_map·dc_route, 표시 옵션은 dc_D6A. 기본 설정과 적 공격의 모션 단서·사전 아이콘 범위는 미확인.",
+          "evidence_ref": "dc_D6A"
+        },
+        "D6B": {
+          "description": "비밀 구역이나 퍼즐을 탐색해 일부 설계도를 찾는 사례가 있다.",
+          "status": "partial",
+          "scope": "기본 PC 솔로 / 탐험 보상 발견",
+          "note": "룬 관문은 dc_route. 퍼즐이나 해당 룬의 조건을 게임이 언제 알려주는지와 적 패턴 학습 부담은 미확인. 룬 획득 전후의 같은 입구와 인게임 힌트 확인 필요.",
+          "evidence_ref": "dc_D6B"
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "dc_D1",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "About This Game 마지막 단락 및 Mature Content Description 첫 문장",
+      "excerpt": "플레이어가 횡스크롤 캐릭터를 조작해 근접 공격과 회피 구르기를 한다.",
+      "url": "https://store.steampowered.com/app/588650/Dead_Cells/",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "공식 Steam + 개발사 문서 대조 · 점프·공격 외 보조 자동 조작은 Update 29/35를 별도 대조."
+      ]
+    },
+    {
+      "id": "dc_D2",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Important features > New Gameplay Options / Assist Mode",
+      "excerpt": "점프·구르기·방패 입력 옵션과 적·투사체 및 함정에 대응하는 조작을 기록한다. Auto-hit은 별도 옵션이고 함정 속도와 패링 창을 조절할 수 있다.",
+      "url": "https://deadcells.com/patchnotes/29",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "개발사 패치 노트 · 기본 액션의 활성 국면. 일반 메뉴와 보조 설정의 효과를 기본에 합산하지 않는다."
+      ]
+    },
+    {
+      "id": "dc_D3",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "About This Game 첫 문장과 interconnected world / branching paths 단락",
+      "excerpt": "매번 달라지는 성을 직접 탐험하면서 적과 싸우고 분기 통로를 거쳐 보스에 도달한다.",
+      "url": "https://store.steampowered.com/app/588650/Dead_Cells/",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "공식 Steam · 런의 도전 구조. 각 경로의 개방 조건과 DLC 지도는 별도."
+      ]
+    },
+    {
+      "id": "dc_route",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "첫 부분 및 World Map / Prisoners’ Quarters·Toxic Sewers의 입구·출구 목록",
+      "excerpt": "생물군계에는 다음 지역으로 가는 출구가 있고, 수감동에서 독성 하수도로 가는 경로는 덩굴 룬이 필요하다. 월드맵의 생물군계 표시에는 발견 여부가 반영된다.",
+      "url": "https://deadcells.wiki.gg/wiki/Biomes",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "커뮤니티 위키 · 공식 상점의 분기·해금 설명을 구체화한 기본 경로 사례."
+      ]
+    },
+    {
+      "id": "dc_D4",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Update 35.9 Bug fixes > item-pickup and inventory management UIs 및 Balancing",
+      "excerpt": "획득·인벤토리 UI에서 무기나 액티브를 교체할 수 있고, 장비와 능력의 발동 조건이 항목마다 다르다.",
+      "url": "https://deadcells.com/patchnotes/35",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "개발사 패치 노트 · 교체 UI와 명시 사례. 기본 슬롯 수는 별도 자료."
+      ]
+    },
+    {
+      "id": "dc_gear",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Gear > Slots / Item level modifier by gear source",
+      "excerpt": "일반 장비칸은 무기 2개와 스킬 2개를 담고 양손 무기는 무기칸 두 개를 점유한다. 출처별 표에 일반 적 드롭, 상자와 상점이 따로 기록된다.",
+      "url": "https://deadcells.wiki.gg/wiki/Gear",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "커뮤니티 위키 · PC Gamer 출시 실플레이의 동시 휴대와 대조. 백팩과 DLC 장비 예외는 미검수."
+      ]
+    },
+    {
+      "id": "dc_loot",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "본문 중 weapons / cells / blueprints 설명",
+      "excerpt": "두 무기와 두 스킬을 휴대하며 장비를 얻는다. 일부 무기는 출혈 중인 적에 추가 피해를 주고, 스킬은 재사용 대기시간을 가진다.",
+      "url": "https://www.pcgamer.com/dead-cells-review/",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "기존 조사 출처 재확인 · PC Gamer 출시판 직접 플레이 · 2018년 PC 기본판 리뷰. 이 초안의 모든 장비에 대한 발동 수치로 사용하지 않음."
+      ]
+    },
+    {
+      "id": "dc_forge",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "The Blacksmith’s Apprentice > Minor Forge > Upgrading / Rerolling",
+      "excerpt": "Minor Forge에서 갖고 있는 장비의 품질을 높이거나 접사를 다시 굴릴 수 있다. 두 동작은 별개다.",
+      "url": "https://deadcells.wiki.gg/wiki/Blacksmiths_Apprentice",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "커뮤니티 위키 · 일반적인 런 내 장비 조작. 비용·등급별 한계는 미검수."
+      ]
+    },
+    {
+      "id": "dc_oil",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Status effects > Fire / Oil / Burning Oil",
+      "excerpt": "기름이 적용된 적에 불이 닿으면 불붙은 기름 효과가 생기는 사례를 설명한다.",
+      "url": "https://deadcells.wiki.gg/wiki/Status_effects",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "커뮤니티 위키 · 기름+불의 전투 중 상태 상호작용 한 가지. 동시 휴대·합성 UI·전체 중첩 규칙과 구별."
+      ]
+    },
+    {
+      "id": "dc_D5",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "About This Game > death/try again and successive runs",
+      "excerpt": "보스에 이르는 도중 죽으면 새 시도를 하며 해금한 길과 무기·능력 등 일부 진행은 다음 시도에도 남는다.",
+      "url": "https://store.steampowered.com/app/588650/Dead_Cells/",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "공식 Steam · 기본 재도전. Assist Continue는 Update 29 참고."
+      ]
+    },
+    {
+      "id": "dc_death",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Permadeath 첫 단락 / Gold Reserves",
+      "excerpt": "사망 시 도전 중 장비·변이·두루마리·보유 세포를 잃는다. 골드는 Gold Reserves에 따라 일부 유지할 수 있다.",
+      "url": "https://deadcells.wiki.gg/wiki/Permadeath",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "커뮤니티 위키 · 일반 사망 사례. 포기·이어하기·별도 모드에는 확대하지 않음."
+      ]
+    },
+    {
+      "id": "dc_blueprint",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Obtaining / Unlocking Blueprints",
+      "excerpt": "설계도를 수집가에게 전달하고 필요한 세포를 투자하면 해당 장비가 이후 획득 후보가 된다. 전달 전 사망하면 미납품 설계도가 사라진다.",
+      "url": "https://deadcells.wiki.gg/wiki/Blueprints",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "커뮤니티 위키 · 획득과 납품 및 최종 해금을 분리."
+      ]
+    },
+    {
+      "id": "dc_runes",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Runes > Vine Rune / Upgrades > Health Flask",
+      "excerpt": "덩굴 룬은 기어오를 수 있는 덩굴을 여는 영구 능력이다. 수집가에서 세포를 지불하면 체력 물약 기능을 해금한다.",
+      "url": "https://deadcells.wiki.gg/wiki/Runes_and_Upgrades",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "커뮤니티 위키 · 기본판 개별 영구 능력·기능 사례."
+      ]
+    },
+    {
+      "id": "dc_D6A",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Important features > New Video Options",
+      "excerpt": "HUD 치명타 피드백과 아이템 설명의 효과 아이콘 표시 옵션이 있고, 시너지가 있는 아이콘은 빛난다.",
+      "url": "https://deadcells.com/patchnotes/29",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "개발사 패치 노트 · 표시 옵션이 존재한다는 확인. 기본값·모든 아이템 및 모든 조합의 표시 여부 미확인."
+      ]
+    },
+    {
+      "id": "dc_D6B",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Blueprints > 적 드롭 외 획득 설명과 비밀 지역·퍼즐 사례",
+      "excerpt": "일부 설계도는 비밀 구역·퍼즐 또는 룬으로 접근하는 장소에서 찾아야 한다.",
+      "url": "https://deadcells.wiki.gg/wiki/Blueprints",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "커뮤니티 위키 · 탐색으로 얻는 사례. 인게임 안내 없이 발견해야 하는 정도는 문서로 확인할 수 없음."
+      ]
+    },
+    {
+      "id": "dc_assist",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Important features > Assist Mode > Continue / Auto-hit",
+      "excerpt": "Assist Continue 설정은 사망 시 생물군계 시작부에서 되살아나는 선택을 제공하고 Auto-hit 옵션은 일부 공격 입력을 자동화한다.",
+      "url": "https://deadcells.com/patchnotes/29",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "개발사 패치 노트 · 기본 범위 밖 예외. Auto-hit 표시 내용은 35계열에서 개정됨."
+      ]
+    },
+    {
+      "id": "dc_map",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "World map 섹션 (2021년 Practice Makes Perfect 프리뷰 공지)",
+      "excerpt": "현재 생물군계 지도 화면에서 월드맵을 열 수 있으며 이미 발견한 생물군계와 확인한 연결 경로가 표시된다.",
+      "url": "https://store.steampowered.com/news/posts/?appids=588650&enddate=1641399052&feed=steam_community_announcements",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "개발사 Steam 공지 · 공지 당시 설명은 35계열 월드맵 패치와 생물군계 자료에 대조."
+      ]
+    }
+  ]
+}

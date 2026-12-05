@@ -1,0 +1,371 @@
+{
+  "document_type": "development_feature_packet",
+  "schema_version": "development-feature-packet/1",
+  "feature_definition_version": "0.10",
+  "dataset_role": "development_only",
+  "games": [
+    {
+      "appid": 2849680,
+      "name": "Utopia Must Fall",
+      "edition_scope": "PC 단독 기본 도시 방어 / v0.808 기본 자동 사격과 조향. PC 기본 도시 방어와 명시된 0.808 공통 규칙만 검수. 모든 특수 빌드·패치 수치·종료별 자원 손실은 미검수. 이동 회피 선호를 연결하지 않음.",
+      "dimensions": {
+        "D1": {
+          "description": "고정 도시의 포탑 방향을 직접 조절하고 필요할 때 핵무기를 발사하며 기본 사격은 자동 진행된다. 아바타를 이동시켜 회피하는 조작은 아니다.",
+          "status": "confirmed",
+          "scope": "PC 단독 기본 도시 방어 / v0.808 기본 자동 사격과 조향",
+          "note": "PC 기본 도시 방어와 명시된 0.808 공통 규칙만 검수. 모든 특수 빌드·패치 수치·종료별 자원 손실은 미검수. 이동 회피 선호를 연결하지 않음. 확인된 핵심과 선택적 미검수 예외를 분리함.",
+          "evidence_ref": "stage2_2849680_D1"
+        },
+        "D2": {
+          "description": "다가오는 적과 탄막에 포탑을 조향하고 핵무기를 선택해 실시간으로 대응한다. 일시정지·강화 화면과 활성 전투의 시간 구조는 구분한다.",
+          "status": "confirmed",
+          "scope": "PC 단독 기본 도시 방어 / v0.808 기본 자동 사격과 조향",
+          "note": "PC 기본 도시 방어와 명시된 0.808 공통 규칙만 검수. 모든 특수 빌드·패치 수치·종료별 자원 손실은 미검수. 이동 회피 선호를 연결하지 않음. 확인된 핵심과 선택적 미검수 예외를 분리함.",
+          "evidence_ref": "stage2_2849680_D2"
+        },
+        "D3": {
+          "description": "고정된 도시를 지키며 공격 웨이브를 막고, 생존일마다 방어·무기·드론·핵무기 등의 강화 경로를 선택한다. 직접 이동 대신 조향·자원 사용·방어 구성으로 대응한다.",
+          "status": "confirmed",
+          "scope": "PC 단독 기본 도시 방어 / v0.808 기본 자동 사격과 조향",
+          "note": "PC 기본 도시 방어와 명시된 0.808 공통 규칙만 검수. 모든 특수 빌드·패치 수치·종료별 자원 손실은 미검수. 이동 회피 선호를 연결하지 않음. 확인된 핵심과 선택적 미검수 예외를 분리함.",
+          "evidence_ref": "stage2_2849680_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "생존일의 강화를 고르고 총열·방어·자동 포탑/드론·핵무기 경로를 구성한다. v0.808의 Volley Railgun은 총열 수와 발사 속도 중심의 상호 배타 분기를 제공한다.",
+            "status": "confirmed",
+            "scope": "PC 단독 기본 도시 방어 / v0.808 기본 자동 사격과 조향",
+            "note": "PC 기본 도시 방어와 명시된 0.808 공통 규칙만 검수. 모든 특수 빌드·패치 수치·종료별 자원 손실은 미검수. 이동 회피 선호를 연결하지 않음. 확인된 핵심과 선택적 미검수 예외를 분리함.",
+            "evidence_ref": "stage2_2849680_D4"
+          },
+          "growth_operations": [
+            {
+              "id": "2849680_railgun",
+              "action": "upgrade",
+              "targets": [
+                "weapon"
+              ],
+              "phases": [
+                "in_run"
+              ],
+              "unit_id": "run",
+              "status": "confirmed",
+              "value": "Volley Railgun의 상호 배타 강화 분기를 선택한다.",
+              "evidence_refs": [
+                "stage2_2849680_D4"
+              ],
+              "limits": [],
+              "results": [
+                {
+                  "type": "stat_change",
+                  "status": "confirmed",
+                  "value": "총열 수 중심 또는 발사 속도 중심의 무기 성능으로 분기한다.",
+                  "evidence_refs": [
+                    "stage2_2849680_D4"
+                  ],
+                  "limits": [
+                    "패치 수치 전수표를 확정하지 않음."
+                  ]
+                }
+              ]
+            }
+          ],
+          "unresolved_actions": [
+            {
+              "action": "acquire",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 성장 조작의 항목·적용·결과를 원자 단위로 확인하지 않음."
+              ]
+            },
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 성장 조작의 항목·적용·결과를 원자 단위로 확인하지 않음."
+              ]
+            },
+            {
+              "action": "remove_refine",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 성장 조작의 항목·적용·결과를 원자 단위로 확인하지 않음."
+              ]
+            }
+          ],
+          "configuration_context": [
+            {
+              "status": "confirmed",
+              "value": "생존일의 강화를 고르고 총열·방어·자동 포탑/드론·핵무기 경로를 구성한다. v0.808의 Volley Railgun은 총열 수와 발사 속도 중심의 상호 배타 분기를 제공한다.",
+              "evidence_refs": [
+                "stage2_2849680_D4"
+              ],
+              "limits": []
+            }
+          ]
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "게임오버 보상이 누적 XP로 반영되어 Opportunity Upgrades의 해금이 도전 사이에 유지된다. 해금은 새 도전에서 제공될 접근권이며 이전 도시의 모든 능력이 그대로 적용되는 것은 아니다.",
+            "status": "partial",
+            "scope": "PC 단독 기본 도시 방어 / v0.808 기본 자동 사격과 조향",
+            "note": "PC 기본 도시 방어와 명시된 0.808 공통 규칙만 검수. 모든 특수 빌드·패치 수치·종료별 자원 손실은 미검수. 이동 회피 선호를 연결하지 않음. 확인된 핵심과 선택적 미검수 예외를 분리함.",
+            "evidence_ref": "stage2_2849680_D5"
+          },
+          "challenge_units": [
+            {
+              "id": "run",
+              "kind": "run",
+              "parent_unit_id": null,
+              "status": "confirmed",
+              "value": "검수한 기본 단독 도전의 활동 단위. 게임 간 같은 run 명칭이 같은 초기화를 뜻하지 않음.",
+              "evidence_refs": [
+                "stage2_2849680_D5"
+              ],
+              "limits": []
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "2849680_failure",
+              "trigger": "failure",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "이 종료 원인의 항목별 손실표는 미검수."
+                ]
+              },
+              "retained_state": {
+                "status": "confirmed",
+                "value": "게임오버로 정산된 누적 XP와 Opportunity Upgrades 해금은 도전 사이에 유지된다.",
+                "evidence_refs": [
+                  "stage2_2849680_D5"
+                ],
+                "limits": [
+                  "선택했던 도시 강화 자체의 자동 계승과 포기 정산을 뜻하지 않음."
+                ]
+              }
+            },
+            {
+              "id": "2849680_new_attempt",
+              "trigger": "new_attempt",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "이 종료 원인의 항목별 손실표는 미검수."
+                ]
+              },
+              "retained_state": {
+                "status": "confirmed",
+                "value": "게임오버로 정산된 누적 XP와 Opportunity Upgrades 해금은 도전 사이에 유지된다.",
+                "evidence_refs": [
+                  "stage2_2849680_D5"
+                ],
+                "limits": [
+                  "선택했던 도시 강화 자체의 자동 계승과 포기 정산을 뜻하지 않음."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [
+            {
+              "id": "2849680_opportunity",
+              "kind": "content_access",
+              "from_unit_id": "run",
+              "to_unit_id": "run",
+              "state": {
+                "status": "confirmed",
+                "value": "Opportunity Upgrades의 해금 접근권과 누적 XP.",
+                "evidence_refs": [
+                  "stage2_2849680_D5"
+                ],
+                "limits": []
+              },
+              "condition": {
+                "status": "confirmed",
+                "value": "게임오버의 Apocalypse Bonus 점수가 lifetime XP에 반영된다.",
+                "evidence_refs": [
+                  "stage2_2849680_D5"
+                ],
+                "limits": []
+              }
+            }
+          ],
+          "progression": [
+            {
+              "id": "2849680_opportunity_unlock",
+              "kind": "content_unlock",
+              "unit_id": "run",
+              "targets": [
+                "skill"
+              ],
+              "condition": {
+                "status": "confirmed",
+                "value": "누적 XP에 따른 Opportunity Upgrades 해금.",
+                "evidence_refs": [
+                  "stage2_2849680_D5"
+                ],
+                "limits": []
+              },
+              "effect": {
+                "status": "confirmed",
+                "value": "후속 도전에서 강화가 제공될 접근권을 얻는다.",
+                "evidence_refs": [
+                  "stage2_2849680_D5"
+                ],
+                "limits": [
+                  "제공·선택·실제 적용과 구별."
+                ]
+              }
+            }
+          ],
+          "unresolved": [
+            {
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "모든 실패·포기·저장·특수 모드의 초기화와 계승은 확인하지 않음."
+              ]
+            }
+          ]
+        },
+        "D6A": {
+          "description": "이번 핵심 검수에서는 위험 정보 공개·패턴 학습·행동 유도의 원자 범위를 확정하지 않았다.",
+          "status": "unknown",
+          "scope": "PC 단독 기본 도시 방어 / v0.808 기본 자동 사격과 조향",
+          "note": "PC 기본 도시 방어와 명시된 0.808 공통 규칙만 검수. 모든 특수 빌드·패치 수치·종료별 자원 손실은 미검수. 이동 회피 선호를 연결하지 않음. 미확인은 기능 부재를 뜻하지 않음.",
+          "evidence_ref": "stage2_2849680_D6A"
+        },
+        "D6B": {
+          "description": "이번 핵심 검수에서는 위험 정보 공개·패턴 학습·행동 유도의 원자 범위를 확정하지 않았다.",
+          "status": "unknown",
+          "scope": "PC 단독 기본 도시 방어 / v0.808 기본 자동 사격과 조향",
+          "note": "PC 기본 도시 방어와 명시된 0.808 공통 규칙만 검수. 모든 특수 빌드·패치 수치·종료별 자원 손실은 미검수. 이동 회피 선호를 연결하지 않음. 미확인은 기능 부재를 뜻하지 않음.",
+          "evidence_ref": "stage2_2849680_D6B"
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "stage2_2849680_D1",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/2849680/Utopia_Must_Fall/",
+      "locator": "About This Game: automatic fire, steer turret, upgrades per day",
+      "excerpt": "고정 도시의 포탑 방향을 직접 조절하고 필요할 때 핵무기를 발사하며 기본 사격은 자동 진행된다. 아바타를 이동시켜 회피하는 조작은 아니다.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "PC 기본 도시 방어와 명시된 0.808 공통 규칙만 검수. 모든 특수 빌드·패치 수치·종료별 자원 손실은 미검수. 이동 회피 선호를 연결하지 않음.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님.",
+        "대조 출처: https://pixeljam.itch.io/utopia-must-fall/devlog/1544382/escalation-update-v-0808 ; v0.808: Meta Progression & Upgrades; turret rotation; mutually exclusive branches"
+      ]
+    },
+    {
+      "id": "stage2_2849680_D2",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/2849680/Utopia_Must_Fall/",
+      "locator": "About This Game: automatic fire, steer turret, upgrades per day",
+      "excerpt": "다가오는 적과 탄막에 포탑을 조향하고 핵무기를 선택해 실시간으로 대응한다. 일시정지·강화 화면과 활성 전투의 시간 구조는 구분한다.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "PC 기본 도시 방어와 명시된 0.808 공통 규칙만 검수. 모든 특수 빌드·패치 수치·종료별 자원 손실은 미검수. 이동 회피 선호를 연결하지 않음.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    },
+    {
+      "id": "stage2_2849680_D3",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/2849680/Utopia_Must_Fall/",
+      "locator": "About This Game: automatic fire, steer turret, upgrades per day",
+      "excerpt": "고정된 도시를 지키며 공격 웨이브를 막고, 생존일마다 방어·무기·드론·핵무기 등의 강화 경로를 선택한다. 직접 이동 대신 조향·자원 사용·방어 구성으로 대응한다.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "PC 기본 도시 방어와 명시된 0.808 공통 규칙만 검수. 모든 특수 빌드·패치 수치·종료별 자원 손실은 미검수. 이동 회피 선호를 연결하지 않음.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    },
+    {
+      "id": "stage2_2849680_D4",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/2849680/Utopia_Must_Fall/",
+      "locator": "About This Game: automatic fire, steer turret, upgrades per day",
+      "excerpt": "생존일의 강화를 고르고 총열·방어·자동 포탑/드론·핵무기 경로를 구성한다. v0.808의 Volley Railgun은 총열 수와 발사 속도 중심의 상호 배타 분기를 제공한다.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "PC 기본 도시 방어와 명시된 0.808 공통 규칙만 검수. 모든 특수 빌드·패치 수치·종료별 자원 손실은 미검수. 이동 회피 선호를 연결하지 않음.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님.",
+        "대조 출처: https://pixeljam.itch.io/utopia-must-fall/devlog/1544382/escalation-update-v-0808 ; v0.808: Meta Progression & Upgrades; turret rotation; mutually exclusive branches"
+      ]
+    },
+    {
+      "id": "stage2_2849680_D5",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://pixeljam.itch.io/utopia-must-fall/devlog/1544382/escalation-update-v-0808",
+      "locator": "v0.808: Meta Progression & Upgrades; turret rotation; mutually exclusive branches",
+      "excerpt": "게임오버 보상이 누적 XP로 반영되어 Opportunity Upgrades의 해금이 도전 사이에 유지된다. 해금은 새 도전에서 제공될 접근권이며 이전 도시의 모든 능력이 그대로 적용되는 것은 아니다.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "PC 기본 도시 방어와 명시된 0.808 공통 규칙만 검수. 모든 특수 빌드·패치 수치·종료별 자원 손실은 미검수. 이동 회피 선호를 연결하지 않음.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    },
+    {
+      "id": "stage2_2849680_D6A",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/2849680/Utopia_Must_Fall/",
+      "locator": "About This Game: automatic fire, steer turret, upgrades per day",
+      "excerpt": "해당 원자 주장과 실제 정보 제공 범위는 이번 검수 대상에서 확정하지 않음.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "PC 기본 도시 방어와 명시된 0.808 공통 규칙만 검수. 모든 특수 빌드·패치 수치·종료별 자원 손실은 미검수. 이동 회피 선호를 연결하지 않음.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    },
+    {
+      "id": "stage2_2849680_D6B",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/2849680/Utopia_Must_Fall/",
+      "locator": "About This Game: automatic fire, steer turret, upgrades per day",
+      "excerpt": "해당 원자 주장과 실제 정보 제공 범위는 이번 검수 대상에서 확정하지 않음.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "PC 기본 도시 방어와 명시된 0.808 공통 규칙만 검수. 모든 특수 빌드·패치 수치·종료별 자원 손실은 미검수. 이동 회피 선호를 연결하지 않음.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    }
+  ]
+}

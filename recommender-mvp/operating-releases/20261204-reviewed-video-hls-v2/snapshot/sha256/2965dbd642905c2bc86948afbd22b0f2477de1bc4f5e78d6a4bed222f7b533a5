@@ -1,0 +1,36 @@
+{
+  "document_type": "development_question_mapping_review",
+  "schema_version": "development-mapping-review/1",
+  "appid": 4314560,
+  "feature_sha256": "76d7b78a41454ed87767440cf14b169ea89afbae927e0ab117963adf8733bfdd",
+  "bank_sha256": "30acbedc905f50cac89a0f23591cf12cc00535d006303dceac6a3ab916652253",
+  "reviews": [
+    {
+      "id": "reuse_Q02_b",
+      "target": {
+        "kind": "bank_facet",
+        "question_id": "Q02",
+        "facet_id": "Q02_b"
+      },
+      "disposition": "reuse_same_scope",
+      "semantic_text": "시간을 두고 다음 수를 계산하는 턴제 플레이",
+      "scope": "기본 PC 솔로 / 종이접기 턴 전투",
+      "reason": "검수한 같은 국면의 조작/시간 의미만 현재 질문과 연결한다. 게임 전체 호감·세부 경험 만족을 추론하지 않는다.",
+      "reviewer": {
+        "id": "codex",
+        "reference": "user-request:2026-12-01:development-thirty-stage-one"
+      },
+      "meaning_match": "same",
+      "scope_match": "same",
+      "basis": "documented_mechanic",
+      "claims": [
+        {
+          "dimension": "D2",
+          "evidence_ref": "stage1_4314560_D2",
+          "excerpt": "종이접기와 전투 행동을 선택하는 턴제 전투다. 모든 선택에 시간 제한이 없다고 단정하지 않는다.",
+          "scope": "기본 PC 솔로 / 종이접기 턴 전투"
+        }
+      ]
+    }
+  ]
+}

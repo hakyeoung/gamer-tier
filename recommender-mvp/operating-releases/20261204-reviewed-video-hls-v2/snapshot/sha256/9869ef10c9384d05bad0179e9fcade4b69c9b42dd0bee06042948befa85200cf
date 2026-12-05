@@ -1,0 +1,353 @@
+{
+  "document_type": "internal_game_features",
+  "schema_version": "0.10",
+  "dataset_role": "development_only",
+  "validation_games_accessed": false,
+  "games": [
+    {
+      "appid": 266510,
+      "name": "Hand of Fate",
+      "edition_scope": "기본 게임; 확장팩/모드별 변경은 별도 확인",
+      "dimensions": {
+        "D1": {
+          "description": "덱을 직접 구성하고 카드로 진행하는 탐험 단계와, 액션 RPG 방식으로 직접 싸우는 전투 단계를 모두 가짐.",
+          "status": "confirmed",
+          "scope": "덱 구성 ↔ 전투",
+          "note": "—",
+          "evidence_ref": "v09_266510_D1"
+        },
+        "D2": {
+          "description": "기본 모험의 테이블에서는 카드 위치로 이동하고 만남의 텍스트·선택 결과를 처리하며, 전투가 발생하면 별도의 실시간 액션 국면에서 적의 움직임에 맞춰 공격·반격·회피한다. 카드 선택 진행과 실시간 전투가 번갈아 나타나는 구조다.",
+          "status": "confirmed",
+          "scope": "출시기 원작 PC 단독 / 일반 카드 이동·텍스트 선택과 전투 경기장",
+          "note": "개발자 공통 규칙을 Windows 플레이 서술로 대조. 모든 카드의 선택 제한시간 부재·셔플 결과 추적의 타이밍 요구·일시정지 중 예약 기능·DLC·특수 모드는 미확인 유지.",
+          "evidence_ref": "pilot_v2_266510_D2_20261116"
+        },
+        "D3": {
+          "description": "자신이 만든 덱으로 생성된 던전·만남을 통과하며 퀘스트를 수행하고 전투함.",
+          "status": "confirmed",
+          "scope": "퀘스트/던전",
+          "note": "—",
+          "evidence_ref": "v09_266510_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "도전 전 덱의 카드 구성을 변경하고, 덱에 의해 던전 층이 구성됨. 모험 중 무기·장비·아이템도 영향을 줌.",
+            "status": "confirmed",
+            "scope": "런 전 덱 구성 ↔ 런 중 장비",
+            "note": "—",
+            "evidence_ref": "v09_266510_D4"
+          },
+          "growth_operations": [],
+          "unresolved_actions": [
+            {
+              "action": "acquire",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_266510_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            },
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_266510_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            },
+            {
+              "action": "upgrade",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_266510_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            },
+            {
+              "action": "remove_refine",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_266510_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            }
+          ],
+          "configuration_context": [
+            {
+              "status": "confirmed",
+              "value": "도전 전 덱을 변경하여 만남·던전 층 구성을 조정하고 모험 중 무기·장비·아이템도 영향을 줌.",
+              "evidence_refs": [
+                "v09_266510_D4"
+              ],
+              "limits": []
+            }
+          ]
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "반복 퀘스트에서 새 카드를 얻고 해금하는 진행이 명시됨. 사망 시 덱·장비·퀘스트 상태의 정확한 초기화 범위는 미확인.",
+            "status": "partial",
+            "scope": "퀘스트 ↔ 덱 해금",
+            "note": "—",
+            "evidence_ref": "v09_266510_D5"
+          },
+          "challenge_units": [
+            {
+              "id": "quest",
+              "kind": "quest",
+              "parent_unit_id": null,
+              "status": "partial",
+              "value": "반복 퀘스트·도전과 도전 전 덱 구성이 있음.",
+              "evidence_refs": [
+                "v09_266510_D4",
+                "v09_266510_D5"
+              ],
+              "limits": [
+                "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+              ]
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "266510_reset_failure",
+              "trigger": "failure",
+              "unit_id": "quest",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_266510_D5"
+                ],
+                "limits": [
+                  "일반 실패 사건의 소실 상태는 별도 확인 필요. 다른 사건의 손실을 복사하지 않음."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_266510_D5"
+                ],
+                "limits": [
+                  "일반 실패 사건의 유지 상태는 별도 확인 필요. 일반적인 다음 도전 접근 기록과 구별."
+                ]
+              }
+            },
+            {
+              "id": "266510_reset_abandonment",
+              "trigger": "abandonment",
+              "unit_id": "quest",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_266510_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 소실 상태는 별도 확인 필요. 다른 사건의 손실을 복사하지 않음."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_266510_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 유지 상태는 별도 확인 필요. 일반적인 다음 도전 접근 기록과 구별."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [
+            {
+              "id": "266510_persistent_cards",
+              "kind": "content_access",
+              "from_unit_id": "quest",
+              "to_unit_id": "quest",
+              "state": {
+                "status": "partial",
+                "value": "반복 퀘스트에서 새 카드의 획득·해금.",
+                "evidence_refs": [
+                  "v09_266510_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              },
+              "condition": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_266510_D5"
+                ],
+                "limits": [
+                  "카드별 해금 및 사망 후 유지 조건 미확인."
+                ]
+              }
+            }
+          ],
+          "progression": [
+            {
+              "id": "266510_progression_cards",
+              "kind": "content_unlock",
+              "unit_id": "quest",
+              "targets": [
+                "card"
+              ],
+              "condition": {
+                "status": "partial",
+                "value": "반복 퀘스트를 통한 진행.",
+                "evidence_refs": [
+                  "v09_266510_D5"
+                ],
+                "limits": [
+                  "개별 퀘스트 조건·필수 회수는 미확인."
+                ]
+              },
+              "effect": {
+                "status": "partial",
+                "value": "새 카드 해금 접근.",
+                "evidence_refs": [
+                  "v09_266510_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "D6A": {
+          "description": "덱을 통해 모험의 만남이 구성되지만, 카드·만남을 언제 어느 정도 미리 볼 수 있는지는 미확인. 한편 **액션 전투 국면에서는 적의 공격 신호가 화면에 표시됨**(사용자 플레이 관찰). 전투 예고를 카드 모험의 정보 공개로 확대하지 않음.",
+          "status": "partial",
+          "scope": "카드 모험(범위 미확인) / 액션 전투(공격 예고)",
+          "note": "사용자 관찰로 전투 정보만 보강; 덱의 사전 공개 범위는 미확인 유지.",
+          "evidence_ref": "v09_266510_D6A"
+        },
+        "D6B": {
+          "description": "카드를 뽑으며 만남과 모험 전개를 알아감. 숨겨진 전투 규칙을 학습해야 하는 정도는 미확인.",
+          "status": "partial",
+          "scope": "퀘스트/카드 모험",
+          "note": "—",
+          "evidence_ref": "v09_266510_D6B"
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "v09_266510_D1",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 266510 / D1",
+      "excerpt": "| **D1 조작·자동화** | 덱을 직접 구성하고 카드로 진행하는 탐험 단계와, 액션 RPG 방식으로 직접 싸우는 전투 단계를 모두 가짐. | 확인 | 덱 구성 ↔ 전투 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_266510_D3",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 266510 / D3",
+      "excerpt": "| **D3 핵심 활동·판단 대상** | 자신이 만든 덱으로 생성된 던전·만남을 통과하며 퀘스트를 수행하고 전투함. | 확인 | 퀘스트/던전 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_266510_D4",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 266510 / D4",
+      "excerpt": "| **D4 빌드 구성·능력 변화** | 도전 전 덱의 카드 구성을 변경하고, 덱에 의해 던전 층이 구성됨. 모험 중 무기·장비·아이템도 영향을 줌. | 확인 | 런 전 덱 구성 ↔ 런 중 장비 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_266510_D5",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 266510 / D5",
+      "excerpt": "| **D5 도전 초기화·지속** | 반복 퀘스트에서 새 카드를 얻고 해금하는 진행이 명시됨. 사망 시 덱·장비·퀘스트 상태의 정확한 초기화 범위는 미확인. | 부분 확인 | 퀘스트 ↔ 덱 해금 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_266510_D6A",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 266510 / D6A",
+      "excerpt": "| **D6A 기본 제공 정보** | 덱을 통해 모험의 만남이 구성되지만, 카드·만남을 언제 어느 정도 미리 볼 수 있는지는 미확인. 한편 **액션 전투 국면에서는 적의 공격 신호가 화면에 표시됨**(사용자 플레이 관찰). 전투 예고를 카드 모험의 정보 공개로 확대하지 않음. | 부분 확인 | 카드 모험(범위 미확인) / 액션 전투(공격 예고) | 사용자 관찰로 전투 정보만 보강; 덱의 사전 공개 범위는 미확인 유지. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_266510_D6B",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 266510 / D6B",
+      "excerpt": "| **D6B 정보 발견** | 카드를 뽑으며 만남과 모험 전개를 알아감. 숨겨진 전투 규칙을 학습해야 하는 정도는 미확인. | 부분 확인 | 퀘스트/카드 모험 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "pilot_v2_266510_D2_20261116",
+      "kind": "external_mechanic",
+      "document": "recommender-mvp/reviewed-features/pilot-v2/266510.review.json",
+      "document_sha256": "544a1388510c11c6d66a7abd8953a51e897782b40dd7b4c60d0b110801337db2",
+      "locator": "/facts/D2",
+      "excerpt": "기본 모험의 테이블에서는 카드 위치로 이동하고 만남의 텍스트·선택 결과를 처리하며, 전투가 발생하면 별도의 실시간 액션 국면에서 적의 움직임에 맞춰 공격·반격·회피한다. 카드 선택 진행과 실시간 전투가 번갈아 나타나는 구조다.",
+      "url": "https://blog.playstation.com/archive/2015/02/17/expect-hand-fate-tomorrow-ps4",
+      "accessed_on": "2026-11-16",
+      "verification": "web_search_page_content",
+      "limits": [
+        "개발자 공통 규칙을 Windows 플레이 서술로 대조. 모든 카드의 선택 제한시간 부재·셔플 결과 추적의 타이밍 요구·일시정지 중 예약 기능·DLC·특수 모드는 미확인 유지.",
+        "원문과 검수 기록의 명시된 범위. 직접 플레이·영상 실측이 아님."
+      ]
+    }
+  ]
+}

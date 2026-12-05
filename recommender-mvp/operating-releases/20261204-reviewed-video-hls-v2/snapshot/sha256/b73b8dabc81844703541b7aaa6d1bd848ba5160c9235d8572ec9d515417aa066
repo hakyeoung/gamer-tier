@@ -1,0 +1,337 @@
+{
+  "document_type": "development_feature_packet",
+  "schema_version": "development-feature-packet/1",
+  "feature_definition_version": "0.10",
+  "dataset_role": "development_only",
+  "games": [
+    {
+      "appid": 3832490,
+      "name": "Antivirus Survivors 2003 Professional",
+      "edition_scope": "기본 PC 단독 런 / 키·스틱으로 이동하는 커서와 폴더·파일 상호작용. WASD/스틱 설계와 현재 공식 자동 사격/파일 활동 설명을 대조. 모든 마우스 옵션과 안전 폴더의 입력, 드래그/장치 예외는 미검수.",
+      "dimensions": {
+        "D1": {
+          "description": "커서 모양 아바타를 키보드 또는 스틱으로 움직여 위험을 피하고 무기는 자동으로 사격한다. 폴더·파일을 클릭/더블클릭해 상호작용하는 역할과 아바타 이동을 구분한다.",
+          "status": "confirmed",
+          "scope": "기본 PC 단독 런 / 키·스틱으로 이동하는 커서와 폴더·파일 상호작용",
+          "note": "WASD/스틱 설계와 현재 공식 자동 사격/파일 활동 설명을 대조. 모든 마우스 옵션과 안전 폴더의 입력, 드래그/장치 예외는 미검수. 확인된 핵심과 선택적 미검수 예외를 분리함.",
+          "evidence_ref": "stage2_3832490_D1"
+        },
+        "D2": {
+          "description": "활성 폴더 전투에서는 적·위험을 피하고 보상·키를 찾아 실시간으로 이동·대응한다. 안전 폴더와 메뉴의 모든 정지 규칙은 미검수.",
+          "status": "confirmed",
+          "scope": "기본 PC 단독 런 / 키·스틱으로 이동하는 커서와 폴더·파일 상호작용",
+          "note": "WASD/스틱 설계와 현재 공식 자동 사격/파일 활동 설명을 대조. 모든 마우스 옵션과 안전 폴더의 입력, 드래그/장치 예외는 미검수. 확인된 핵심과 선택적 미검수 예외를 분리함.",
+          "evidence_ref": "stage2_3832490_D2"
+        },
+        "D3": {
+          "description": "폴더 영역에서 위험과 적을 피하면서 파일을 열어 XP·키·보상을 얻고 보스를 상대한다. 무기·Drivers·플러그인으로 구성을 바꾸고 과제·정책을 수행한다.",
+          "status": "confirmed",
+          "scope": "기본 PC 단독 런 / 키·스틱으로 이동하는 커서와 폴더·파일 상호작용",
+          "note": "WASD/스틱 설계와 현재 공식 자동 사격/파일 활동 설명을 대조. 모든 마우스 옵션과 안전 폴더의 입력, 드래그/장치 예외는 미검수. 확인된 핵심과 선택적 미검수 예외를 분리함.",
+          "evidence_ref": "stage2_3832490_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "무기와 플러그인을 얻고 특정 무기의 레벨 상승에 따른 Driver 선택으로 동작을 바꿀 기회를 얻는다. Driver 보유·선택과 모든 무기의 실제 적용 결과를 동일하게 보지 않는다.",
+            "status": "confirmed",
+            "scope": "기본 PC 단독 런 / 키·스틱으로 이동하는 커서와 폴더·파일 상호작용",
+            "note": "WASD/스틱 설계와 현재 공식 자동 사격/파일 활동 설명을 대조. 모든 마우스 옵션과 안전 폴더의 입력, 드래그/장치 예외는 미검수. 확인된 핵심과 선택적 미검수 예외를 분리함.",
+            "evidence_ref": "stage2_3832490_D4"
+          },
+          "growth_operations": [
+            {
+              "id": "3832490_acquire",
+              "action": "acquire",
+              "targets": [
+                "weapon",
+                "item"
+              ],
+              "phases": [
+                "in_run"
+              ],
+              "unit_id": "run",
+              "status": "confirmed",
+              "value": "무기와 플러그인을 얻고 특정 무기의 레벨 상승에 따른 Driver 선택으로 동작을 바꿀 기회를 얻는다. Driver 보유·선택과 모든 무기의 실제 적용 결과를 동일하게 보지 않는다.",
+              "evidence_refs": [
+                "stage2_3832490_D4"
+              ],
+              "limits": [],
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "확인한 획득·선택으로 이후 사용 가능한 구성이 달라진다.",
+                  "evidence_refs": [
+                    "stage2_3832490_D4"
+                  ],
+                  "limits": []
+                }
+              ]
+            },
+            {
+              "id": "3832490_driver",
+              "action": "upgrade",
+              "targets": [
+                "weapon"
+              ],
+              "phases": [
+                "in_run"
+              ],
+              "unit_id": "run",
+              "status": "confirmed",
+              "value": "무기 레벨 상승에 따라 제공되는 Driver 강화를 선택한다.",
+              "evidence_refs": [
+                "stage2_3832490_D4"
+              ],
+              "limits": [],
+              "results": [
+                {
+                  "type": "available_actions_change",
+                  "status": "partial",
+                  "value": "선택한 Driver로 무기의 동작을 바꾼다.",
+                  "evidence_refs": [
+                    "stage2_3832490_D4"
+                  ],
+                  "limits": [
+                    "Driver별 실제 적용·결과 전수 검수는 완료하지 않음."
+                  ]
+                }
+              ]
+            }
+          ],
+          "unresolved_actions": [
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 성장 조작의 항목·적용·결과를 원자 단위로 확인하지 않음."
+              ]
+            },
+            {
+              "action": "remove_refine",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 성장 조작의 항목·적용·결과를 원자 단위로 확인하지 않음."
+              ]
+            }
+          ],
+          "configuration_context": [
+            {
+              "status": "confirmed",
+              "value": "무기와 플러그인을 얻고 특정 무기의 레벨 상승에 따른 Driver 선택으로 동작을 바꿀 기회를 얻는다. Driver 보유·선택과 모든 무기의 실제 적용 결과를 동일하게 보지 않는다.",
+              "evidence_refs": [
+                "stage2_3832490_D4"
+              ],
+              "limits": []
+            }
+          ]
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "기본 런과 메타 업그레이드·무기/파일 해금이 존재한다. 개별 실패·포기 때의 자원·업그레이드 초기화 및 적용 범위는 미검수.",
+            "status": "partial",
+            "scope": "기본 PC 단독 런 / 키·스틱으로 이동하는 커서와 폴더·파일 상호작용",
+            "note": "WASD/스틱 설계와 현재 공식 자동 사격/파일 활동 설명을 대조. 모든 마우스 옵션과 안전 폴더의 입력, 드래그/장치 예외는 미검수. 확인된 핵심과 선택적 미검수 예외를 분리함.",
+            "evidence_ref": "stage2_3832490_D5"
+          },
+          "challenge_units": [
+            {
+              "id": "run",
+              "kind": "run",
+              "parent_unit_id": null,
+              "status": "confirmed",
+              "value": "검수한 기본 단독 도전의 활동 단위. 게임 간 같은 run 명칭이 같은 초기화를 뜻하지 않음.",
+              "evidence_refs": [
+                "stage2_3832490_D5"
+              ],
+              "limits": []
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "3832490_failure",
+              "trigger": "failure",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "이 종료 원인의 항목별 손실표는 미검수."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "이 종료 원인의 항목별 보존표는 미검수."
+                ]
+              }
+            },
+            {
+              "id": "3832490_new_attempt",
+              "trigger": "new_attempt",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "이 종료 원인의 항목별 손실표는 미검수."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "이 종료 원인의 항목별 보존표는 미검수."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [],
+          "progression": [],
+          "unresolved": [
+            {
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "모든 실패·포기·저장·특수 모드의 초기화와 계승은 확인하지 않음."
+              ]
+            }
+          ]
+        },
+        "D6A": {
+          "description": "이번 핵심 검수에서는 위험 정보 공개·패턴 학습·행동 유도의 원자 범위를 확정하지 않았다.",
+          "status": "unknown",
+          "scope": "기본 PC 단독 런 / 키·스틱으로 이동하는 커서와 폴더·파일 상호작용",
+          "note": "WASD/스틱 설계와 현재 공식 자동 사격/파일 활동 설명을 대조. 모든 마우스 옵션과 안전 폴더의 입력, 드래그/장치 예외는 미검수. 미확인은 기능 부재를 뜻하지 않음.",
+          "evidence_ref": "stage2_3832490_D6A"
+        },
+        "D6B": {
+          "description": "이번 핵심 검수에서는 위험 정보 공개·패턴 학습·행동 유도의 원자 범위를 확정하지 않았다.",
+          "status": "unknown",
+          "scope": "기본 PC 단독 런 / 키·스틱으로 이동하는 커서와 폴더·파일 상호작용",
+          "note": "WASD/스틱 설계와 현재 공식 자동 사격/파일 활동 설명을 대조. 모든 마우스 옵션과 안전 폴더의 입력, 드래그/장치 예외는 미검수. 미확인은 기능 부재를 뜻하지 않음.",
+          "evidence_ref": "stage2_3832490_D6B"
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "stage2_3832490_D1",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/3832490/?l=english",
+      "locator": "description and About This Game: auto-shooter, folders/files, XP/keys",
+      "excerpt": "커서 모양 아바타를 키보드 또는 스틱으로 움직여 위험을 피하고 무기는 자동으로 사격한다. 폴더·파일을 클릭/더블클릭해 상호작용하는 역할과 아바타 이동을 구분한다.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "WASD/스틱 설계와 현재 공식 자동 사격/파일 활동 설명을 대조. 모든 마우스 옵션과 안전 폴더의 입력, 드래그/장치 예외는 미검수.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님.",
+        "대조 출처: https://www.reddit.com/r/survivorslikes/comments/1q5leoc/new_trailer_need_playtesters_soon/ ; developer iisshaun reply: controller/WASD designed"
+      ]
+    },
+    {
+      "id": "stage2_3832490_D2",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/3832490/?l=english",
+      "locator": "description and About This Game: auto-shooter, folders/files, XP/keys",
+      "excerpt": "활성 폴더 전투에서는 적·위험을 피하고 보상·키를 찾아 실시간으로 이동·대응한다. 안전 폴더와 메뉴의 모든 정지 규칙은 미검수.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "WASD/스틱 설계와 현재 공식 자동 사격/파일 활동 설명을 대조. 모든 마우스 옵션과 안전 폴더의 입력, 드래그/장치 예외는 미검수.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    },
+    {
+      "id": "stage2_3832490_D3",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/3832490/?l=english",
+      "locator": "description and About This Game: auto-shooter, folders/files, XP/keys",
+      "excerpt": "폴더 영역에서 위험과 적을 피하면서 파일을 열어 XP·키·보상을 얻고 보스를 상대한다. 무기·Drivers·플러그인으로 구성을 바꾸고 과제·정책을 수행한다.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "WASD/스틱 설계와 현재 공식 자동 사격/파일 활동 설명을 대조. 모든 마우스 옵션과 안전 폴더의 입력, 드래그/장치 예외는 미검수.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    },
+    {
+      "id": "stage2_3832490_D4",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/3832490/?l=english",
+      "locator": "description and About This Game: auto-shooter, folders/files, XP/keys",
+      "excerpt": "무기와 플러그인을 얻고 특정 무기의 레벨 상승에 따른 Driver 선택으로 동작을 바꿀 기회를 얻는다. Driver 보유·선택과 모든 무기의 실제 적용 결과를 동일하게 보지 않는다.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "WASD/스틱 설계와 현재 공식 자동 사격/파일 활동 설명을 대조. 모든 마우스 옵션과 안전 폴더의 입력, 드래그/장치 예외는 미검수.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님.",
+        "대조 출처: https://store.steampowered.com/news/app/3832490/view/684138824811413732 ; Release Date Announcement: Drivers, file rewards and weapon levels"
+      ]
+    },
+    {
+      "id": "stage2_3832490_D5",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/3832490/?l=english",
+      "locator": "description and About This Game: auto-shooter, folders/files, XP/keys",
+      "excerpt": "기본 런과 메타 업그레이드·무기/파일 해금이 존재한다. 개별 실패·포기 때의 자원·업그레이드 초기화 및 적용 범위는 미검수.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "WASD/스틱 설계와 현재 공식 자동 사격/파일 활동 설명을 대조. 모든 마우스 옵션과 안전 폴더의 입력, 드래그/장치 예외는 미검수.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    },
+    {
+      "id": "stage2_3832490_D6A",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/3832490/?l=english",
+      "locator": "description and About This Game: auto-shooter, folders/files, XP/keys",
+      "excerpt": "해당 원자 주장과 실제 정보 제공 범위는 이번 검수 대상에서 확정하지 않음.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "WASD/스틱 설계와 현재 공식 자동 사격/파일 활동 설명을 대조. 모든 마우스 옵션과 안전 폴더의 입력, 드래그/장치 예외는 미검수.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    },
+    {
+      "id": "stage2_3832490_D6B",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/3832490/?l=english",
+      "locator": "description and About This Game: auto-shooter, folders/files, XP/keys",
+      "excerpt": "해당 원자 주장과 실제 정보 제공 범위는 이번 검수 대상에서 확정하지 않음.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "WASD/스틱 설계와 현재 공식 자동 사격/파일 활동 설명을 대조. 모든 마우스 옵션과 안전 폴더의 입력, 드래그/장치 예외는 미검수.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    }
+  ]
+}

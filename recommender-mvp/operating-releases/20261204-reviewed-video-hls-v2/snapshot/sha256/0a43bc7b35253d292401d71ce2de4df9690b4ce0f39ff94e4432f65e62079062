@@ -1,0 +1,178 @@
+{
+  "schema_version": "scoped-existing-game-feature-review/1",
+  "reviewed_on": "2026-11-16",
+  "appid": 646570,
+  "name": "Slay the Spire",
+  "dataset_role": "existing_development_game_review",
+  "default_feature_file_modified": false,
+  "holdout_overlap": "not_checked",
+  "scope": "Slay the Spire 원작 PC 단독 기본 전투·경로/덱 구성. 2019 출시기 PC 플레이와 개발자 2018 조정·2019/2020 공식 패치의 명시된 규칙 대조. 후속작·모드·모든 적·현행 설치판 전체 제외.",
+  "method": "기존 confirmed/partial 원문을 재사용하고 부족한 주장에 한해 공식 설명·개발자 패치 기록과 출처가 명확한 PC 플레이 서술을 문서 대조. 직접 실행·영상 프레임 관찰·최신 설치판 시험을 수행했다고 주장하지 않음.",
+  "sources": [
+    {
+      "id": "sts_store",
+      "kind": "official_product_description",
+      "url": "https://store.steampowered.com/app/646570/Slay_the_Spire/?l=english",
+      "accessed_on": "2026-11-16",
+      "locator": "Features: Dynamic Deck Building / An Ever-changing Spire / Powerful Relics",
+      "supports": [
+        "D3 기본 활동",
+        "기존 D1·D4 보조 대조"
+      ],
+      "limits": "상점만으로 턴 시간·모든 유물 중첩·적 의도 변경을 확정하지 않음."
+    },
+    {
+      "id": "sts_pc_play",
+      "kind": "firsthand_pc_play_description",
+      "url": "https://www.pcgamer.com/slay-the-spire-review/",
+      "accessed_on": "2026-11-16",
+      "locator": "PC review: enemies act each turn / ending a turn / route and campfire decisions",
+      "supports": [
+        "D2",
+        "D3"
+      ],
+      "limits": "2019 원작 PC 리뷰 범위. 후기 캐릭터·모드·전역 턴 타이머 부재로 확대하지 않음."
+    },
+    {
+      "id": "sts_end_turn",
+      "kind": "official_developer_patch_notes",
+      "url": "https://store.steampowered.com/news/posts/?appids=646570&enddate=1571434733&feed=steam_community_announcements",
+      "accessed_on": "2026-11-16",
+      "locator": "UI and Effects: End Turn button long-press confirmations",
+      "supports": [
+        "D2"
+      ],
+      "limits": "아카이브 피드에는 beta 공지도 섞임. End Turn 입력 구조만 사용; Watcher beta 규칙·타이머 전역 부재를 가져오지 않음."
+    },
+    {
+      "id": "sts_split_condition",
+      "kind": "official_developer_patch_notes",
+      "url": "https://store.steampowered.com/news/posts/?appids=646570&enddate=1516914637",
+      "accessed_on": "2026-11-16",
+      "locator": "Fixed: Slime's Split triggers on less than or equal to 50% HP",
+      "supports": [
+        "D3의 일부 적 조건"
+      ],
+      "limits": "2018 개발 기록의 해당 임계 조건만 사용. 모든 적의 보편 규칙이 아님."
+    },
+    {
+      "id": "sts_intent_change",
+      "kind": "official_developer_patch_notes",
+      "url": "https://store.steampowered.com/news/posts/?appids=646570&enddate=1579549216&feed=steam_community_announcements",
+      "accessed_on": "2026-11-16",
+      "locator": "Patch V2.0 Bug Fixes: Fear No Evil / attack causes intent to change / slime split",
+      "supports": [
+        "D3의 일부 적 의도 변경"
+      ],
+      "limits": "2020 원작 공식 패치의 명시 사례. 적 행동의 전역 예측 가능성·모든 조합 효과를 입증하지 않음."
+    }
+  ],
+  "facts": {
+    "D2": {
+      "description": "원작 기본 전투는 플레이어가 자신의 턴에 카드로 행동을 선택하고 턴 종료 입력으로 적의 행동 처리 단계에 넘기는 턴제 구조다. 전투 사이에는 경로·보상·상점 등의 선택 국면으로 진행한다.",
+      "status": "confirmed",
+      "scope": "원작 PC 단독 기본 전투의 플레이어/적 턴, 경로·보상 선택",
+      "note": "End Turn의 입력 기록과 PC 플레이 서술을 대조. 기록용 런 타이머를 턴 제한시간으로 해석하지 않음. 모든 모드의 시간 제한 부재·특수 강제 턴 종료·후속작은 확인 범위 밖.",
+      "evidence_ref": "pilot_v2_646570_D2_20261116"
+    },
+    "D3": {
+      "description": "탑의 경로를 선택해 전투·사건·휴식·상점 등을 통과하며 카드 덱과 유물을 구성하고, 전투에서는 카드로 공격·방어 등 다음 행동을 결정한다. 일부 적에서는 공격으로 체력 조건을 충족하면 현재 행동 의도가 바뀔 수 있으며, Slime의 Split 임계 조건과 공격에 따른 의도 변경은 개발자 패치 기록으로 확인된다.",
+      "status": "confirmed",
+      "scope": "원작 PC 기본 런의 경로·덱/유물·턴 전투 / 의도 변경은 명시된 일부 적 사례에 한정",
+      "note": "기존 partial의 기본 루프와 일부 적 조건을 각각 대조했다. 특정 피해량·효과 순서·모든 적의 행동 전환·플레이어의 실제 성공/만족으로 확장하지 않음. 기존 D6A/B와 Q13의 제한된 partial 매핑은 그대로 유지.",
+      "evidence_ref": "pilot_v2_646570_D3_20261116"
+    }
+  },
+  "evidence_support": {
+    "D2": {
+      "source_ids": [
+        "sts_pc_play",
+        "sts_end_turn"
+      ],
+      "method": "document_read",
+      "decision": "턴 구조를 태그 대신 실제 PC 플레이 서술·개발자 턴 종료 입력으로 확인."
+    },
+    "D3": {
+      "source_ids": [
+        "sts_store",
+        "sts_pc_play",
+        "sts_split_condition",
+        "sts_intent_change"
+      ],
+      "method": "document_read",
+      "decision": "기본 반복 활동과 기존 일부 적의 조건부 의도 변경을 각각 확인. 일부 사례를 보편 전술로 승격하지 않음."
+    }
+  },
+  "unknowns": [
+    "D4의 요약 confirmed와 하위 레코드의 기존 상태를 그대로 사용. 개별 중첩·교체·효과 적용 순서를 추가 추정하지 않음.",
+    "D5의 런/콘텐츠·난도 해금과 실패/포기의 정확한 초기화 레코드는 원래 partial/unknown 유지.",
+    "D6A/B는 기존 사용자 관찰·부분 확인 기록 보존. D3 핵심 보완을 근거로 모든 정보 매핑을 confirmed로 올리지 않음."
+  ],
+  "decision": {
+    "reviewer": "Codex",
+    "state": "accepted_for_existing_base_pilot_scope",
+    "authority": "User request: minimum ten recommendable games; existing objective-review workflow",
+    "new_catalog_admission": false,
+    "external_isolation_clearance_issued": false
+  },
+  "previous_facts": {
+    "D2": {
+      "description": "카드 기반 턴제 전투와 경로 선택. 턴 타이머나 별도 실시간 모드의 적용 여부는 본 초안에서 미확인.",
+      "status": "partial",
+      "scope": "전투/맵",
+      "note": "턴제는 Steam 상점의 장르·태그와 일반적인 게임 설명을 함께 참고.",
+      "evidence_ref": "v09_646570_D2"
+    },
+    "D3": {
+      "description": "탑을 오르며 전투하고 경로를 결정함. 일부 적에게는 피해 누적·체력 임계값 같은 조건을 만족시켜 **현재 예정된 행동 자체를 중단·전환**시키는 전술적 개입이 가능함.",
+      "status": "partial",
+      "scope": "런 / 일부 적과의 턴 전투",
+      "note": "전투 전반의 보편 규칙으로 일반화하지 않음.",
+      "evidence_ref": "v09_646570_D3"
+    }
+  },
+  "dimension_audit": {
+    "D1": {
+      "disposition": "reuse_original_without_state_change",
+      "previous_status": "confirmed",
+      "current_status": "confirmed",
+      "record_details_modified": false
+    },
+    "D2": {
+      "disposition": "reviewed_core_claim",
+      "previous_status": "partial",
+      "current_status": "confirmed",
+      "record_details_modified": false
+    },
+    "D3": {
+      "disposition": "reviewed_core_claim",
+      "previous_status": "partial",
+      "current_status": "confirmed",
+      "record_details_modified": false
+    },
+    "D4": {
+      "disposition": "reuse_original_without_state_change",
+      "previous_status": "confirmed",
+      "current_status": "confirmed",
+      "record_details_modified": false
+    },
+    "D5": {
+      "disposition": "reuse_original_without_state_change",
+      "previous_status": "partial",
+      "current_status": "partial",
+      "record_details_modified": false
+    },
+    "D6A": {
+      "disposition": "reuse_original_without_state_change",
+      "previous_status": "partial",
+      "current_status": "partial",
+      "record_details_modified": false
+    },
+    "D6B": {
+      "disposition": "reuse_original_without_state_change",
+      "previous_status": "partial",
+      "current_status": "partial",
+      "record_details_modified": false
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "document_type": "development_question_mapping_review",
+  "schema_version": "development-mapping-review/1",
+  "appid": 615120,
+  "feature_sha256": "a391e092ef97cc597acf6a92eb818ce1641c1c9fad6a393e6711a93fa318195c",
+  "bank_sha256": "30acbedc905f50cac89a0f23591cf12cc00535d006303dceac6a3ab916652253",
+  "reviews": [
+    {
+      "id": "time_gap",
+      "target": {
+        "kind": "unexpressed_experience",
+        "experience_id": "study.time_615120/1"
+      },
+      "disposition": "not_expressible",
+      "semantic_text": "적의 사격에 몸을 움직여 대응한다.",
+      "scope": "룸스케일 VR 전투",
+      "reason": "이 국면의 시간·조작 제약을 공유 질문으로 판단할 근거가 부족하다.",
+      "reviewer": {
+        "id": "codex",
+        "reference": "user-request:2026-12-02:development-thirty"
+      },
+      "meaning_match": "different",
+      "scope_match": "different",
+      "basis": "documented_mechanic",
+      "claims": [
+        {
+          "dimension": "D2",
+          "evidence_ref": "stage3_615120_D2",
+          "scope": "룸스케일 VR 전투",
+          "excerpt": "적의 사격에 몸을 움직여 대응한다."
+        }
+      ]
+    }
+  ]
+}

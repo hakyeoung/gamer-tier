@@ -1,0 +1,32 @@
+{
+  "schema_version": "experience-questions/2",
+  "extends": "experience-questions/1",
+  "exclude": ["E_MOTION", "E_FORECAST"],
+  "overrides": [
+    { "id": "E_MANUAL", "version": 2, "prompt": "이동뿐 아니라 공격하는 타이밍도 직접 입력하는 방식은 어떤가요? 이동과 직접 공격 조작을 함께 묻습니다." },
+    { "id": "E_AUTO_MOVE", "version": 2, "prompt": "공격은 주로 자동으로 발사되고, 나는 이동·회피·위치 선정에 집중하는 방식은 어떤가요? 자동 발사와 자동 조준은 같은 기능이라는 뜻이 아닙니다." },
+    { "id": "E_PREPARE", "version": 2, "prompt": "다음 전투나 원정에 들어가기 전에, 예상한 위험에 맞춰 미리 준비해 두는 활동은 어떤가요?" },
+    { "id": "E_RESPOND", "version": 2, "prompt": "진행 중 상황이 드러난 뒤, 지금 가진 수단으로 그 상황에 맞게 대응하는 활동은 어떤가요? 빠른 반사 조작만을 묻는 질문은 아닙니다." },
+    { "id": "E_REDIRECT", "version": 2, "prompt": "상대의 공격을 예상한 뒤, 위치나 방어를 조정해 그 공격이 낳을 결과를 바꾸는 전술은 어떤가요?", "followups": [{ "experience_id": "combat.attack_location/1", "ratings": ["like"] }] },
+    { "id": "E_BEAT_COMFORT", "version": 2, "prompt": "박자에 맞춘 이동·공격이 필수라면 어떤가요? 재미에 대한 관심과 조작이 편안한지는 다를 수 있으니, 두 가지를 함께 나타내는 선택지를 골라 주세요." },
+    { "id": "E_LIMIT_ACTION", "version": 1, "followups": [{ "facet_id": "Q05_a", "ratings": ["like"] }, { "experience_id": "combat.pattern_prediction/1", "ratings": ["like"] }] }
+  ],
+  "questions": [
+    { "id": "E_ATTACK_CUE", "version": 1, "title": "공격 직전의 준비 동작 읽기",
+      "prompt": "적이 공격하기 직전에 보이는 준비 동작이나 연출을 읽고 위험을 알아차리는 플레이는 어떤가요? 여러 번 싸우며 행동 패턴을 익히는 과정과는 별도로 답해 주세요.",
+      "targets": [{ "experience_id": "combat.attack_cue/1", "text": "지금 보이는 공격 직전 전조 읽기" }],
+      "followups": [{ "facet_id": "Q01_a", "ratings": ["like"] }] },
+    { "id": "E_PATTERN_PREDICTION", "version": 1, "title": "패턴을 익혀 다음 행동 스스로 예측하기",
+      "prompt": "적의 행동을 반복해서 관찰하며 패턴이나 행동 조건을 익힌 뒤, 다음 행동을 스스로 가늠하는 과정은 어떤가요? 게임이 일부 안내를 제공해도 가능한 활동입니다. 공격 직전 동작만 읽는 것과는 별도로 답해 주세요.",
+      "targets": [{ "experience_id": "combat.pattern_prediction/1", "text": "관찰·학습한 패턴이나 조건으로 다음 행동 예측하기" }],
+      "followups": [{ "facet_id": "Q04_b", "ratings": ["like"] }, { "facet_id": "Q01_a", "ratings": ["like"] }] },
+    { "id": "E_ACTION_DISCLOSURE", "version": 1, "title": "다음 행동 내용을 UI로 알려주기",
+      "prompt": "게임이 화면의 안내로 적이 현재 어떤 행동이나 공격을 할 예정인지 명시적으로 알려주는 방식은 어떤가요? 공격받을 위치나 방향만 표시하는 방식과는 별도로 답해 주세요.",
+      "targets": [{ "experience_id": "combat.action_disclosure/1", "text": "현재 예정된 행동·공격 의도를 UI로 알아보기" }],
+      "followups": [{ "facet_id": "Q02_b", "ratings": ["like", "neutral"] }] },
+    { "id": "E_ATTACK_LOCATION", "version": 1, "title": "공격받을 위치·방향을 미리 표시하기",
+      "prompt": "공격받을 위치나 공격 범위·방향을 게임이 미리 표시해 주는 방식은 어떤가요? 적의 다음 행동 내용 전체가 공개된다는 뜻은 아닙니다.",
+      "targets": [{ "experience_id": "combat.attack_location/1", "text": "위험한 위치·범위·방향의 사전 표시" }],
+      "followups": [{ "facet_id": "Q02_b", "ratings": ["like", "neutral"] }] }
+  ]
+}

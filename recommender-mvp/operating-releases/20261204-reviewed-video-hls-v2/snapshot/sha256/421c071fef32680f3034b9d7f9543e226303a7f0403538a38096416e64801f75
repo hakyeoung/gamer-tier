@@ -1,0 +1,35 @@
+{
+  "document_type": "development_question_mapping_review",
+  "schema_version": "development-mapping-review/1",
+  "appid": 1125240,
+  "feature_sha256": "51139974403bc7b68cfd51ddd389012dbccd89bb7f1b5be33cf1dc0226881ec0",
+  "bank_sha256": "30acbedc905f50cac89a0f23591cf12cc00535d006303dceac6a3ab916652253",
+  "reviews": [
+    {
+      "id": "vr_prerequisite_contract_pending",
+      "target": {
+        "kind": "unexpressed_experience",
+        "experience_id": "study.time_1125240/1"
+      },
+      "disposition": "not_expressible",
+      "semantic_text": "VR 던전의 활성 전투·탐색에서 실제 손으로 검격·막기·던지기와 회피를 한다. 실시간 진행의 반응과 VR 장치·신체 수행·이동 편안함은 독립 조건이다.",
+      "scope": "VR 던전 전투",
+      "reason": "D2의 실시간 사실은 확인. 기존 E_X 조작 like와 E_REALTIME만으로 VR 장치/신체 수행/이동 편안함을 독립 확인할 수 없고 기존 엔진에 별도 관문을 표현할 계약이 없다. 안전한 새 계약 전까지 현행 시간 매핑 관문을 유지한다.",
+      "reviewer": {
+        "id": "codex",
+        "reference": "user-request:2026-12-03:D2-and-comparable-feature-enrichment"
+      },
+      "meaning_match": "different",
+      "scope_match": "different",
+      "basis": "documented_mechanic",
+      "claims": [
+        {
+          "dimension": "D2",
+          "evidence_ref": "enrich_1125240_ancient_store",
+          "scope": "VR 던전 전투",
+          "excerpt": "VR 던전의 활성 전투·탐색에서 실제 손으로 검격·막기·던지기와 회피를 한다. 실시간 진행의 반응과 VR 장치·신체 수행·이동 편안함은 독립 조건이다."
+        }
+      ]
+    }
+  ]
+}

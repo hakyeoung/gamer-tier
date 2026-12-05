@@ -1,0 +1,35 @@
+{
+  "document_type": "development_question_mapping_review",
+  "schema_version": "development-mapping-review/1",
+  "appid": 1125240,
+  "feature_sha256": "a8d249e35bd1e84f86f2b5ec259cbe828e78957abcec73b087adf8cf3f80cfb3",
+  "bank_sha256": "30acbedc905f50cac89a0f23591cf12cc00535d006303dceac6a3ab916652253",
+  "reviews": [
+    {
+      "id": "time_gap",
+      "target": {
+        "kind": "unexpressed_experience",
+        "experience_id": "study.time_1125240/1"
+      },
+      "disposition": "not_expressible",
+      "semantic_text": "움직이며 검격과 회피로 대응한다.",
+      "scope": "VR 던전 전투",
+      "reason": "이 국면의 시간·조작 제약을 공유 질문으로 판단할 근거가 부족하다.",
+      "reviewer": {
+        "id": "codex",
+        "reference": "user-request:2026-12-02:development-thirty"
+      },
+      "meaning_match": "different",
+      "scope_match": "different",
+      "basis": "documented_mechanic",
+      "claims": [
+        {
+          "dimension": "D2",
+          "evidence_ref": "stage3_1125240_D2",
+          "scope": "VR 던전 전투",
+          "excerpt": "움직이며 검격과 회피로 대응한다."
+        }
+      ]
+    }
+  ]
+}

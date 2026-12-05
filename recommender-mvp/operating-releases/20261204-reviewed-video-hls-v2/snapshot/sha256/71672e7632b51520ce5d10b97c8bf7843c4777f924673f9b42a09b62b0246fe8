@@ -1,0 +1,332 @@
+{
+  "document_type": "development_feature_packet",
+  "schema_version": "development-feature-packet/1",
+  "feature_definition_version": "0.10",
+  "dataset_role": "development_only",
+  "games": [
+    {
+      "appid": 2074480,
+      "name": "Sunset Routes",
+      "edition_scope": "기본 PC 단독 / 목적지·선원·화물의 비전투 교역 선택. 비전투 선택 턴을 E_TURN의 전투 턴과 동일시하지 않음. 실제 초 단위 제한·항해 종료와 영구 보존은 미검수. 현재 시간 매핑 관문은 해소되지 않음.",
+      "dimensions": {
+        "D1": {
+          "description": "목적지를 고르고 등장한 선원을 선택·배치·정리해 화물 적재와 수익을 관리한다. 바다에서 아바타를 실시간 조종하는 조작으로 해석하지 않는다.",
+          "status": "confirmed",
+          "scope": "기본 PC 단독 / 목적지·선원·화물의 비전투 교역 선택",
+          "note": "비전투 선택 턴을 E_TURN의 전투 턴과 동일시하지 않음. 실제 초 단위 제한·항해 종료와 영구 보존은 미검수. 현재 시간 매핑 관문은 해소되지 않음. 확인된 핵심과 선택적 미검수 예외를 분리함.",
+          "evidence_ref": "stage2_2074480_D1"
+        },
+        "D2": {
+          "description": "목적지·선원 선택이 이어지는 비전투 턴 진행이며 매 5턴마다 요구 금액을 충족해야 한다. 턴 수의 경제적 기한과 실제 초 단위 제한은 구분한다.",
+          "status": "confirmed",
+          "scope": "기본 PC 단독 / 목적지·선원·화물의 비전투 교역 선택",
+          "note": "비전투 선택 턴을 E_TURN의 전투 턴과 동일시하지 않음. 실제 초 단위 제한·항해 종료와 영구 보존은 미검수. 현재 시간 매핑 관문은 해소되지 않음. 확인된 핵심과 선택적 미검수 예외를 분리함.",
+          "evidence_ref": "stage2_2074480_D2"
+        },
+        "D3": {
+          "description": "다음 목적지에 따른 선원 등장과 화물·수익을 고려하고 선원 간 상호작용·적재량을 관리해 주기적인 요구 금액을 마련한다. 항해 선택이 결말에도 영향을 준다.",
+          "status": "confirmed",
+          "scope": "기본 PC 단독 / 목적지·선원·화물의 비전투 교역 선택",
+          "note": "비전투 선택 턴을 E_TURN의 전투 턴과 동일시하지 않음. 실제 초 단위 제한·항해 종료와 영구 보존은 미검수. 현재 시간 매핑 관문은 해소되지 않음. 확인된 핵심과 선택적 미검수 예외를 분리함.",
+          "evidence_ref": "stage2_2074480_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "새 선원을 얻고 기존 선원의 조합·배치를 바꾸거나 내보내 적재와 수익 구성을 조정한다. 선원을 보유하는 것과 배에 실제 적용한 효과를 구분한다.",
+            "status": "confirmed",
+            "scope": "기본 PC 단독 / 목적지·선원·화물의 비전투 교역 선택",
+            "note": "비전투 선택 턴을 E_TURN의 전투 턴과 동일시하지 않음. 실제 초 단위 제한·항해 종료와 영구 보존은 미검수. 현재 시간 매핑 관문은 해소되지 않음. 확인된 핵심과 선택적 미검수 예외를 분리함.",
+            "evidence_ref": "stage2_2074480_D4"
+          },
+          "growth_operations": [
+            {
+              "id": "2074480_acquire",
+              "action": "acquire",
+              "targets": [
+                "character"
+              ],
+              "phases": [
+                "in_run"
+              ],
+              "unit_id": "run",
+              "status": "confirmed",
+              "value": "새 선원을 얻고 기존 선원의 조합·배치를 바꾸거나 내보내 적재와 수익 구성을 조정한다. 선원을 보유하는 것과 배에 실제 적용한 효과를 구분한다.",
+              "evidence_refs": [
+                "stage2_2074480_D4"
+              ],
+              "limits": [],
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "확인한 획득·선택으로 이후 사용 가능한 구성이 달라진다.",
+                  "evidence_refs": [
+                    "stage2_2074480_D4"
+                  ],
+                  "limits": []
+                }
+              ]
+            },
+            {
+              "id": "2074480_remove",
+              "action": "remove_refine",
+              "targets": [
+                "character"
+              ],
+              "phases": [
+                "in_run"
+              ],
+              "unit_id": "run",
+              "status": "confirmed",
+              "value": "선원을 배에서 내보낸다.",
+              "evidence_refs": [
+                "stage2_2074480_D4"
+              ],
+              "limits": [],
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "배의 선원 구성이 달라져 적재와 상호작용 계획을 바꾼다.",
+                  "evidence_refs": [
+                    "stage2_2074480_D4"
+                  ],
+                  "limits": []
+                }
+              ]
+            }
+          ],
+          "unresolved_actions": [
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 성장 조작의 항목·적용·결과를 원자 단위로 확인하지 않음."
+              ]
+            },
+            {
+              "action": "upgrade",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 성장 조작의 항목·적용·결과를 원자 단위로 확인하지 않음."
+              ]
+            }
+          ],
+          "configuration_context": [
+            {
+              "status": "confirmed",
+              "value": "새 선원을 얻고 기존 선원의 조합·배치를 바꾸거나 내보내 적재와 수익 구성을 조정한다. 선원을 보유하는 것과 배에 실제 적용한 효과를 구분한다.",
+              "evidence_refs": [
+                "stage2_2074480_D4"
+              ],
+              "limits": []
+            }
+          ]
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "항해의 턴을 진행하며 주기적인 요구 금액을 관리하고 여러 결말을 탐색한다. 항해 실패·포기·새 시작 때의 화물·선원·재화 계승은 미검수.",
+            "status": "partial",
+            "scope": "기본 PC 단독 / 목적지·선원·화물의 비전투 교역 선택",
+            "note": "비전투 선택 턴을 E_TURN의 전투 턴과 동일시하지 않음. 실제 초 단위 제한·항해 종료와 영구 보존은 미검수. 현재 시간 매핑 관문은 해소되지 않음. 확인된 핵심과 선택적 미검수 예외를 분리함.",
+            "evidence_ref": "stage2_2074480_D5"
+          },
+          "challenge_units": [
+            {
+              "id": "run",
+              "kind": "run",
+              "parent_unit_id": null,
+              "status": "confirmed",
+              "value": "목적지·선원을 선택하며 요구 금액을 관리하는 항해.",
+              "evidence_refs": [
+                "stage2_2074480_D5"
+              ],
+              "limits": []
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "2074480_failure",
+              "trigger": "failure",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "이 종료 원인의 항목별 손실표는 미검수."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "이 종료 원인의 항목별 보존표는 미검수."
+                ]
+              }
+            },
+            {
+              "id": "2074480_new_attempt",
+              "trigger": "new_attempt",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "이 종료 원인의 항목별 손실표는 미검수."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "이 종료 원인의 항목별 보존표는 미검수."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [],
+          "progression": [],
+          "unresolved": [
+            {
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "모든 실패·포기·저장·특수 모드의 초기화와 계승은 확인하지 않음."
+              ]
+            }
+          ]
+        },
+        "D6A": {
+          "description": "이번 핵심 검수에서는 위험 정보 공개·패턴 학습·행동 유도의 원자 범위를 확정하지 않았다.",
+          "status": "unknown",
+          "scope": "기본 PC 단독 / 목적지·선원·화물의 비전투 교역 선택",
+          "note": "비전투 선택 턴을 E_TURN의 전투 턴과 동일시하지 않음. 실제 초 단위 제한·항해 종료와 영구 보존은 미검수. 현재 시간 매핑 관문은 해소되지 않음. 미확인은 기능 부재를 뜻하지 않음.",
+          "evidence_ref": "stage2_2074480_D6A"
+        },
+        "D6B": {
+          "description": "이번 핵심 검수에서는 위험 정보 공개·패턴 학습·행동 유도의 원자 범위를 확정하지 않았다.",
+          "status": "unknown",
+          "scope": "기본 PC 단독 / 목적지·선원·화물의 비전투 교역 선택",
+          "note": "비전투 선택 턴을 E_TURN의 전투 턴과 동일시하지 않음. 실제 초 단위 제한·항해 종료와 영구 보존은 미검수. 현재 시간 매핑 관문은 해소되지 않음. 미확인은 기능 부재를 뜻하지 않음.",
+          "evidence_ref": "stage2_2074480_D6B"
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "stage2_2074480_D1",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/2074480/Sunset_Routes/",
+      "locator": "About This Game: destination, characters, cargo, money every five turns",
+      "excerpt": "목적지를 고르고 등장한 선원을 선택·배치·정리해 화물 적재와 수익을 관리한다. 바다에서 아바타를 실시간 조종하는 조작으로 해석하지 않는다.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "비전투 선택 턴을 E_TURN의 전투 턴과 동일시하지 않음. 실제 초 단위 제한·항해 종료와 영구 보존은 미검수. 현재 시간 매핑 관문은 해소되지 않음.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    },
+    {
+      "id": "stage2_2074480_D2",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/2074480/Sunset_Routes/",
+      "locator": "About This Game: destination, characters, cargo, money every five turns",
+      "excerpt": "목적지·선원 선택이 이어지는 비전투 턴 진행이며 매 5턴마다 요구 금액을 충족해야 한다. 턴 수의 경제적 기한과 실제 초 단위 제한은 구분한다.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "비전투 선택 턴을 E_TURN의 전투 턴과 동일시하지 않음. 실제 초 단위 제한·항해 종료와 영구 보존은 미검수. 현재 시간 매핑 관문은 해소되지 않음.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    },
+    {
+      "id": "stage2_2074480_D3",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/2074480/Sunset_Routes/",
+      "locator": "About This Game: destination, characters, cargo, money every five turns",
+      "excerpt": "다음 목적지에 따른 선원 등장과 화물·수익을 고려하고 선원 간 상호작용·적재량을 관리해 주기적인 요구 금액을 마련한다. 항해 선택이 결말에도 영향을 준다.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "비전투 선택 턴을 E_TURN의 전투 턴과 동일시하지 않음. 실제 초 단위 제한·항해 종료와 영구 보존은 미검수. 현재 시간 매핑 관문은 해소되지 않음.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    },
+    {
+      "id": "stage2_2074480_D4",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/2074480/Sunset_Routes/",
+      "locator": "About This Game: destination, characters, cargo, money every five turns",
+      "excerpt": "새 선원을 얻고 기존 선원의 조합·배치를 바꾸거나 내보내 적재와 수익 구성을 조정한다. 선원을 보유하는 것과 배에 실제 적용한 효과를 구분한다.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "비전투 선택 턴을 E_TURN의 전투 턴과 동일시하지 않음. 실제 초 단위 제한·항해 종료와 영구 보존은 미검수. 현재 시간 매핑 관문은 해소되지 않음.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    },
+    {
+      "id": "stage2_2074480_D5",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/2074480/Sunset_Routes/",
+      "locator": "About This Game: destination, characters, cargo, money every five turns",
+      "excerpt": "항해의 턴을 진행하며 주기적인 요구 금액을 관리하고 여러 결말을 탐색한다. 항해 실패·포기·새 시작 때의 화물·선원·재화 계승은 미검수.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "비전투 선택 턴을 E_TURN의 전투 턴과 동일시하지 않음. 실제 초 단위 제한·항해 종료와 영구 보존은 미검수. 현재 시간 매핑 관문은 해소되지 않음.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    },
+    {
+      "id": "stage2_2074480_D6A",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/2074480/Sunset_Routes/",
+      "locator": "About This Game: destination, characters, cargo, money every five turns",
+      "excerpt": "해당 원자 주장과 실제 정보 제공 범위는 이번 검수 대상에서 확정하지 않음.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "비전투 선택 턴을 E_TURN의 전투 턴과 동일시하지 않음. 실제 초 단위 제한·항해 종료와 영구 보존은 미검수. 현재 시간 매핑 관문은 해소되지 않음.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    },
+    {
+      "id": "stage2_2074480_D6B",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/2074480/Sunset_Routes/",
+      "locator": "About This Game: destination, characters, cargo, money every five turns",
+      "excerpt": "해당 원자 주장과 실제 정보 제공 범위는 이번 검수 대상에서 확정하지 않음.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "비전투 선택 턴을 E_TURN의 전투 턴과 동일시하지 않음. 실제 초 단위 제한·항해 종료와 영구 보존은 미검수. 현재 시간 매핑 관문은 해소되지 않음.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    }
+  ]
+}

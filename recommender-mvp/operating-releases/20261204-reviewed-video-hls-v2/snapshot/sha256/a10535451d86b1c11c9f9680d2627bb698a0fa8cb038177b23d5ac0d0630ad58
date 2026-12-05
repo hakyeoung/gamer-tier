@@ -1,0 +1,323 @@
+{
+  "document_type": "development_feature_packet",
+  "schema_version": "development-feature-packet/1",
+  "feature_definition_version": "0.10",
+  "dataset_role": "development_only",
+  "games": [
+    {
+      "appid": 2726450,
+      "name": "Windowkill",
+      "edition_scope": "기본 PC 솔로 / 활성 기본 캐릭터 전투. 유료 3.x 이후 공통 기본 조작·활성 전투로 한정. 특수 캐릭터, 멀티플레이와 모드 규칙은 적용하지 않음.",
+      "dimensions": {
+        "D1": {
+          "description": "캐릭터 이동과 사격을 직접 입력한다. 개발자 조작표는 이동 키와 클릭 사격을 구분한다.",
+          "status": "confirmed",
+          "scope": "기본 PC 솔로 / 활성 기본 캐릭터 전투",
+          "note": "유료 3.x 이후 공통 기본 조작·활성 전투로 한정. 특수 캐릭터, 멀티플레이와 모드 규칙은 적용하지 않음. 모든 선택적 예외를 검수한 것은 아님.",
+          "evidence_ref": "stage1_2726450_D1"
+        },
+        "D2": {
+          "description": "활성 전투에서는 창이 계속 좁아지고 적·보스와 싸우며 회피한다. 상점·설정의 모든 정지 규칙은 이번 범위가 아니다.",
+          "status": "confirmed",
+          "scope": "기본 PC 솔로 / 활성 기본 캐릭터 전투",
+          "note": "유료 3.x 이후 공통 기본 조작·활성 전투로 한정. 특수 캐릭터, 멀티플레이와 모드 규칙은 적용하지 않음. 모든 선택적 예외를 검수한 것은 아님.",
+          "evidence_ref": "stage1_2726450_D2"
+        },
+        "D3": {
+          "description": "움직이는 창 안에서 적을 사격하고 회피하며, 창의 경계를 쏴 전투 공간을 밀고 넓혀 생존한다. 적·보스가 별도 창에 등장한다.",
+          "status": "confirmed",
+          "scope": "기본 PC 솔로 / 활성 기본 캐릭터 전투",
+          "note": "유료 3.x 이후 공통 기본 조작·활성 전투로 한정. 특수 캐릭터, 멀티플레이와 모드 규칙은 적용하지 않음. 모든 선택적 예외를 검수한 것은 아님.",
+          "evidence_ref": "stage1_2726450_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "도전에서 상점, 업그레이드와 Perk 선택을 이용한다. 모든 효과·수치·누적 조합은 미검수.",
+            "status": "partial",
+            "scope": "기본 PC 솔로 / 활성 기본 캐릭터 전투",
+            "note": "유료 3.x 이후 공통 기본 조작·활성 전투로 한정. 특수 캐릭터, 멀티플레이와 모드 규칙은 적용하지 않음. 모든 선택적 예외를 검수한 것은 아님.",
+            "evidence_ref": "stage1_2726450_D4"
+          },
+          "growth_operations": [
+            {
+              "id": "2726450_acquire",
+              "targets": [
+                "item",
+                "skill"
+              ],
+              "action": "acquire",
+              "phases": [
+                "in_run"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "partial",
+                  "value": "도전에서 상점, 업그레이드와 Perk 선택을 이용한다. 모든 효과·수치·누적 조합은 미검수.",
+                  "evidence_refs": [
+                    "stage1_2726450_D4"
+                  ],
+                  "limits": [
+                    "상점·Perk는 확인, 개별 적용 결과는 부분 확인."
+                  ]
+                }
+              ],
+              "status": "partial",
+              "value": "도전에서 상점, 업그레이드와 Perk 선택을 이용한다. 모든 효과·수치·누적 조합은 미검수.",
+              "evidence_refs": [
+                "stage1_2726450_D4"
+              ],
+              "limits": [
+                "개별 구매·효과 원자 검수 필요."
+              ]
+            }
+          ],
+          "unresolved_actions": [
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "기존 획득·구성 설명을 해당 조작과 실제 결과의 완전한 검수로 바꾸지 않음."
+              ]
+            },
+            {
+              "action": "upgrade",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "기존 획득·구성 설명을 해당 조작과 실제 결과의 완전한 검수로 바꾸지 않음."
+              ]
+            },
+            {
+              "action": "remove_refine",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "기존 획득·구성 설명을 해당 조작과 실제 결과의 완전한 검수로 바꾸지 않음."
+              ]
+            }
+          ],
+          "configuration_context": [
+            {
+              "status": "partial",
+              "value": "도전에서 상점, 업그레이드와 Perk 선택을 이용한다. 모든 효과·수치·누적 조합은 미검수.",
+              "evidence_refs": [
+                "stage1_2726450_D4"
+              ],
+              "limits": [
+                "상점·효과 범위 부분 확인."
+              ]
+            }
+          ]
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "permadeath 도전과 캐릭터·기능 해금이 존재한다. 사망·포기 때 항목별 초기화 및 계승은 미검수.",
+            "status": "partial",
+            "scope": "기본 PC 솔로 / 활성 기본 캐릭터 전투",
+            "note": "유료 3.x 이후 공통 기본 조작·활성 전투로 한정. 특수 캐릭터, 멀티플레이와 모드 규칙은 적용하지 않음. 모든 선택적 예외를 검수한 것은 아님.",
+            "evidence_ref": "stage1_2726450_D5"
+          },
+          "challenge_units": [
+            {
+              "id": "run",
+              "kind": "run",
+              "parent_unit_id": null,
+              "status": "partial",
+              "value": "검수한 기본 단독 도전의 활동 단위. 종료·초기화의 전수 규칙은 미확인.",
+              "evidence_refs": [
+                "stage1_2726450_D5"
+              ],
+              "limits": [
+                "동일한 run 레이블이 게임 간 동일한 수명·초기화를 뜻하지 않음."
+              ]
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "2726450_failure",
+              "trigger": "failure",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 항목 손실표 미검수."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 항목 보존표 미검수."
+                ]
+              }
+            },
+            {
+              "id": "2726450_new_attempt",
+              "trigger": "new_attempt",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 항목 손실표 미검수."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 항목 보존표 미검수."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [],
+          "progression": [],
+          "unresolved": [
+            {
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "거점·콘텐츠 해금의 존재와 실제 전력 적용·효과·실패 후 계승을 분리해 추가 검수해야 함."
+              ]
+            }
+          ]
+        },
+        "D6A": {
+          "description": "이번 핵심 검수에서 공격 정보 공개·패턴·행동 유도의 정확한 원자 규칙은 확인하지 않았다.",
+          "status": "unknown",
+          "scope": "기본 PC 솔로 / 활성 기본 캐릭터 전투",
+          "note": "유료 3.x 이후 공통 기본 조작·활성 전투로 한정. 특수 캐릭터, 멀티플레이와 모드 규칙은 적용하지 않음. 미검수이며 기능 부재를 뜻하지 않음.",
+          "evidence_ref": "stage1_2726450_D6A"
+        },
+        "D6B": {
+          "description": "이번 핵심 검수에서 공격 정보 공개·패턴·행동 유도의 정확한 원자 규칙은 확인하지 않았다.",
+          "status": "unknown",
+          "scope": "기본 PC 솔로 / 활성 기본 캐릭터 전투",
+          "note": "유료 3.x 이후 공통 기본 조작·활성 전투로 한정. 특수 캐릭터, 멀티플레이와 모드 규칙은 적용하지 않음. 미검수이며 기능 부재를 뜻하지 않음.",
+          "evidence_ref": "stage1_2726450_D6B"
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "stage1_2726450_D1",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://torcado.itch.io/windowkill",
+      "locator": "CONTROLS: move / shoot / shops / ability",
+      "excerpt": "개발자 조작표에서 이동 입력과 클릭 사격, 상점 열기 및 능력 사용을 확인.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "유료 3.x 이후 공통 기본 조작·활성 전투로 한정. 특수 캐릭터, 멀티플레이와 모드 규칙은 적용하지 않음.",
+        "문서 읽기·의역. 직접 플레이·영상 관찰·사용자 만족 기록이 아님.",
+        "기존 공식 설명과 대조한 추가 근거이며 페이지의 모든 내용·현재 빌드를 보증하지 않음."
+      ]
+    },
+    {
+      "id": "stage1_2726450_D2",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/2726450/?l=english",
+      "locator": "About This Game / mechanical description; approved local snapshot 2026-10-30 cross-checked 2026-12-01",
+      "excerpt": "활성 전투에서는 창이 계속 좁아지고 적·보스와 싸우며 회피한다. 상점·설정의 모든 정지 규칙은 이번 범위가 아니다.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "유료 3.x 이후 공통 기본 조작·활성 전투로 한정. 특수 캐릭터, 멀티플레이와 모드 규칙은 적용하지 않음.",
+        "문서 읽기·의역. 직접 플레이·영상 관찰·사용자 만족 기록이 아님."
+      ]
+    },
+    {
+      "id": "stage1_2726450_D3",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/2726450/?l=english",
+      "locator": "About This Game / mechanical description; approved local snapshot 2026-10-30 cross-checked 2026-12-01",
+      "excerpt": "움직이는 창 안에서 적을 사격하고 회피하며, 창의 경계를 쏴 전투 공간을 밀고 넓혀 생존한다. 적·보스가 별도 창에 등장한다.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "유료 3.x 이후 공통 기본 조작·활성 전투로 한정. 특수 캐릭터, 멀티플레이와 모드 규칙은 적용하지 않음.",
+        "문서 읽기·의역. 직접 플레이·영상 관찰·사용자 만족 기록이 아님."
+      ]
+    },
+    {
+      "id": "stage1_2726450_D4",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/2726450/?l=english",
+      "locator": "About This Game / mechanical description; approved local snapshot 2026-10-30 cross-checked 2026-12-01",
+      "excerpt": "도전에서 상점, 업그레이드와 Perk 선택을 이용한다. 모든 효과·수치·누적 조합은 미검수.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "유료 3.x 이후 공통 기본 조작·활성 전투로 한정. 특수 캐릭터, 멀티플레이와 모드 규칙은 적용하지 않음.",
+        "문서 읽기·의역. 직접 플레이·영상 관찰·사용자 만족 기록이 아님."
+      ]
+    },
+    {
+      "id": "stage1_2726450_D5",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/2726450/?l=english",
+      "locator": "About This Game / mechanical description; approved local snapshot 2026-10-30 cross-checked 2026-12-01",
+      "excerpt": "permadeath 도전과 캐릭터·기능 해금이 존재한다. 사망·포기 때 항목별 초기화 및 계승은 미검수.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "유료 3.x 이후 공통 기본 조작·활성 전투로 한정. 특수 캐릭터, 멀티플레이와 모드 규칙은 적용하지 않음.",
+        "문서 읽기·의역. 직접 플레이·영상 관찰·사용자 만족 기록이 아님."
+      ]
+    },
+    {
+      "id": "stage1_2726450_D6A",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/2726450/?l=english",
+      "locator": "About This Game / mechanical description; approved local snapshot 2026-10-30 cross-checked 2026-12-01",
+      "excerpt": "해당 원자 주장은 이번 검수에서 판정하지 않았다.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "유료 3.x 이후 공통 기본 조작·활성 전투로 한정. 특수 캐릭터, 멀티플레이와 모드 규칙은 적용하지 않음.",
+        "문서 읽기·의역. 직접 플레이·영상 관찰·사용자 만족 기록이 아님."
+      ]
+    },
+    {
+      "id": "stage1_2726450_D6B",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/2726450/?l=english",
+      "locator": "About This Game / mechanical description; approved local snapshot 2026-10-30 cross-checked 2026-12-01",
+      "excerpt": "해당 원자 주장은 이번 검수에서 판정하지 않았다.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "유료 3.x 이후 공통 기본 조작·활성 전투로 한정. 특수 캐릭터, 멀티플레이와 모드 규칙은 적용하지 않음.",
+        "문서 읽기·의역. 직접 플레이·영상 관찰·사용자 만족 기록이 아님."
+      ]
+    }
+  ]
+}

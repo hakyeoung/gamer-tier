@@ -1,0 +1,63 @@
+{
+  "document_type": "development_question_mapping_review",
+  "schema_version": "development-mapping-review/1",
+  "appid": 2726450,
+  "feature_sha256": "a10535451d86b1c11c9f9680d2627bb698a0fa8cb038177b23d5ac0d0630ad58",
+  "bank_sha256": "30acbedc905f50cac89a0f23591cf12cc00535d006303dceac6a3ab916652253",
+  "reviews": [
+    {
+      "id": "reuse_Q02_a",
+      "target": {
+        "kind": "bank_facet",
+        "question_id": "Q02",
+        "facet_id": "Q02_a"
+      },
+      "disposition": "reuse_same_scope",
+      "semantic_text": "실시간으로 판단하고 반응하는 플레이",
+      "scope": "기본 PC 솔로 / 활성 기본 캐릭터 전투",
+      "reason": "검수한 같은 국면의 조작/시간 의미만 현재 질문과 연결한다. 게임 전체 호감·세부 경험 만족을 추론하지 않는다.",
+      "reviewer": {
+        "id": "codex",
+        "reference": "user-request:2026-12-01:development-thirty-stage-one"
+      },
+      "meaning_match": "same",
+      "scope_match": "same",
+      "basis": "documented_mechanic",
+      "claims": [
+        {
+          "dimension": "D2",
+          "evidence_ref": "stage1_2726450_D2",
+          "excerpt": "활성 전투에서는 창이 계속 좁아지고 적·보스와 싸우며 회피한다. 상점·설정의 모든 정지 규칙은 이번 범위가 아니다.",
+          "scope": "기본 PC 솔로 / 활성 기본 캐릭터 전투"
+        }
+      ]
+    },
+    {
+      "id": "reuse_Q01_a",
+      "target": {
+        "kind": "bank_facet",
+        "question_id": "Q01",
+        "facet_id": "Q01_a"
+      },
+      "disposition": "reuse_same_scope",
+      "semantic_text": "직접 공격형 — 이동과 공격 타이밍을 직접 조작하는 방식",
+      "scope": "기본 PC 솔로 / 활성 기본 캐릭터 전투",
+      "reason": "검수한 같은 국면의 조작/시간 의미만 현재 질문과 연결한다. 게임 전체 호감·세부 경험 만족을 추론하지 않는다.",
+      "reviewer": {
+        "id": "codex",
+        "reference": "user-request:2026-12-01:development-thirty-stage-one"
+      },
+      "meaning_match": "same",
+      "scope_match": "same",
+      "basis": "documented_mechanic",
+      "claims": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "stage1_2726450_D1",
+          "excerpt": "캐릭터 이동과 사격을 직접 입력한다. 개발자 조작표는 이동 키와 클릭 사격을 구분한다.",
+          "scope": "기본 PC 솔로 / 활성 기본 캐릭터 전투"
+        }
+      ]
+    }
+  ]
+}

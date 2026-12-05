@@ -1,0 +1,36 @@
+{
+  "document_type": "development_question_mapping_review",
+  "schema_version": "development-mapping-review/1",
+  "appid": 3383040,
+  "feature_sha256": "e1d60d43c063a00570c0b6240a40c7f329bc8b8c3b5babe50c52dc6df0c1ebc3",
+  "bank_sha256": "30acbedc905f50cac89a0f23591cf12cc00535d006303dceac6a3ab916652253",
+  "reviews": [
+    {
+      "id": "reuse_Q02_a",
+      "target": {
+        "kind": "bank_facet",
+        "question_id": "Q02",
+        "facet_id": "Q02_a"
+      },
+      "disposition": "reuse_same_scope",
+      "semantic_text": "실시간으로 판단하고 반응하는 플레이",
+      "scope": "도시 생존 전투",
+      "reason": "전투 중 실시간 반응만 연결한다.",
+      "reviewer": {
+        "id": "codex",
+        "reference": "user-request:2026-12-02:development-thirty"
+      },
+      "meaning_match": "same",
+      "scope_match": "same",
+      "basis": "documented_mechanic",
+      "claims": [
+        {
+          "dimension": "D2",
+          "evidence_ref": "stage3_3383040_D2",
+          "scope": "도시 생존 전투",
+          "excerpt": "시간 생존 전투와 자동 콤보가 진행된다."
+        }
+      ]
+    }
+  ]
+}

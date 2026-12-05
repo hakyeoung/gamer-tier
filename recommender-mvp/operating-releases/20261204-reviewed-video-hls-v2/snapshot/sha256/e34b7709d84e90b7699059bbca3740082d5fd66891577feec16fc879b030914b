@@ -1,0 +1,113 @@
+{
+  "schema_version": "concern-explanations/1",
+  "version": 1,
+  "presentation_only": true,
+  "entries": [
+    {
+      "appid": 1911610,
+      "question_id": "Q08",
+      "facet_id": "Q08_b",
+      "scope": "Windblown PC 단독 기본 활동 / 확인한 문서·영상 범위",
+      "feature_source": {
+        "document": "recommender-mvp/experiments/post-2023-discovery-2026-11-15/1911610.features.json",
+        "document_sha256": "94eb262f2730c83a3cef02eeb5751401b3591e5226a4781fd1d6f45d5d1e42fe",
+        "evidence_ref": "post2023_1911610_D5"
+      },
+      "short": "도전 사이 강화·장비 접근 (진행 의존성 미확인)",
+      "concern": "도전 사이에 유지되는 강화와 장비 접근·희귀도 관련 진행이 있어 기존 장기 진행 선호와 충돌할 수 있습니다.",
+      "unconfirmed_summary": "반복 재화 수집 부담, 강화 없이 진행할 때의 난이도·가능성, 다음 구간의 필수 강화 조건은 미확인입니다.",
+      "review": {
+        "source": {
+          "document": "recommender-mvp/experiments/post-2023-discovery-2026-11-15/1911610.objective-review.json",
+          "document_sha256": "fd1e349cc13670cc5ba2ce412cc4a84e0ae4bcb2c7f5e6d5df9c140157001e8f",
+          "locator": "/facts/D5"
+        },
+        "edition": "PC Early Access의 현재 제품 설명·개발사 설명 영상·2026-10-22 0.9999999 공지를 기준으로 한 기본 단독 활동. 협동 예외·Endless·신규 모드 전체는 제외.",
+        "scope": "Windblown PC 단독 기본 활동 / 확인한 문서·영상 범위",
+        "confirmed_feature": {
+          "status": "confirmed",
+          "description": "도전 사이 강화·새 장비 접근과 희귀 아이템 획득 가능성 개선. 기본 공격력·체력의 영구 성장 전체를 확인한 것은 아님.",
+          "original_description": "실패한 도전 뒤 자원을 가지고 Ark로 돌아와 새 장비 접근과 영구 강화를 진행한다. 공식 공지에는 희귀 아이템을 얻을 가능성을 높이는 지속 강화도 있어 단순 콘텐츠 해금만의 설명과 구분한다. 모든 자원별 실패 손실·부가 모드의 계승 규칙은 미확인이다."
+        },
+        "unconfirmed_conditions": [
+          {
+            "status": "unknown",
+            "description": "강화에 필요한 반복 재화 수집의 부담"
+          },
+          {
+            "status": "unknown",
+            "description": "강화 없이 진행할 때의 난이도와 실질적 진행 가능성"
+          },
+          {
+            "status": "unknown",
+            "description": "특정 강화가 다음 구간의 명시적 진입 조건인지 여부"
+          }
+        ],
+        "observations": [
+          {
+            "seconds": [
+              80,
+              92
+            ],
+            "fact": "런 사이 Ark와 장비·강화 설명이 보인다. 외형 선택 화면과 전력 강화를 혼동하지 않는다."
+          }
+        ],
+        "interpretation_limit": "지속 강화가 존재한다는 사실만으로 선택지 해금이나 장기 진행 전체에 대한 비선호를 추론하지 않는다. 원래 Q08_b 응답과 활성 우려는 유지한다.",
+        "basis": "기존 객관 검수의 확인 범위와 기록된 미검증 조건을 설명. 신규 외부 검수나 실제 플레이 결과가 아님."
+      }
+    },
+    {
+      "appid": 2131010,
+      "question_id": "Q08",
+      "facet_id": "Q08_b",
+      "scope": "The Land Beneath Us PC 단독 기본 활동 / 확인한 문서·영상 범위",
+      "feature_source": {
+        "document": "recommender-mvp/experiments/post-2023-discovery-2026-11-15/2131010.features.json",
+        "document_sha256": "339eb797d0169abaa831b55b3a2280364d6be4fc81b9e3a00d50bff33836cd11",
+        "evidence_ref": "post2023_2131010_D5"
+      },
+      "short": "지속 능력 강화 (진행 의존성 미확인)",
+      "concern": "Soul-Tech의 최대 체력 증가 등 도전 사이에 유지되는 능력 강화가 있어 기존 장기 진행 선호와 충돌할 수 있습니다.",
+      "unconfirmed_summary": "반복 재화 수집 부담, 강화 없이 진행할 때의 난이도·가능성, 다음 구간의 필수 강화 조건은 미확인입니다.",
+      "review": {
+        "source": {
+          "document": "recommender-mvp/experiments/post-2023-discovery-2026-11-15/2131010.objective-review.json",
+          "document_sha256": "64e9de24667b6ad756755b5a6baa4c394319772480ff89835408c2c1fdba6845",
+          "locator": "/facts/D5"
+        },
+        "edition": "PC 기본판의 공식 Gameplay 101·현재 설명과 개발사의 출품·데모 자료를 대조. 관찰 영상의 정확한 빌드 번호는 미식별.",
+        "scope": "The Land Beneath Us PC 단독 기본 활동 / 확인한 문서·영상 범위",
+        "confirmed_feature": {
+          "status": "confirmed",
+          "description": "Soul-Tech의 최대 체력 강화와 도전 사이 지속 진행. 런 안의 강화 전체를 영구 강화로 해석하지 않음.",
+          "original_description": "구간 도전과 별도로 거점의 Soul-Tech 및 진행 선택이 지속된다. 공식 영상에 최대 체력 등의 강화 화면이 있으며 반복 원정으로 성장하는 구조를 개발사 자료와 대조했다. 구간 종료·사망·포기별 모든 소지품·재화 초기화는 별도 미확인이다."
+        },
+        "unconfirmed_conditions": [
+          {
+            "status": "unknown",
+            "description": "강화에 필요한 반복 재화 수집의 부담"
+          },
+          {
+            "status": "unknown",
+            "description": "강화 없이 진행할 때의 난이도와 실질적 진행 가능성"
+          },
+          {
+            "status": "unknown",
+            "description": "특정 강화가 다음 구간의 명시적 진입 조건인지 여부"
+          }
+        ],
+        "observations": [
+          {
+            "seconds": [
+              75,
+              80
+            ],
+            "fact": "SOUL-TECH UPGRADE에서 최대 체력 강화와 ANNWN PROGRESS 화면을 확인했다. 모든 영구 성장 비용이나 종료별 손실을 측정하지는 않았다."
+          }
+        ],
+        "interpretation_limit": "지속 강화가 존재한다는 사실만으로 선택지 해금이나 장기 진행 전체에 대한 비선호를 추론하지 않는다. 원래 Q08_b 응답과 활성 우려는 유지한다.",
+        "basis": "기존 객관 검수의 확인 범위와 기록된 미검증 조건을 설명. 신규 외부 검수나 실제 플레이 결과가 아님."
+      }
+    }
+  ]
+}

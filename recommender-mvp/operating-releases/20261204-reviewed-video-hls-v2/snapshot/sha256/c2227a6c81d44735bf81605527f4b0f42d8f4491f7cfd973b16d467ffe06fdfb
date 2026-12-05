@@ -1,0 +1,36 @@
+{
+  "document_type": "development_question_mapping_review",
+  "schema_version": "development-mapping-review/1",
+  "appid": 2849680,
+  "feature_sha256": "1c8cbdc1f639a8db2829d93494f1d00f9e945a9077ad31205895a38fa625abb3",
+  "bank_sha256": "30acbedc905f50cac89a0f23591cf12cc00535d006303dceac6a3ab916652253",
+  "reviews": [
+    {
+      "id": "reuse_Q02_a",
+      "target": {
+        "kind": "bank_facet",
+        "question_id": "Q02",
+        "facet_id": "Q02_a"
+      },
+      "disposition": "reuse_same_scope",
+      "semantic_text": "실시간으로 판단하고 반응하는 플레이",
+      "scope": "PC 단독 기본 도시 방어 / v0.808 기본 자동 사격과 조향",
+      "reason": "검수된 해당 국면의 동일한 의미만 연결. 다른 조작·성장·전체 호감으로 확장하지 않음.",
+      "reviewer": {
+        "id": "codex",
+        "reference": "user-request:2026-12-01:development-thirty-stage-two"
+      },
+      "meaning_match": "same",
+      "scope_match": "same",
+      "basis": "documented_mechanic",
+      "claims": [
+        {
+          "dimension": "D2",
+          "evidence_ref": "stage2_2849680_D2",
+          "excerpt": "다가오는 적과 탄막에 포탑을 조향하고 핵무기를 선택해 실시간으로 대응한다. 일시정지·강화 화면과 활성 전투의 시간 구조는 구분한다.",
+          "scope": "PC 단독 기본 도시 방어 / v0.808 기본 자동 사격과 조향"
+        }
+      ]
+    }
+  ]
+}

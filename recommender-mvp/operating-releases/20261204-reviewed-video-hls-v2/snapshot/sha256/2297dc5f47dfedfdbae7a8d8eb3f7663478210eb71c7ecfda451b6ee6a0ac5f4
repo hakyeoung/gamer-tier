@@ -1,0 +1,35 @@
+{
+  "document_type": "development_question_mapping_review",
+  "schema_version": "development-mapping-review/1",
+  "appid": 4914600,
+  "feature_sha256": "a4b861f564546b0f703d80829c1c2446c76ee32454d68c0286f9d2ed6e38682f",
+  "bank_sha256": "30acbedc905f50cac89a0f23591cf12cc00535d006303dceac6a3ab916652253",
+  "reviews": [
+    {
+      "id": "time_gap",
+      "target": {
+        "kind": "unexpressed_experience",
+        "experience_id": "study.time_4914600/1"
+      },
+      "disposition": "not_expressible",
+      "semantic_text": "기본적으로 매초 무작위 칸에 MSG가 떨어져 그 칸 아이템의 재사용 시간을 줄인다.",
+      "scope": "냄비 내부 배치",
+      "reason": "이 국면의 시간·조작 제약을 공유 질문으로 판단할 근거가 부족하다.",
+      "reviewer": {
+        "id": "codex",
+        "reference": "user-request:2026-12-02:development-thirty"
+      },
+      "meaning_match": "different",
+      "scope_match": "different",
+      "basis": "documented_mechanic",
+      "claims": [
+        {
+          "dimension": "D2",
+          "evidence_ref": "stage3_4914600_D2",
+          "scope": "냄비 내부 배치",
+          "excerpt": "기본적으로 매초 무작위 칸에 MSG가 떨어져 그 칸 아이템의 재사용 시간을 줄인다."
+        }
+      ]
+    }
+  ]
+}
