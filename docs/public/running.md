@@ -32,6 +32,6 @@ node recommender-mvp/operating-releases/build.mjs verify --output local/exact-bu
 
 925개 회귀와 22개 운영 검사는 별도 역사 fixture, 승인된 개발 입력, 이전 참조 릴리스와 private 이미지가 필요합니다. 공개한 테스트 코드가 모두 공개 checkout에서 실행된다는 뜻은 아닙니다.
 
-`npm run test:recommend:production`은 과거 고정 정책 경로 검사까지 포함하는 소유자용 전체 보존 명령입니다. 이번 단계에서는 비교 정책을 재실행하지 않고 기존 925·22와 빌드·복원만 따로 검증했습니다. 루트 package.json의 기존 명령과 엔진 표기는 역사 계약으로 보존했으며 이번 검증은 Node 24.11.1을 사용합니다.
+`npm run test:recommend:production`은 과거 고정 정책 경로 검사까지 포함하는 소유자용 전체 보존 명령입니다. 저장소 정리 3단계에서는 비교 정책을 재실행하지 않고 기존 925·22와 빌드·복원만 따로 검증했습니다. 이후 README·기술 문서 보완에서는 소스·데이터·테스트가 바뀌지 않은 것을 확인해 그 근거를 재사용하고 공개 smoke와 문서 검사만 수행합니다. 루트 package.json의 기존 명령과 엔진 표기는 역사 계약으로 보존했으며 이번 검증은 Node 24.11.1을 사용합니다.
 
 초기 Python 실험에는 CSV·Python 환경이, 경험 회상·공통 특징·B 결과 재집계에는 private fixed input·큰 결과가 필요합니다. 먼저 [복원 계약](ARCHIVE.md)과 runner 입력을 확인합니다. 원본 없이 새 결과를 만들어 과거 결과와 같다고 표시하지 않습니다. 유료 추출·실제 Steam 조회·새 정책 비교는 기본 실행 절차가 아닙니다.
