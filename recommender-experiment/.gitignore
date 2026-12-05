@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 results_real_user/
 results_filter_experiment/
+results_discovery_filter/
+results_multi_user_discovery/

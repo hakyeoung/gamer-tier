@@ -1,0 +1,186 @@
+[
+  {
+    "stage": 1,
+    "title": "Steam 추천의 초기 기준선",
+    "source_report": "recommender-experiment/README.md",
+    "sha256": "c3c90cff4f1c618fd6bc08adfb0b5319b0677c9d8b104c605dd69f87bff14a80",
+    "original_in_public_checkout": true,
+    "summary_only": false
+  },
+  {
+    "stage": 2,
+    "title": "특징 추출과 범위 축소의 근거",
+    "source_report": "feature-extraction-experiment/DATA_QUALITY_REPORT.md",
+    "sha256": "edc8cc25b288da1add28f496d0c681d76b1818c90b4be69d837e5435ebe342b6",
+    "original_in_public_checkout": false,
+    "summary_only": true
+  },
+  {
+    "stage": 3,
+    "title": "D1~D6 특징과 질문 계약",
+    "source_report": "questions/roguelike_10games_features_v010.md",
+    "sha256": "3dec659a3252b3f3ffd1bd336d4bfdfcbc21c29583fae0e39bc9a21ae48c2c73",
+    "original_in_public_checkout": false,
+    "summary_only": true
+  },
+  {
+    "stage": 4,
+    "title": "질문 선택·종료 정책 분석",
+    "source_report": "question-system-analysis-2026-11-20.md",
+    "sha256": "bcbb69106204f27b769fdb9a1cca106001963908285c39f0acfab1b11e6d646b",
+    "original_in_public_checkout": false,
+    "summary_only": true
+  },
+  {
+    "stage": 5,
+    "title": "관심 기반 정책 비교",
+    "source_report": "question-interest-policy-comparison-2026-11-21.md",
+    "sha256": "d5c1f69d57b4e1894a141f514719af934a823047c4ce000bcb1b165393c4631c",
+    "original_in_public_checkout": false,
+    "summary_only": true
+  },
+  {
+    "stage": 6,
+    "title": "Fine과 경로 경계 검증",
+    "source_report": "recommender-mvp/experiments/isolated-13-fine-2026-11-23/REPORT.md",
+    "sha256": "617e1ab6fbb65132d4d53afa07983bf7627a4abc201693e53912bee60e79554d",
+    "original_in_public_checkout": false,
+    "summary_only": true
+  },
+  {
+    "stage": 7,
+    "title": "개발 게임 1·2차 확장 및 경험 매트릭스",
+    "source_report": "recommender-mvp/development-expansion-stage2-2026-12-01/REPORT.md",
+    "sha256": "afbdd4f96aa32969e72b3f5435b50c96b2d2e8260c332fc7223b20ab928ec69f",
+    "original_in_public_checkout": false,
+    "summary_only": true
+  },
+  {
+    "stage": 8,
+    "title": "개발용30게임 확장",
+    "source_report": "recommender-mvp/development-expansion-stage3-2026-12-02/REPORT.md",
+    "sha256": "c4c59e64bec10ad64ca8cc787fd465bc864684bdb719a57dd84c44002844d0e9",
+    "original_in_public_checkout": false,
+    "summary_only": true
+  },
+  {
+    "stage": 9,
+    "title": "같은 참고 게임 사용자의 선호 구분",
+    "source_report": "recommender-mvp/anchor-reasons-study-2026-12-02/REPORT.md",
+    "sha256": "a5b9d31d6f81c9c2f63fd8a6579e9477c3a63d53bf05ddbe9a0c3f08304e4686",
+    "original_in_public_checkout": false,
+    "summary_only": true
+  },
+  {
+    "stage": 10,
+    "title": "경험 연결 연구",
+    "source_report": "recommender-mvp/experience-link-study-2026-12-03/REPORT.md",
+    "sha256": "bb0051603acad4e7f69eb1562703b5438b3aaa4790afcd37f40b30cc1d18df27",
+    "original_in_public_checkout": false,
+    "summary_only": true
+  },
+  {
+    "stage": 11,
+    "title": "회상 질문 vs 직접 질문",
+    "source_report": "recommender-mvp/experience-value-trial-2026-12-03/REPORT.md",
+    "sha256": "e856cc8500c0e191a585b636aec13ec824b3ae65aba0f68ca3b44e590bb95c37",
+    "original_in_public_checkout": false,
+    "summary_only": true
+  },
+  {
+    "stage": 12,
+    "title": "Fine 후보 탐색 분석",
+    "source_report": "recommender-mvp/fine-discovery-audit-2026-12-03/REPORT.md",
+    "sha256": "c1976c6489c8fcc275f78032b74b54ff7fad18964e04e69fc172063a954b097a",
+    "original_in_public_checkout": false,
+    "summary_only": true
+  },
+  {
+    "stage": 13,
+    "title": "공통 특징 개수 설계",
+    "source_report": "recommender-mvp/feature-discovery-design-2026-12-03/REPORT.md",
+    "sha256": "a15365e9c1674afcbf918ee772d04628a5447b6b92c88a5f66aa5e9c951ce25b",
+    "original_in_public_checkout": false,
+    "summary_only": true
+  },
+  {
+    "stage": 14,
+    "title": "공통·적응형 후보 탐색",
+    "source_report": "recommender-mvp/feature-discovery-trial-2026-12-03/REPORT.md",
+    "sha256": "5898b500af00e28108d5562809a0fdfdd3f0ed230450b7c22dd0cba0468cdeb6",
+    "original_in_public_checkout": false,
+    "summary_only": true
+  },
+  {
+    "stage": 15,
+    "title": "D2와 비교 특징 보강",
+    "source_report": "recommender-mvp/feature-data-enrichment-2026-12-03/REPORT.md",
+    "sha256": "5ed5c061d4d982e91a34f2d177e0ae20803ddaa6d8178e48d9af9e6c58f5b3c4",
+    "original_in_public_checkout": false,
+    "summary_only": true
+  },
+  {
+    "stage": 16,
+    "title": "Fine+공통 특징 결합",
+    "source_report": "recommender-mvp/fine-feature-hybrid-trial-2026-12-03/REPORT.md",
+    "sha256": "683f181d7ff5eb46f83d7f4ad468b088f5941d23dae165c2060025e5dc4d7bc3",
+    "original_in_public_checkout": false,
+    "summary_only": true
+  },
+  {
+    "stage": 17,
+    "title": "실제 사용자 테스트 배포",
+    "source_report": "recommender-mvp/user-test-deployment-2026-12-03/REPORT.md",
+    "sha256": "3a01d7618f4ff9f979e8f1be8aef7178b41f0eaeec26db9ffdf53708fd0e4a49",
+    "original_in_public_checkout": false,
+    "summary_only": true
+  },
+  {
+    "stage": 18,
+    "title": "Steam 입력 안내",
+    "source_report": "recommender-mvp/steam-profile-help-2026-12-04/REPORT.md",
+    "sha256": "a8462a1fdf37b34be95718a9a8abada56d7f0189338e7dc87ff01afa88aa4535",
+    "original_in_public_checkout": false,
+    "summary_only": true
+  },
+  {
+    "stage": 19,
+    "title": "비선호 이후 core 반복 분석",
+    "source_report": "recommender-mvp/avoid-core-audit-2026-12-04/REPORT.md",
+    "sha256": "d8ad73c2295f28a287db9533656b01e308b220445570d7ed248fd6803c8dc247",
+    "original_in_public_checkout": false,
+    "summary_only": true
+  },
+  {
+    "stage": 20,
+    "title": "비선호 하향과 질문 예산 비교",
+    "source_report": "recommender-mvp/budget-avoid-trial-2026-12-04/REPORT.md",
+    "sha256": "9fee4b7f735e864b79d5db72b2f3444addbf4754d7ae00c98475fdd9b56f6a35",
+    "original_in_public_checkout": false,
+    "summary_only": true
+  },
+  {
+    "stage": 21,
+    "title": "선택형 예산 실제 도입",
+    "source_report": "recommender-mvp/staged-budget-deployment-2026-12-04/REPORT.md",
+    "sha256": "8286eee2dd746578b8ea98028364cfabf7eb739dfa5063a74a37434cb080ef85",
+    "original_in_public_checkout": false,
+    "summary_only": true
+  },
+  {
+    "stage": 22,
+    "title": "영상37질문과 HLS 배포",
+    "source_report": "recommender-mvp/video-hls-deployment-2026-12-04/REPORT.md",
+    "sha256": "3a8a0116f513ecf570941b55855c370ed11517d8fb7e60a4a37cc15ca7689a43",
+    "original_in_public_checkout": false,
+    "summary_only": true
+  },
+  {
+    "stage": 23,
+    "title": "HLS 무음 원인과 최종v2",
+    "source_report": "recommender-mvp/video-hls-deployment-2026-12-04/AUDIO-CORRECTION.md",
+    "sha256": "722bc7b5ed8dafb46404985b7819d88884db97c4dbd6525021e69ae85c5d45b0",
+    "original_in_public_checkout": false,
+    "summary_only": true
+  }
+]
