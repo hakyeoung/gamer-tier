@@ -1,0 +1,697 @@
+{
+  "document_type": "development_feature_packet",
+  "schema_version": "development-feature-packet/1",
+  "feature_definition_version": "0.10",
+  "dataset_role": "development_only",
+  "games": [
+    {
+      "appid": 692890,
+      "name": "Roboquest",
+      "edition_scope": "기본판 PC 솔로 정규 런의 일반 무기 장착 클래스와 Basecamp. Steam PC 정식판. 공식 1.0(2023-11-07), Arsenal 1.2(2024-04-15), Endless 1.5(2024-11)와 이후 Mid-January 공지(2025-01-16)를 기준점으로 사용. 실행 빌드 번호는 미측정.",
+      "dimensions": {
+        "D1": {
+          "description": "플레이어가 1인칭 시점을 직접 움직여 조준·발사한다. 이동·점프·파워슬라이드로 탄막을 피하고, 클래스 능력에 따라 일부 배치한 드론의 공격은 자동으로 진행된다.",
+          "status": "confirmed",
+          "scope": "기본 PC 솔로 정규 런 / 일반 클래스 활성 전투",
+          "note": "패드 조준 보조와 달리 조준 방향 입력은 직접 한다. 드론은 rq_summon의 소환 사례에 한정.",
+          "evidence_ref": "rq_D1"
+        },
+        "D2": {
+          "description": "정규 런의 교전과 레벨 이동은 실시간이다. 적이 움직이고 탄을 쏘는 동안 이동·점프·조준·사격을 동시에 조절한다.",
+          "status": "confirmed",
+          "scope": "기본 PC 솔로 정규 런 / 활성 전투·레벨 이동",
+          "note": "퍼크 선택 화면의 시간·타이머와 정지 중 입력 예약은 미확인. Endless·협동은 별도.",
+          "evidence_ref": "rq_D2"
+        },
+        "D3": {
+          "description": "난수로 일부 구성이 달라지는 레벨에서 적과 보스를 향해 직접 조준·사격하고, 달리기·도약·슬라이드로 상대 탄막을 피하며 다음 구간으로 전진한다. 주운 무기와 레벨업 퍼크를 고르고, 일부 갈림길에서는 잠긴 경로·비밀 구역을 찾아 진입할 수 있다.",
+          "status": "confirmed",
+          "scope": "기본 PC 솔로 정규 런 / 교전·레벨 이동·경로 및 보상 선택",
+          "note": "rq_routes·rq_route_example·rq_perks 참조. 공식 설명의 중심은 교전이고 탐색도 실제로 발생한다. 비중과 경로의 자유도는 미측정.",
+          "evidence_ref": "rq_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "정규 런에서 무기를 얻고 교체하며, 레벨업 때 퍼크를 고른다. 특정 NPC는 기존 무기의 희귀도를 높이거나 접사를 추가한다.",
+            "status": "partial",
+            "scope": "기본 PC 솔로 정규 런 / 일반 무기 클래스·레벨업·NPC",
+            "note": "두 무기 교대와 퍼크 적용은 별개. 접사 중첩, 적용 무기 조건 및 특정 버전 교체 세부는 미확인.",
+            "evidence_ref": "rq_D4"
+          },
+          "growth_operations": [
+            {
+              "id": "rq_acquire_weapons",
+              "targets": [
+                "weapon"
+              ],
+              "action": "acquire",
+              "phases": [
+                "in_run"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "available_actions_change",
+                  "status": "confirmed",
+                  "value": "새 무기를 쓰면 사용할 공격 방식이 달라질 수 있다.",
+                  "evidence_refs": [
+                    "rq_D3",
+                    "rq_loot"
+                  ],
+                  "limits": []
+                }
+              ],
+              "status": "confirmed",
+              "value": "적이 떨어뜨린 무기를 주울 수 있다.",
+              "evidence_refs": [
+                "rq_D4"
+              ],
+              "limits": []
+            },
+            {
+              "id": "rq_acquire_perk",
+              "targets": [
+                "skill"
+              ],
+              "action": "acquire",
+              "phases": [
+                "in_run"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "available_actions_change",
+                  "status": "confirmed",
+                  "value": "선택한 퍼크는 이후 관련 업그레이드 선택을 연다.",
+                  "evidence_refs": [
+                    "rq_perks"
+                  ],
+                  "limits": []
+                }
+              ],
+              "status": "confirmed",
+              "value": "Guardian은 런 도중 레벨업 때 제시된 퍼크를 선택한다.",
+              "evidence_refs": [
+                "rq_D4",
+                "rq_perks"
+              ],
+              "limits": []
+            },
+            {
+              "id": "rq_replace",
+              "targets": [
+                "weapon"
+              ],
+              "action": "replace",
+              "phases": [
+                "in_run"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "버린 무기 대신 신규 무기를 운용할 수 있다.",
+                  "evidence_refs": [
+                    "rq_swap",
+                    "rq_D4"
+                  ],
+                  "limits": []
+                }
+              ],
+              "status": "confirmed",
+              "value": "무기를 직접 버리고 다른 무기를 주워 현재 구성을 바꿀 수 있다.",
+              "evidence_refs": [
+                "rq_D4",
+                "rq_swap"
+              ],
+              "limits": [
+                "일반 클래스의 수동 버리기·줍기. Superbot은 별도."
+              ]
+            },
+            {
+              "id": "rq_upgrade",
+              "targets": [
+                "weapon"
+              ],
+              "action": "upgrade",
+              "phases": [
+                "in_run",
+                "shop"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "높은 희귀도는 사용할 수 있는 접사 구성을 변화시킨다.",
+                  "evidence_refs": [
+                    "rq_arsenal"
+                  ],
+                  "limits": []
+                }
+              ],
+              "status": "confirmed",
+              "value": "해금된 Willy Wonder에게 재화를 지불하면 현재 무기의 희귀도를 높일 수 있다.",
+              "evidence_refs": [
+                "rq_arsenal"
+              ],
+              "limits": []
+            },
+            {
+              "id": "rq_remove_refine",
+              "targets": [
+                "weapon"
+              ],
+              "action": "remove_refine",
+              "phases": [
+                "in_run"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "버린 무기는 슬롯에서 빠져 다시 주울 수 있다.",
+                  "evidence_refs": [
+                    "rq_D4",
+                    "rq_swap"
+                  ],
+                  "limits": []
+                }
+              ],
+              "status": "confirmed",
+              "value": "소지 무기를 직접 버리는 입력이 있다.",
+              "evidence_refs": [
+                "rq_D4",
+                "rq_swap"
+              ],
+              "limits": [
+                "버리기만 확인. 접사 재굴림 비용이나 전 종류 제거 범위는 미확인."
+              ]
+            }
+          ],
+          "unresolved_actions": [],
+          "configuration_context": [
+            {
+              "status": "partial",
+              "value": "일반 클래스 PC 사례에서 무기 두 개의 휴대와 전환이 보고되었다.",
+              "evidence_refs": [
+                "rq_swap",
+                "rq_D4"
+              ],
+              "limits": [
+                "정확한 슬롯 상한과 슬롯이 찼을 때 자동 교체 UX는 문헌 범위 밖.",
+                "기본 Guardian에서 무기 2개 보유 후 세 번째를 줍고 슬롯·아이템 표시를 확인."
+              ]
+            },
+            {
+              "status": "confirmed",
+              "value": "기존 무기에 Perfume을 적용하면 접사를 하나 추가할 수 있다.",
+              "evidence_refs": [
+                "rq_arsenal"
+              ],
+              "limits": []
+            },
+            {
+              "status": "confirmed",
+              "value": "특정 소환수에는 아이템·퍼크의 보너스가 적용되고 소환수 공격이 특정 추가 효과를 전달한다.",
+              "evidence_refs": [
+                "rq_summon"
+              ],
+              "limits": [
+                "소환 시스템에 명시된 사례."
+              ]
+            },
+            {
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "비활성 무기 접사의 전역 적용, 같은 유형의 누적·덮기, 서로 다른 장비를 재료로 결합하는 전반 규칙은 미확인.",
+                "장착 전후·교체·접사 부여·각 발동 조건을 별개로 대조."
+              ]
+            }
+          ]
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "한 런은 기지 출발부터 여러 구역과 보스를 거치는 시도다. 파괴 시 기지로 복귀한다. 런 중 성장과 렌치로 구매한 기지 업그레이드·경로 해금을 구별한다.",
+            "status": "partial",
+            "scope": "기본 PC 솔로 정규 런 / Basecamp ↔ 런",
+            "note": "사망과 포기의 렌치 정산, Powercells 잔액, 과제 진행 저장 시점은 미확인.",
+            "evidence_ref": "rq_D5"
+          },
+          "challenge_units": [
+            {
+              "id": "run",
+              "kind": "run",
+              "parent_unit_id": null,
+              "status": "confirmed",
+              "value": "Basecamp에서 시작해 레벨들과 보스를 거치는 한 시도다.",
+              "evidence_refs": [
+                "rq_D5",
+                "rq_D3"
+              ],
+              "limits": []
+            },
+            {
+              "id": "boss_battle",
+              "kind": "battle",
+              "parent_unit_id": "run",
+              "status": "confirmed",
+              "value": "런 내부에서 보스와 교전한다.",
+              "evidence_refs": [
+                "rq_D3"
+              ],
+              "limits": []
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "rq_death_reset",
+              "trigger": "death",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "partial",
+                "value": "파괴로 현재 런을 끝내고 기지로 귀환한다. 새 런에서 스타터 무기와 해당 런 레벨업을 사용한다.",
+                "evidence_refs": [
+                  "rq_D5",
+                  "rq_workshop",
+                  "rq_perks"
+                ],
+                "limits": [
+                  "종료 순간 무기·레벨은 기존 런에 속한다. Powercells·기타 아이템 전체 손실은 미확인.",
+                  "실제 사망 화면과 새 출발의 무기·레벨·Powercells를 비교."
+                ]
+              },
+              "retained_state": {
+                "status": "partial",
+                "value": "구매한 기지 업그레이드는 이후 런에서 이용 가능하다.",
+                "evidence_refs": [
+                  "rq_D5",
+                  "rq_workshop"
+                ],
+                "limits": [
+                  "미지출 렌치 전량 및 런 종료 보너스 지급 조건은 미확인.",
+                  "사망 시 렌치 차감·지급 전후와 당시 퀘스트 상태를 기록."
+                ]
+              }
+            },
+            {
+              "id": "rq_abandonment",
+              "trigger": "abandonment",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "메뉴 포기로 초래되는 런 내 자원 손실은 미확인.",
+                  "Save & Quit과 정규 런 포기를 구분해 확인."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "포기 시 얻은 렌치와 도중 해금의 저장 시점이 미확인.",
+                  "사망 시의 정산과 포기 시 정산을 별도 비교."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [
+            {
+              "id": "rq_workshop_power",
+              "kind": "existing_power",
+              "from_unit_id": "run",
+              "to_unit_id": "run",
+              "state": {
+                "status": "confirmed",
+                "value": "구매한 Workshop 업그레이드의 시작 장비·선택 보너스가 후속 런에 반영된다.",
+                "evidence_refs": [
+                  "rq_D5",
+                  "rq_workshop"
+                ],
+                "limits": []
+              },
+              "condition": {
+                "status": "confirmed",
+                "value": "Basecamp Workshop에서 렌치로 해당 업그레이드를 산다.",
+                "evidence_refs": [
+                  "rq_workshop"
+                ],
+                "limits": []
+              }
+            },
+            {
+              "id": "rq_route_access",
+              "kind": "content_access",
+              "from_unit_id": "run",
+              "to_unit_id": "run",
+              "state": {
+                "status": "confirmed",
+                "value": "일부 해금한 레벨 경로는 후속 런에서 접근 가능하다.",
+                "evidence_refs": [
+                  "rq_routes",
+                  "rq_route_example"
+                ],
+                "limits": []
+              },
+              "condition": {
+                "status": "confirmed",
+                "value": "열쇠 획득 등 해당 문에 필요한 조건을 충족한다.",
+                "evidence_refs": [
+                  "rq_routes",
+                  "rq_route_example"
+                ],
+                "limits": []
+              }
+            }
+          ],
+          "progression": [
+            {
+              "id": "rq_basecamp_growth",
+              "kind": "power_development",
+              "unit_id": "run",
+              "targets": [
+                "base"
+              ],
+              "condition": {
+                "status": "confirmed",
+                "value": "런에서 획득한 렌치를 Basecamp Workshop에 투자한다.",
+                "evidence_refs": [
+                  "rq_D5",
+                  "rq_workshop"
+                ],
+                "limits": []
+              },
+              "effect": {
+                "status": "confirmed",
+                "value": "이후 런의 선택 또는 기지 기능을 확장하는 영구 업그레이드가 적용된다.",
+                "evidence_refs": [
+                  "rq_D5",
+                  "rq_workshop"
+                ],
+                "limits": []
+              }
+            },
+            {
+              "id": "rq_route_unlock",
+              "kind": "content_unlock",
+              "unit_id": "run",
+              "targets": [
+                "route"
+              ],
+              "condition": {
+                "status": "confirmed",
+                "value": "해당 레벨의 NPC 과제나 경로 조건을 완수한다.",
+                "evidence_refs": [
+                  "rq_routes",
+                  "rq_route_example"
+                ],
+                "limits": []
+              },
+              "effect": {
+                "status": "confirmed",
+                "value": "조건을 만족한 일부 레벨·문에 접근할 수 있다.",
+                "evidence_refs": [
+                  "rq_routes",
+                  "rq_route_example"
+                ],
+                "limits": []
+              }
+            }
+          ],
+          "unresolved": [
+            {
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "종료 사건별 렌치 지급·잔액 보존과 당해 런 Powercells 잔액을 분리 측정하지 못했다.",
+                "정상 종료, 일반 사망, 수동 포기, Save & Quit 재개에서 각각 확인."
+              ]
+            }
+          ]
+        },
+        "D6A": {
+          "description": "런 중 처음 제시되는 일부 퍼크·아이템에 New가 붙고, 런 밖 클래스 선택기에서 이미 골랐던 퍼크를 볼 수 있다. 기지 박물관은 해금한 적·무기 정보를 열람하게 한다.",
+          "status": "partial",
+          "scope": "기본 PC 솔로 정규 런 / 후보 선택·기지 조회",
+          "note": "실시간 적 공격 예고와 무기 선택 전 접사·비교 UI의 현 빌드 표시 범위는 미확인.",
+          "evidence_ref": "rq_D6A"
+        },
+        "D6B": {
+          "description": "레벨에서 비밀 구역이나 잠긴 문을 찾아 접근하고, NPC 과제에서 필요한 물건이나 행동을 찾아 일부 진입 조건을 해결한다.",
+          "status": "partial",
+          "scope": "기본 PC 솔로 정규 런 / 경로·과제 발견",
+          "note": "rq_route_example·rq_routes 대조. 지시가 이미 주어진 조건과 직접 알아내야 하는 조건의 경계 및 적 패턴 학습 부담은 미확인.",
+          "evidence_ref": "rq_D6B"
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "rq_D1",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "2023-11-07 / 1.0 Patch Notes > Gameplay, Player, Gamepad, Tutorial",
+      "excerpt": "마우스 사격 입력, 이동에 따른 점프, 패드 조준 보조와 Powerslide 튜토리얼이 명시된다.",
+      "url": "https://store.steampowered.com/news/posts/?appgroupname=Roboquest&appids=692890&enddate=1703194024&feed=steam_community_announcements",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "개발사 Steam 패치 노트 · 조준은 방향 입력을 의미한다. 모든 총기의 ADS 또는 자동화는 별도."
+      ]
+    },
+    {
+      "id": "rq_D2",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "About This Game > Fast Movement / Run, fall, run again",
+      "excerpt": "달리고 점프하며 적 탄막을 회피하는 와중에 사격하는 활성 전투다.",
+      "url": "https://store.steampowered.com/app/692890/Roboquest/",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "공식 Steam · 교전 국면의 실시간 동시 진행. 메뉴나 퍼크 화면은 별도."
+      ]
+    },
+    {
+      "id": "rq_D3",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "About This Game > 첫 설명 / Fast Movement / Build Customization / Random Levels",
+      "excerpt": "배치된 구간과 무작위 구간을 섞은 레벨에서 빠른 이동·직접 사격을 반복하고 보스를 돌파하며 무기·클래스 강화를 고른다.",
+      "url": "https://store.steampowered.com/app/692890/Roboquest/",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "공식 Steam · 기본 런의 핵심. 탐험과 교전의 시간 비율은 알 수 없음."
+      ]
+    },
+    {
+      "id": "rq_routes",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "1.0 Patch Notes > Quests / Levels (hidden areas, keys and doors)",
+      "excerpt": "레벨 진행 중 비밀 구역과 잠긴 문이 있으며, 일부 NPC 과제에서 레벨 열쇠를 해금한다.",
+      "url": "https://store.steampowered.com/news/posts/?appgroupname=Roboquest&appids=692890&enddate=1703194024&feed=steam_community_announcements",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "개발사 Steam 패치 노트 + 커뮤니티 위키 대조 · 실제 분기 사례는 rq_route_example. 모든 레벨의 분기 폭은 미확인."
+      ]
+    },
+    {
+      "id": "rq_route_example",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Unlockables > Ruins Entrance / Quarry Entrance",
+      "excerpt": "Canyon에서 문을 선택하며, 특정 진행 조건을 만족해야 하는 이후 경로가 있다.",
+      "url": "https://roboquest.wiki.gg/wiki/Unlockables",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "커뮤니티 위키 · 정규 런 경로 사례. 단계별 UI와 모든 진입 조건은 별도."
+      ]
+    },
+    {
+      "id": "rq_D4",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "1.0 Patch Notes > General, Player, Classes",
+      "excerpt": "적에게서 무기를 얻을 수 있고 Drop Weapon 입력과 Perk Selector가 있다. 클래스의 런 중 퍼크 선택 이력이 이후 선택기에 나타난다.",
+      "url": "https://store.steampowered.com/news/posts/?appgroupname=Roboquest&appids=692890&enddate=1703194024&feed=steam_community_announcements",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "개발사 Steam 패치 노트 · 획득·버리기·퍼크 선택. 슬롯 최대치나 교체 시 처리 순서는 별도."
+      ]
+    },
+    {
+      "id": "rq_perks",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Guardian > Perks / Upgrades",
+      "excerpt": "Guardian은 런에서 레벨이 오르면 퍼크를 선택하고, 선택한 퍼크가 이후에 선택할 수 있는 관련 업그레이드를 연다.",
+      "url": "https://roboquest.wiki.gg/wiki/Guardian",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "커뮤니티 위키 · Guardian 기본 런 예시. 구버전 위키와 표기 레벨 차이가 있어 수치 생략."
+      ]
+    },
+    {
+      "id": "rq_swap",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "How to change weapon slots? (PC) > 두 슬롯과 Drop 입력에 대한 본문·답변",
+      "excerpt": "일반 클래스 PC 조작 사례에서 두 무기를 휴대하고 하나를 버린 뒤 다른 무기를 줍는 순서가 보고된다.",
+      "url": "https://www.reddit.com/r/Roboquest/comments/196ovv1",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "PC 플레이어 조작 보고 · 커뮤니티 단일 사례. 공식 Drop 입력 및 패치의 드롭된 픽업과 대조. 자동 교체 UX와 전 클래스 슬롯 상한 미확인."
+      ]
+    },
+    {
+      "id": "rq_loot",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "본문 중 Collecting wrenches / keys to new zones / weapon selection",
+      "excerpt": "런 중 장비·강화 선택, 열쇠가 필요한 지역, 기지에서 다음 시도의 선택을 넓히는 진행을 설명한다.",
+      "url": "https://godisageek.com/reviews/roboquest-review/",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "기존 조사 출처 재확인 · God is a Geek 정식 출시판 직접 플레이 · 2023년 정식판 관찰. 협동 스케일링·이후 패치 차이는 별도."
+      ]
+    },
+    {
+      "id": "rq_arsenal",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "2024-04-15 / Arsenal Update > New Friend Bots / Patch-Notes 1.2",
+      "excerpt": "Willy Wonder는 Powercells로 기존 무기의 희귀도를 올리거나 Perfume으로 접사 하나를 부여한다. 기지 업그레이드가 등장 조건이다.",
+      "url": "https://store.steampowered.com/news/posts/?appids=692890&enddate=1716476864&feed=steam_community_announcements",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "개발사 Steam 패치 노트 · 가격·희귀도별 예외·Endless 규칙은 적용하지 않음."
+      ]
+    },
+    {
+      "id": "rq_summon",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Arsenal Update Patch-Notes 1.2 > Gameplay > Summon",
+      "excerpt": "일부 아이템·퍼크는 소환수에 보너스를 주며, 소환수의 공격이 플레이어가 보유한 추가 효과를 적용할 수 있도록 수정됐다.",
+      "url": "https://store.steampowered.com/news/posts/?appids=692890&enddate=1716476864&feed=steam_community_announcements",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "개발사 Steam 패치 노트 · 명시된 소환물·효과 범위. 무기 두 개의 효과가 동시에 적용됨을 뜻하지 않음."
+      ]
+    },
+    {
+      "id": "rq_D5",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "About This Game > Run, fall, run again / Persistent Upgrades",
+      "excerpt": "파괴되면 Basecamp로 돌아가며, 런에서 얻은 렌치는 다음 도전에도 영향을 주는 기지 업그레이드에 쓴다.",
+      "url": "https://store.steampowered.com/app/692890/Roboquest/",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "공식 Steam · 파괴 후 귀환과 영구 업그레이드. 실패 유형별 렌치 정산은 별도."
+      ]
+    },
+    {
+      "id": "rq_workshop",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Workshop > Overview / Starter Pack / Max-imum Engineering",
+      "excerpt": "기지 Workshop의 렌치 구매는 영구적이고, 구매에 따라 향후 시작 무기나 퍼크 선택 범위를 넓힐 수 있다.",
+      "url": "https://roboquest.wiki.gg/wiki/Workshop",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "커뮤니티 위키 · 수치 대신 영구 효과·선택지 변화만 사용."
+      ]
+    },
+    {
+      "id": "rq_D6A",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "1.0 Patch Notes > Museum / Classes / Interface",
+      "excerpt": "이미 선택한 퍼크는 클래스 선택기에서 미리 볼 수 있고, 처음 만난 퍼크·아이템 후보에는 New 표시가 있다. 박물관은 해금한 항목을 열람한다.",
+      "url": "https://store.steampowered.com/news/posts/?appgroupname=Roboquest&appids=692890&enddate=1703194024&feed=steam_community_announcements",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "개발사 Steam 패치 노트 · 플레이 도중 표시와 런 밖 열람을 구별."
+      ]
+    },
+    {
+      "id": "rq_D6B",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "1.0 Patch Notes > Quests / Levels / Museum",
+      "excerpt": "일부 레벨은 숨겨진 구역을 포함하고 NPC 과제에는 특정 물건을 찾아 건네거나 행동을 수행해야 하는 사례가 있다.",
+      "url": "https://store.steampowered.com/news/posts/?appgroupname=Roboquest&appids=692890&enddate=1703194024&feed=steam_community_announcements",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "개발사 Steam 패치 노트 · 찾기 자체와 힌트 없이 작동 조건을 추론하는 것은 별도. rq_route_example 대조."
+      ]
+    },
+    {
+      "id": "rq_endless",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Endless Patch-Notes v1.5 > Main Changes / General / Mid-January Patch",
+      "excerpt": "Endless는 별도 적 밀집 레벨과 성장 규칙을 적용한다. 1.5 이후 Save & Quit 지원이 기록된다.",
+      "url": "https://store.steampowered.com/oldnews/?appgroupname=Roboquest&appids=692890&feed=steam_community_announcements",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "개발사 Steam 패치 노트 · Endless는 범위 밖. Save & Quit과 런 포기는 별개."
+      ]
+    },
+    {
+      "id": "rq_super",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "2024-06-06 / Super Update is Live! > Superbot",
+      "excerpt": "Superbot은 무기 장착 대신 무기를 소비하는 클래스 예외다.",
+      "url": "https://store.steampowered.com/news/posts/?appids=692890&enddate=1723640503&feed=steam_community_announcements",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "개발사 Steam 패치 노트 · 일반 클래스의 무기 교체에 확대하지 않음."
+      ]
+    }
+  ]
+}

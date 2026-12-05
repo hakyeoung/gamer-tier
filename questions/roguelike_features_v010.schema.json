@@ -1,0 +1,1455 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Roguelike development features and separate user observations v0.10",
+  "description": "개발용 특징은 추천 판단에서 설명·상태·범위·출처 부분집합을 읽는다. 사용자 경험은 별도 보관하며 자동 적용하지 않음. unknown은 부재가 아님.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/features"
+    },
+    {
+      "$ref": "#/$defs/experiences"
+    }
+  ],
+  "$defs": {
+    "fact": {
+      "type": "object",
+      "properties": {
+        "status": {
+          "enum": [
+            "confirmed",
+            "partial",
+            "unknown"
+          ]
+        },
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "limits": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "status",
+        "value",
+        "evidence_refs",
+        "limits"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "unknown"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              },
+              "limits": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "value": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence_refs": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "partial"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "limits": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            }
+          }
+        }
+      ]
+    },
+    "legacy": {
+      "type": "object",
+      "properties": {
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "confirmed",
+            "partial",
+            "unknown"
+          ]
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence_ref": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "description",
+        "status",
+        "scope",
+        "note",
+        "evidence_ref"
+      ],
+      "additionalProperties": false
+    },
+    "growthOperation": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "targets": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "card",
+              "deck",
+              "item",
+              "relic",
+              "weapon",
+              "skill",
+              "hero",
+              "armor",
+              "equipment",
+              "party",
+              "wand",
+              "spell",
+              "pilot",
+              "mech",
+              "base",
+              "character",
+              "difficulty",
+              "route"
+            ]
+          },
+          "minItems": 1
+        },
+        "action": {
+          "enum": [
+            "acquire",
+            "replace",
+            "upgrade",
+            "remove_refine"
+          ]
+        },
+        "phases": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "in_run",
+              "before_expedition",
+              "campaign_management",
+              "between_waves",
+              "shop",
+              "rest_site",
+              "between_regions",
+              "between_dives"
+            ]
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "unit_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "results": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/growthResult"
+          },
+          "minItems": 1
+        },
+        "status": {
+          "enum": [
+            "confirmed",
+            "partial",
+            "unknown"
+          ]
+        },
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "limits": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "targets",
+        "action",
+        "phases",
+        "unit_id",
+        "results",
+        "status",
+        "value",
+        "evidence_refs",
+        "limits"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "unknown"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              },
+              "limits": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "value": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence_refs": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "partial"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "limits": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            }
+          }
+        }
+      ]
+    },
+    "growthResult": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "enum": [
+            "stat_change",
+            "available_actions_change",
+            "composition_change",
+            "scoring_change"
+          ]
+        },
+        "status": {
+          "enum": [
+            "confirmed",
+            "partial",
+            "unknown"
+          ]
+        },
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "limits": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "type",
+        "status",
+        "value",
+        "evidence_refs",
+        "limits"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "unknown"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              },
+              "limits": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "value": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence_refs": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "partial"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "limits": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            }
+          }
+        }
+      ]
+    },
+    "unresolvedAction": {
+      "type": "object",
+      "properties": {
+        "action": {
+          "enum": [
+            "acquire",
+            "replace",
+            "upgrade",
+            "remove_refine"
+          ]
+        },
+        "status": {
+          "const": "unknown"
+        },
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "limits": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "action",
+        "status",
+        "value",
+        "evidence_refs",
+        "limits"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "unknown"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              },
+              "limits": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "value": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence_refs": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "partial"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "limits": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            }
+          }
+        }
+      ]
+    },
+    "unit": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "run",
+            "campaign",
+            "expedition",
+            "wave",
+            "ante",
+            "blind",
+            "battle",
+            "quest",
+            "dive",
+            "ongoing_operation"
+          ]
+        },
+        "parent_unit_id": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "confirmed",
+            "partial",
+            "unknown"
+          ]
+        },
+        "value": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        },
+        "limits": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "parent_unit_id",
+        "status",
+        "value",
+        "evidence_refs",
+        "limits"
+      ],
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "unknown"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "null"
+              },
+              "limits": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "value": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence_refs": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "partial"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "limits": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              }
+            }
+          }
+        }
+      ]
+    },
+    "reset": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "trigger": {
+          "enum": [
+            "failure",
+            "abandonment",
+            "death",
+            "hero_death",
+            "oxygen_depletion",
+            "new_attempt"
+          ]
+        },
+        "unit_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lost_state": {
+          "$ref": "#/$defs/fact"
+        },
+        "retained_state": {
+          "$ref": "#/$defs/fact"
+        }
+      },
+      "required": [
+        "id",
+        "trigger",
+        "unit_id",
+        "lost_state",
+        "retained_state"
+      ],
+      "additionalProperties": false
+    },
+    "persistent": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "content_access",
+            "existing_power",
+            "conditional_carryover"
+          ]
+        },
+        "from_unit_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "to_unit_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "state": {
+          "$ref": "#/$defs/fact"
+        },
+        "condition": {
+          "$ref": "#/$defs/fact"
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "from_unit_id",
+        "to_unit_id",
+        "state",
+        "condition"
+      ],
+      "additionalProperties": false
+    },
+    "progression": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "content_unlock",
+            "difficulty_unlock",
+            "power_development"
+          ]
+        },
+        "unit_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "targets": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "card",
+              "deck",
+              "item",
+              "relic",
+              "weapon",
+              "skill",
+              "hero",
+              "armor",
+              "equipment",
+              "party",
+              "wand",
+              "spell",
+              "pilot",
+              "mech",
+              "base",
+              "character",
+              "difficulty",
+              "route"
+            ]
+          },
+          "minItems": 1
+        },
+        "condition": {
+          "$ref": "#/$defs/fact"
+        },
+        "effect": {
+          "$ref": "#/$defs/fact"
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "unit_id",
+        "targets",
+        "condition",
+        "effect"
+      ],
+      "additionalProperties": false
+    },
+    "evidence": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "legacy_feature",
+            "external_mechanic"
+          ]
+        },
+        "document": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "document_sha256": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "excerpt": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "accessed_on": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "verification": {
+          "enum": [
+            "local_v09_row",
+            "web_search_page_content"
+          ]
+        },
+        "limits": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "document",
+        "document_sha256",
+        "locator",
+        "excerpt",
+        "url",
+        "accessed_on",
+        "verification",
+        "limits"
+      ],
+      "additionalProperties": false
+    },
+    "case": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "appid": {
+          "type": "integer"
+        },
+        "case_type": {
+          "const": "item_acquisition"
+        },
+        "recommendation_use": {
+          "const": "excluded"
+        },
+        "generalization": {
+          "const": "single_documented_case_only"
+        },
+        "event": {
+          "$ref": "#/$defs/fact"
+        },
+        "capability_change": {
+          "$ref": "#/$defs/fact"
+        },
+        "reward_impact": {
+          "$ref": "#/$defs/fact"
+        },
+        "solution_shift": {
+          "$ref": "#/$defs/fact"
+        }
+      },
+      "required": [
+        "id",
+        "appid",
+        "case_type",
+        "recommendation_use",
+        "generalization",
+        "event",
+        "capability_change",
+        "reward_impact",
+        "solution_shift"
+      ],
+      "additionalProperties": false
+    },
+    "game": {
+      "type": "object",
+      "properties": {
+        "appid": {
+          "type": "integer"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "edition_scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dimensions": {
+          "type": "object",
+          "properties": {
+            "D1": {
+              "$ref": "#/$defs/legacy"
+            },
+            "D2": {
+              "$ref": "#/$defs/legacy"
+            },
+            "D3": {
+              "$ref": "#/$defs/legacy"
+            },
+            "D4": {
+              "type": "object",
+              "properties": {
+                "legacy_v09": {
+                  "$ref": "#/$defs/legacy"
+                },
+                "growth_operations": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/growthOperation"
+                  },
+                  "minItems": 0
+                },
+                "unresolved_actions": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/unresolvedAction"
+                  },
+                  "minItems": 0
+                },
+                "configuration_context": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/fact"
+                  },
+                  "minItems": 0
+                }
+              },
+              "required": [
+                "legacy_v09",
+                "growth_operations",
+                "unresolved_actions",
+                "configuration_context"
+              ],
+              "additionalProperties": false
+            },
+            "D5": {
+              "type": "object",
+              "properties": {
+                "legacy_v09": {
+                  "$ref": "#/$defs/legacy"
+                },
+                "challenge_units": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/unit"
+                  },
+                  "minItems": 1
+                },
+                "reset_events": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/reset"
+                  },
+                  "minItems": 2
+                },
+                "persistent_state": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/persistent"
+                  },
+                  "minItems": 0
+                },
+                "progression": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/progression"
+                  },
+                  "minItems": 0
+                },
+                "unresolved": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/$defs/fact"
+                  },
+                  "minItems": 0
+                }
+              },
+              "required": [
+                "legacy_v09",
+                "challenge_units",
+                "reset_events",
+                "persistent_state",
+                "progression",
+                "unresolved"
+              ],
+              "additionalProperties": false
+            },
+            "D6A": {
+              "$ref": "#/$defs/legacy"
+            },
+            "D6B": {
+              "$ref": "#/$defs/legacy"
+            }
+          },
+          "required": [
+            "D1",
+            "D2",
+            "D3",
+            "D4",
+            "D5",
+            "D6A",
+            "D6B"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "appid",
+        "name",
+        "edition_scope",
+        "dimensions"
+      ],
+      "additionalProperties": false
+    },
+    "features": {
+      "type": "object",
+      "properties": {
+        "$schema": {
+          "type": "string",
+          "minLength": 1
+        },
+        "document_type": {
+          "const": "internal_game_features"
+        },
+        "schema_version": {
+          "const": "0.10"
+        },
+        "created": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dataset_role": {
+          "const": "development_only"
+        },
+        "runtime_integration": {
+          "const": "recommendation_readonly_subset"
+        },
+        "validation_games_accessed": {
+          "const": false
+        },
+        "dimension_model": {
+          "type": "object",
+          "properties": {
+            "top_level": {
+              "const": [
+                "D1",
+                "D2",
+                "D3",
+                "D4",
+                "D5",
+                "D6"
+              ]
+            },
+            "D6_subdimensions": {
+              "const": [
+                "D6A",
+                "D6B"
+              ]
+            }
+          },
+          "required": [
+            "top_level",
+            "D6_subdimensions"
+          ],
+          "additionalProperties": false
+        },
+        "primary_review_appids": {
+          "const": [
+            250900,
+            262060,
+            646570
+          ]
+        },
+        "review_basis": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "limits": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "path",
+            "sha256",
+            "limits"
+          ],
+          "additionalProperties": false
+        },
+        "compatibility_snapshot": {
+          "type": "object",
+          "properties": {
+            "protected_sha256": {
+              "type": "object",
+              "minProperties": 1,
+              "additionalProperties": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            },
+            "evaluation_sha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "evaluation_serialization": {
+              "type": "string",
+              "minLength": 1
+            },
+            "emitted_evidence": {
+              "const": 40
+            },
+            "positive_evidence": {
+              "const": 38
+            },
+            "concern_evidence": {
+              "const": 2
+            },
+            "question_order": {
+              "const": [
+                "Q04",
+                "Q01",
+                "Q02",
+                "Q06",
+                "Q08"
+              ]
+            }
+          },
+          "required": [
+            "protected_sha256",
+            "evaluation_sha256",
+            "evaluation_serialization",
+            "emitted_evidence",
+            "positive_evidence",
+            "concern_evidence",
+            "question_order"
+          ],
+          "additionalProperties": false
+        },
+        "interpretation_rules": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidence"
+          },
+          "minItems": 1
+        },
+        "games": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/game"
+          },
+          "minItems": 10,
+          "maxItems": 10
+        },
+        "auxiliary_cases": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/case"
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "$schema",
+        "document_type",
+        "schema_version",
+        "created",
+        "dataset_role",
+        "runtime_integration",
+        "validation_games_accessed",
+        "dimension_model",
+        "primary_review_appids",
+        "review_basis",
+        "compatibility_snapshot",
+        "interpretation_rules",
+        "evidence",
+        "games",
+        "auxiliary_cases"
+      ],
+      "additionalProperties": false
+    },
+    "experiences": {
+      "type": "object",
+      "properties": {
+        "$schema": {
+          "type": "string",
+          "minLength": 1
+        },
+        "document_type": {
+          "const": "user_experience_observations"
+        },
+        "schema_version": {
+          "const": "0.10"
+        },
+        "created": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dataset_role": {
+          "const": "development_only"
+        },
+        "runtime_integration": {
+          "const": "none"
+        },
+        "source": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "kind": {
+              "const": "user_reported_manual_review"
+            },
+            "limits": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "path",
+            "sha256",
+            "kind",
+            "limits"
+          ],
+          "additionalProperties": false
+        },
+        "observations": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "appid": {
+                "type": "integer"
+              },
+              "event_type": {
+                "enum": [
+                  "growth_experience",
+                  "reward_acquisition",
+                  "restart_decision",
+                  "unlock_experience",
+                  "combat_experience",
+                  "combat_dodge",
+                  "combat_critical_hit",
+                  "combat_deaths_door_resistance"
+                ]
+              },
+              "reported_relation": {
+                "enum": [
+                  "positive",
+                  "negative",
+                  "coping"
+                ]
+              },
+              "statement": {
+                "type": "string",
+                "minLength": 1
+              },
+              "context": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_pointer": {
+                "type": "string",
+                "minLength": 1
+              },
+              "linked_record_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "experience_status": {
+                "const": "reported"
+              },
+              "objective_feature_status": {
+                "const": "unknown"
+              },
+              "recommendation_use": {
+                "const": "excluded"
+              }
+            },
+            "required": [
+              "id",
+              "appid",
+              "event_type",
+              "reported_relation",
+              "statement",
+              "context",
+              "source_pointer",
+              "linked_record_ids",
+              "experience_status",
+              "objective_feature_status",
+              "recommendation_use"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "$schema",
+        "document_type",
+        "schema_version",
+        "created",
+        "dataset_role",
+        "runtime_integration",
+        "source",
+        "observations"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

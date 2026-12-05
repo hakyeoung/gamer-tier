@@ -1,0 +1,389 @@
+{
+  "document_type": "development_feature_packet",
+  "schema_version": "development-feature-packet/1",
+  "feature_definition_version": "0.10",
+  "dataset_role": "development_only",
+  "games": [
+    {
+      "appid": 4914600,
+      "name": "Pot's On!",
+      "edition_scope": "냄비 내부 배치",
+      "dimensions": {
+        "D1": {
+          "description": "제한된 칸에 재료를 배치해 시너지를 만든다.",
+          "status": "confirmed",
+          "scope": "냄비 내부 배치",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_4914600_D1"
+        },
+        "D2": {
+          "description": "상점·노드에서 아이템을 선택하고 제한된 냄비 칸에 배치한다. 효과는 재사용 주기에 따라 자동 발동하고 MSG가 주기를 줄인다. 자동 시간 경과를 전투 차례나 필수 실시간 반응과 동일시하지 않는다.",
+          "status": "confirmed",
+          "scope": "냄비 내부 배치",
+          "note": "선택·배치와 자동 해결의 국면 구분. 전투 중 배치 변경 가능 여부와 모든 선택창 정지는 미확인. 기존 시간 선호 계약 부재. 원래 기록은 이전 릴리스에 보존.",
+          "evidence_ref": "enrich_4914600_pot_store"
+        },
+        "D3": {
+          "description": "상점을 다시 굴리고 재료를 배치해 아이템 발동을 앞당긴다.",
+          "status": "confirmed",
+          "scope": "냄비 내부 배치",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_4914600_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "상점에서 아이템을 선택해 냄비 구성을 만든다. 보유와 실제 칸 배치를 구분한다. 재굴림은 제시 선택지 변경이며 자동으로 아이템 획득이나 강화가 아니다.",
+            "status": "partial",
+            "scope": "냄비 내부 배치",
+            "note": "확인된 원자만 추가. 나머지 성장 조작·모든 중첩/소비 규칙은 미확인.",
+            "evidence_ref": "enrich_4914600_pot_store"
+          },
+          "growth_operations": [
+            {
+              "id": "enrich_4914600_acquire_0",
+              "action": "acquire",
+              "targets": [
+                "item"
+              ],
+              "phases": [
+                "in_run",
+                "shop"
+              ],
+              "unit_id": "run",
+              "status": "confirmed",
+              "value": "상점에서 구성할 아이템을 고른다.",
+              "evidence_refs": [
+                "enrich_4914600_pot_store"
+              ],
+              "limits": [
+                "보유·선택 변화이며 모든 장착·적용·효과 중첩을 확정하지 않음."
+              ],
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "보유해 배치할 아이템 구성이 바뀐다.",
+                  "evidence_refs": [
+                    "enrich_4914600_pot_store"
+                  ],
+                  "limits": []
+                }
+              ]
+            }
+          ],
+          "unresolved_actions": [
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 행위의 적용·비용·결과를 독립적으로 확인하지 않음. 부재 주장이 아님."
+              ]
+            },
+            {
+              "action": "upgrade",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 행위의 적용·비용·결과를 독립적으로 확인하지 않음. 부재 주장이 아님."
+              ]
+            },
+            {
+              "action": "remove_refine",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 행위의 적용·비용·결과를 독립적으로 확인하지 않음. 부재 주장이 아님."
+              ]
+            }
+          ],
+          "configuration_context": [
+            {
+              "status": "confirmed",
+              "value": "제한된 칸의 실제 배치와 시너지 단계가 자동 효과에 영향을 준다.",
+              "evidence_refs": [
+                "enrich_4914600_pot_store"
+              ],
+              "limits": []
+            }
+          ]
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "타워 도전과 메타 강화를 구분한다. 구매한 배치 아이템 재사용 시간 감소는 영구 강화다. 종료별 아이템·재화의 손실표는 미확인.",
+            "status": "partial",
+            "scope": "냄비 내부 배치",
+            "note": "도전 단위, 진행과 보존을 분리. 조건별 손실표와 전체 영구 계승은 별도 미확인.",
+            "evidence_ref": "enrich_4914600_pot_meta"
+          },
+          "challenge_units": [
+            {
+              "id": "run",
+              "kind": "run",
+              "parent_unit_id": null,
+              "status": "confirmed",
+              "value": "냄비 구성으로 타워를 오르는 한 번의 도전.",
+              "evidence_refs": [
+                "enrich_4914600_pot_meta"
+              ],
+              "limits": [
+                "한 도전의 식별이며 모든 종료/저장/계승 규칙의 확인이 아님."
+              ]
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "enrich_4914600_failure",
+              "trigger": "failure",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 소지품·재화·예외 전체는 미검수."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 소지품·재화·예외 전체는 미검수."
+                ]
+              }
+            },
+            {
+              "id": "enrich_4914600_new_attempt",
+              "trigger": "new_attempt",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 소지품·재화·예외 전체는 미검수."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 소지품·재화·예외 전체는 미검수."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [
+            {
+              "id": "enrich_4914600_persist_0",
+              "kind": "existing_power",
+              "from_unit_id": "run",
+              "to_unit_id": "run",
+              "state": {
+                "status": "confirmed",
+                "value": "구매한 배치 아이템 재사용 시간 감소",
+                "evidence_refs": [
+                  "enrich_4914600_pot_meta"
+                ],
+                "limits": []
+              },
+              "condition": {
+                "status": "confirmed",
+                "value": "해당 메타 강화를 구매한 뒤 후속 도전을 함",
+                "evidence_refs": [
+                  "enrich_4914600_pot_meta"
+                ],
+                "limits": []
+              }
+            }
+          ],
+          "progression": [
+            {
+              "id": "enrich_4914600_progress_0",
+              "kind": "power_development",
+              "unit_id": "run",
+              "targets": [
+                "item"
+              ],
+              "condition": {
+                "status": "confirmed",
+                "value": "메타 강화 메뉴에서 비용을 지불함",
+                "evidence_refs": [
+                  "enrich_4914600_pot_meta"
+                ],
+                "limits": []
+              },
+              "effect": {
+                "status": "confirmed",
+                "value": "배치 아이템의 재사용 시간 기준이 영구 감소",
+                "evidence_refs": [
+                  "enrich_4914600_pot_meta"
+                ],
+                "limits": []
+              }
+            }
+          ],
+          "unresolved": [
+            {
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "종료 원인별 소지품·재화·예외 전체는 미검수."
+              ]
+            }
+          ]
+        },
+        "D6A": {
+          "description": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+          "status": "unknown",
+          "scope": "냄비 내부 배치",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_4914600_D6A"
+        },
+        "D6B": {
+          "description": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+          "status": "unknown",
+          "scope": "냄비 내부 배치",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_4914600_D6B"
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "stage3_4914600_D1",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/4914600/",
+      "locator": "About This Game; approved game 4914600 play_description",
+      "excerpt": "제한된 칸에 재료를 배치해 시너지를 만든다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_4914600_D2",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/4914600/",
+      "locator": "About This Game; approved game 4914600 play_description",
+      "excerpt": "기본적으로 매초 무작위 칸에 MSG가 떨어져 그 칸 아이템의 재사용 시간을 줄인다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_4914600_D3",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/4914600/",
+      "locator": "About This Game; approved game 4914600 play_description",
+      "excerpt": "상점을 다시 굴리고 재료를 배치해 아이템 발동을 앞당긴다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_4914600_D4",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/4914600/",
+      "locator": "About This Game; approved game 4914600 play_description",
+      "excerpt": "시너지 단계가 높을수록 MSG가 더 많이 빠르게 떨어진다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_4914600_D5",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/4914600/",
+      "locator": "About This Game; approved game 4914600 play_description",
+      "excerpt": "탑을 오르며 몬스터를 상대한다. 재도전 시 유지 규칙은 미확인이다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_4914600_D6A",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/4914600/",
+      "locator": "About This Game; approved game 4914600 play_description",
+      "excerpt": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_4914600_D6B",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/4914600/",
+      "locator": "About This Game; approved game 4914600 play_description",
+      "excerpt": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "enrich_4914600_pot_store",
+      "kind": "external_mechanic",
+      "document": "recommender-mvp/feature-data-enrichment-2026-12-03/evidence-ledger.json",
+      "document_sha256": "26ce1c0661135afad247c47ebc4b7509f345fd97302d48fc6a70157ad08cbfad",
+      "url": "https://store.steampowered.com/app/4914600/",
+      "locator": "About This Game / placement, reroll shop, MSG cooldowns",
+      "excerpt": "배치와 상점 선택으로 구성을 만들고 MSG가 아이템 주기를 줄인다.",
+      "accessed_on": "2026-12-03",
+      "verification": "web_search_page_content",
+      "limits": [
+        "한국어 의역. 문서를 읽었으며 직접 플레이·영상 프레임 관찰·사용자 선호가 아니다.",
+        "기본 PC 단독 범위. 개별 장치/옵션/모든 실패·포기 손실표와 실제 만족은 별도 미확인."
+      ]
+    },
+    {
+      "id": "enrich_4914600_pot_meta",
+      "kind": "external_mechanic",
+      "document": "recommender-mvp/feature-data-enrichment-2026-12-03/evidence-ledger.json",
+      "document_sha256": "26ce1c0661135afad247c47ebc4b7509f345fd97302d48fc6a70157ad08cbfad",
+      "url": "https://steamcommunity.com/app/4914600/allnews/",
+      "locator": "Pot’s On! Update Notes, November 3 2026 / New Meta Upgrades",
+      "excerpt": "메타 구매로 배치 아이템 재사용 시간이 영구 감소한다.",
+      "accessed_on": "2026-12-03",
+      "verification": "web_search_page_content",
+      "limits": [
+        "한국어 의역. 문서를 읽었으며 직접 플레이·영상 프레임 관찰·사용자 선호가 아니다.",
+        "기본 PC 단독 범위. 개별 장치/옵션/모든 실패·포기 손실표와 실제 만족은 별도 미확인."
+      ]
+    }
+  ]
+}

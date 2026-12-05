@@ -1,0 +1,279 @@
+{
+  "document_type": "development_feature_packet",
+  "schema_version": "development-feature-packet/1",
+  "feature_definition_version": "0.10",
+  "dataset_role": "development_only",
+  "games": [
+    {
+      "appid": 3383040,
+      "name": "Beatdown City Survivors",
+      "edition_scope": "도시 생존 전투",
+      "dimensions": {
+        "D1": {
+          "description": "가스에 불을 붙이고 웅덩이를 감전시켜 적을 상대한다. 격투 콤보는 자동이다.",
+          "status": "confirmed",
+          "scope": "도시 생존 전투",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_3383040_D1"
+        },
+        "D2": {
+          "description": "시간 생존 전투와 자동 콤보가 진행된다.",
+          "status": "confirmed",
+          "scope": "도시 생존 전투",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_3383040_D2"
+        },
+        "D3": {
+          "description": "함정을 설치하고 환경과 무기 조합으로 적을 제거한다.",
+          "status": "confirmed",
+          "scope": "도시 생존 전투",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_3383040_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "파이프와 폭죽을 조합해 바주카를 만든다.",
+            "status": "partial",
+            "scope": "도시 생존 전투",
+            "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+            "evidence_ref": "stage3_3383040_D4"
+          },
+          "growth_operations": [],
+          "unresolved_actions": [
+            {
+              "action": "acquire",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+              ]
+            },
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+              ]
+            },
+            {
+              "action": "upgrade",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+              ]
+            },
+            {
+              "action": "remove_refine",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+              ]
+            }
+          ],
+          "configuration_context": []
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "런 중 현금을 얻고 강화를 산다. 실패 후 유지 조건은 미확인이다.",
+            "status": "partial",
+            "scope": "도시 생존 전투",
+            "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+            "evidence_ref": "stage3_3383040_D5"
+          },
+          "challenge_units": [
+            {
+              "id": "run",
+              "kind": "run",
+              "parent_unit_id": null,
+              "status": "partial",
+              "value": "도시 생존 전투",
+              "evidence_refs": [
+                "stage3_3383040_D5"
+              ],
+              "limits": [
+                "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+              ]
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "CITY_failure",
+              "trigger": "failure",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+                ]
+              }
+            },
+            {
+              "id": "CITY_new_attempt",
+              "trigger": "new_attempt",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [],
+          "progression": [],
+          "unresolved": [
+            {
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+              ]
+            }
+          ]
+        },
+        "D6A": {
+          "description": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+          "status": "unknown",
+          "scope": "도시 생존 전투",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_3383040_D6A"
+        },
+        "D6B": {
+          "description": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+          "status": "unknown",
+          "scope": "도시 생존 전투",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_3383040_D6B"
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "stage3_3383040_D1",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/3383040/",
+      "locator": "About This Game; approved game 3383040 play_description",
+      "excerpt": "가스에 불을 붙이고 웅덩이를 감전시켜 적을 상대한다. 격투 콤보는 자동이다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_3383040_D2",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/3383040/",
+      "locator": "About This Game; approved game 3383040 play_description",
+      "excerpt": "시간 생존 전투와 자동 콤보가 진행된다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_3383040_D3",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/3383040/",
+      "locator": "About This Game; approved game 3383040 play_description",
+      "excerpt": "함정을 설치하고 환경과 무기 조합으로 적을 제거한다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_3383040_D4",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/3383040/",
+      "locator": "About This Game; approved game 3383040 play_description",
+      "excerpt": "파이프와 폭죽을 조합해 바주카를 만든다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_3383040_D5",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/3383040/",
+      "locator": "About This Game; approved game 3383040 play_description",
+      "excerpt": "런 중 현금을 얻고 강화를 산다. 실패 후 유지 조건은 미확인이다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_3383040_D6A",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/3383040/",
+      "locator": "About This Game; approved game 3383040 play_description",
+      "excerpt": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_3383040_D6B",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/3383040/",
+      "locator": "About This Game; approved game 3383040 play_description",
+      "excerpt": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    }
+  ]
+}

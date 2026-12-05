@@ -1,0 +1,63 @@
+{
+  "document_type": "development_question_mapping_review",
+  "schema_version": "development-mapping-review/1",
+  "appid": 3832490,
+  "feature_sha256": "b73b8dabc81844703541b7aaa6d1bd848ba5160c9235d8572ec9d515417aa066",
+  "bank_sha256": "30acbedc905f50cac89a0f23591cf12cc00535d006303dceac6a3ab916652253",
+  "reviews": [
+    {
+      "id": "reuse_Q02_a",
+      "target": {
+        "kind": "bank_facet",
+        "question_id": "Q02",
+        "facet_id": "Q02_a"
+      },
+      "disposition": "reuse_same_scope",
+      "semantic_text": "실시간으로 판단하고 반응하는 플레이",
+      "scope": "기본 PC 단독 런 / 키·스틱으로 이동하는 커서와 폴더·파일 상호작용",
+      "reason": "검수된 해당 국면의 동일한 의미만 연결. 다른 조작·성장·전체 호감으로 확장하지 않음.",
+      "reviewer": {
+        "id": "codex",
+        "reference": "user-request:2026-12-01:development-thirty-stage-two"
+      },
+      "meaning_match": "same",
+      "scope_match": "same",
+      "basis": "documented_mechanic",
+      "claims": [
+        {
+          "dimension": "D2",
+          "evidence_ref": "stage2_3832490_D2",
+          "excerpt": "활성 폴더 전투에서는 적·위험을 피하고 보상·키를 찾아 실시간으로 이동·대응한다. 안전 폴더와 메뉴의 모든 정지 규칙은 미검수.",
+          "scope": "기본 PC 단독 런 / 키·스틱으로 이동하는 커서와 폴더·파일 상호작용"
+        }
+      ]
+    },
+    {
+      "id": "reuse_Q01_b",
+      "target": {
+        "kind": "bank_facet",
+        "question_id": "Q01",
+        "facet_id": "Q01_b"
+      },
+      "disposition": "reuse_same_scope",
+      "semantic_text": "뱀서라이크형 — 공격은 주로 자동으로 이루어지고, 이동·회피·위치 선정에 집중하는 방식",
+      "scope": "기본 PC 단독 런 / 키·스틱으로 이동하는 커서와 폴더·파일 상호작용",
+      "reason": "검수된 해당 국면의 동일한 의미만 연결. 다른 조작·성장·전체 호감으로 확장하지 않음.",
+      "reviewer": {
+        "id": "codex",
+        "reference": "user-request:2026-12-01:development-thirty-stage-two"
+      },
+      "meaning_match": "same",
+      "scope_match": "same",
+      "basis": "documented_mechanic",
+      "claims": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "stage2_3832490_D1",
+          "excerpt": "커서 모양 아바타를 키보드 또는 스틱으로 움직여 위험을 피하고 무기는 자동으로 사격한다. 폴더·파일을 클릭/더블클릭해 상호작용하는 역할과 아바타 이동을 구분한다.",
+          "scope": "기본 PC 단독 런 / 키·스틱으로 이동하는 커서와 폴더·파일 상호작용"
+        }
+      ]
+    }
+  ]
+}

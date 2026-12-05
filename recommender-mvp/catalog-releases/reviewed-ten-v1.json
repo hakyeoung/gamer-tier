@@ -1,0 +1,67 @@
+{
+  "schema_version": "catalog-release/1",
+  "id": "reviewed-ten-v1",
+  "legacy_without_release": true,
+  "holdout_overlap": "not_checked",
+  "contract": {
+    "session": "pilot-web/1",
+    "response": "response-profile/1",
+    "activity": "fine",
+    "question_schema": "experience-questions/2",
+    "question_limit": 12
+  },
+  "base": {
+    "catalog": {
+      "document": "recommender-mvp/development-catalog/catalog.json",
+      "sha256": "046f7a558f624bf8c08b9a3e74496398e27e340b3d65f6a3fcf23fa2d11985f0"
+    },
+    "bank": {
+      "document": "questions/roguelike_question_bank_v03.json",
+      "sha256": "30acbedc905f50cac89a0f23591cf12cc00535d006303dceac6a3ab916652253"
+    },
+    "reviewed_features": {
+      "document": "recommender-mvp/reviewed-features/v2.json",
+      "sha256": "7a1c30ff845e367b8f5f58bb2dee3a51b33364fe61435864fab2ce180cd56121"
+    },
+    "reviewed_version": 2
+  },
+  "question_inputs": [
+    {
+      "document": "recommender-mvp/experience-questions-v1.json",
+      "sha256": "82f4bd9b0f7237a795ccd137f772a4e0755c7d3b3ff31244573f333161c7f8cd"
+    },
+    {
+      "document": "recommender-mvp/experience-questions-v2.json",
+      "sha256": "e6850025382c2042f7828850258ba8168a4f88b3e2935a15c8c9ee1825db2774"
+    },
+    {
+      "document": "recommender-mvp/information-experiences.json",
+      "sha256": "243f8d7f1b7ff200e3f657786fc64992f201dddf42a98a328fbc7c0e92e04b26"
+    }
+  ],
+  "groups": {
+    "document": "recommender-mvp/activity-groups/v1.json",
+    "sha256": "3dee0188ab4658ded56a5b3c4cae50c52d806ec8baff021181f9be386078aac7"
+  },
+  "expansion": null,
+  "appids": [
+    250900,
+    1942280,
+    881100,
+    247080,
+    2379780,
+    646570,
+    590380,
+    262060,
+    266510,
+    1868140
+  ],
+  "fingerprints": {
+    "catalog": "f36587e3ce70edcaf713efdcae419593a228ce3352480954533ddadf19bd42ab",
+    "features": "dbead2e7ca9950d2658b09ad638fe6ca434b656a549e5bdbff33bec4cc123cf6",
+    "groups": "8a9022e0aa8fd68c6d156caba2dbe2535d5b3053f5712efef8d9f7bc16e8ad52",
+    "group_schema": "activity-groups/1",
+    "question_registry": "1e4ef2f1e2c62caf1c6a4522919b9a734d033f73fb137ac3055aeb7f213d1c3a",
+    "web_input": "af1f3819cfd4102c74f9cd091cd81f6a622ff3e12a4c4f0a79e3585e73ae6627"
+  }
+}

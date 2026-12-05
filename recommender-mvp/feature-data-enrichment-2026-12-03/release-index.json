@@ -1,0 +1,36 @@
+{
+  "schema_version": "catalog-release-index/1",
+  "releases": [
+    {
+      "id": "reviewed-ten-v1",
+      "document": "recommender-mvp/catalog-releases/reviewed-ten-v1.json",
+      "sha256": "ac35c471b5d7929d37bbfb7c308428e92efd58818c47173f853b1d4ae1d504df",
+      "legacy_input_fingerprint": "af1f3819cfd4102c74f9cd091cd81f6a622ff3e12a4c4f0a79e3585e73ae6627"
+    },
+    {
+      "id": "reviewed-thirteen-v1",
+      "document": "recommender-mvp/catalog-releases/reviewed-thirteen-v1.json",
+      "sha256": "68c9d1343692c2131117b050c38fd2d8c1831067085d84bae824547abdc156d2"
+    },
+    {
+      "id": "development-eighteen-stage-one-v1",
+      "document": "recommender-mvp/development-expansion-stage1-2026-12-01/release.json",
+      "sha256": "f77199395f53a503b89c8a9e38a51f9a6b3fe4da0060f6eb057448e27b72ebe2"
+    },
+    {
+      "id": "development-twenty-three-stage-two-v1",
+      "document": "recommender-mvp/development-expansion-stage2-2026-12-01/release.json",
+      "sha256": "65631d6d4134e23be2b1ea28060a33f5fd77eb07bc50d0ff75bf5f088d9e94d3"
+    },
+    {
+      "id": "development-thirty-stage-three-v1",
+      "document": "recommender-mvp/development-expansion-stage3-2026-12-02/release.json",
+      "sha256": "47fc4c90212d4eef7da53154f789a00bafd4f82b2f36cf664f734794dd6255d9"
+    },
+    {
+      "id": "development-thirty-enriched-v1",
+      "document": "recommender-mvp/feature-data-enrichment-2026-12-03/release.json",
+      "sha256": "8e103f1a573a9abb11482608f9805c5f0cba059140672c5e1675c9e443a03496"
+    }
+  ]
+}

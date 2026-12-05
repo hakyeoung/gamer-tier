@@ -1,0 +1,316 @@
+{
+  "document_type": "development_feature_packet",
+  "schema_version": "development-feature-packet/1",
+  "feature_definition_version": "0.10",
+  "dataset_role": "development_only",
+  "games": [
+    {
+      "appid": 3444020,
+      "name": "Demonic Mahjong",
+      "edition_scope": "기본 PC 단독 / 수동 마작 보스전·경로. PC 기본 수동 보스전의 확인한 패 행동만 검수. Auto-Play·DLC·모바일·모든 시간 제한과 일반 마작 세부 규칙은 범위 밖.",
+      "dimensions": {
+        "D1": {
+          "description": "손패를 보고 버릴 패와 치·펑·깡·화료 등의 가능한 행동, 동료의 활성 스킬과 공양 사용을 선택한다. 자동 진행 옵션과 수동 패 선택을 구분한다.",
+          "status": "confirmed",
+          "scope": "기본 PC 단독 / 수동 마작 보스전·경로",
+          "note": "PC 기본 수동 보스전의 확인한 패 행동만 검수. Auto-Play·DLC·모바일·모든 시간 제한과 일반 마작 세부 규칙은 범위 밖. 확인된 핵심과 선택적 미검수 예외를 분리함.",
+          "evidence_ref": "stage2_3444020_D1"
+        },
+        "D2": {
+          "description": "기본 수동 대국에서는 패를 뽑고 버리며 차례별 행동으로 보스에 맞설 점수 조합을 만든다. 모든 특수 모드의 제한시간이 없다는 뜻은 아니다.",
+          "status": "confirmed",
+          "scope": "기본 PC 단독 / 수동 마작 보스전·경로",
+          "note": "PC 기본 수동 보스전의 확인한 패 행동만 검수. Auto-Play·DLC·모바일·모든 시간 제한과 일반 마작 세부 규칙은 범위 밖. 확인된 핵심과 선택적 미검수 예외를 분리함.",
+          "evidence_ref": "stage2_3444020_D2"
+        },
+        "D3": {
+          "description": "패 조합으로 점수를 만들고 보스를 상대하며 경로의 사건·보상을 고른다. 동료의 활성·수동 스킬, 유물과 공양으로 손패 및 조합 효과를 바꾼다. 일반 대전 마작의 규칙 전부와 같다고 보지 않는다.",
+          "status": "confirmed",
+          "scope": "기본 PC 단독 / 수동 마작 보스전·경로",
+          "note": "PC 기본 수동 보스전의 확인한 패 행동만 검수. Auto-Play·DLC·모바일·모든 시간 제한과 일반 마작 세부 규칙은 범위 밖. 확인된 핵심과 선택적 미검수 예외를 분리함.",
+          "evidence_ref": "stage2_3444020_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "동료·유물·공양을 얻어 패와 점수 전략을 바꾼다. 예를 들어 Temptress의 수동 효과는 대나무 패를 치한 횟수 조건과 배수에 연결된다. 모든 패·유물의 수치·처리 순서는 미검수.",
+            "status": "confirmed",
+            "scope": "기본 PC 단독 / 수동 마작 보스전·경로",
+            "note": "PC 기본 수동 보스전의 확인한 패 행동만 검수. Auto-Play·DLC·모바일·모든 시간 제한과 일반 마작 세부 규칙은 범위 밖. 확인된 핵심과 선택적 미검수 예외를 분리함.",
+            "evidence_ref": "stage2_3444020_D4"
+          },
+          "growth_operations": [
+            {
+              "id": "3444020_acquire",
+              "action": "acquire",
+              "targets": [
+                "relic",
+                "item",
+                "skill"
+              ],
+              "phases": [
+                "in_run"
+              ],
+              "unit_id": "run",
+              "status": "confirmed",
+              "value": "동료·유물·공양을 얻어 패와 점수 전략을 바꾼다. 예를 들어 Temptress의 수동 효과는 대나무 패를 치한 횟수 조건과 배수에 연결된다. 모든 패·유물의 수치·처리 순서는 미검수.",
+              "evidence_refs": [
+                "stage2_3444020_D4"
+              ],
+              "limits": [],
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "확인한 획득·선택으로 이후 사용 가능한 구성이 달라진다.",
+                  "evidence_refs": [
+                    "stage2_3444020_D4"
+                  ],
+                  "limits": []
+                }
+              ]
+            }
+          ],
+          "unresolved_actions": [
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 성장 조작의 항목·적용·결과를 원자 단위로 확인하지 않음."
+              ]
+            },
+            {
+              "action": "upgrade",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 성장 조작의 항목·적용·결과를 원자 단위로 확인하지 않음."
+              ]
+            },
+            {
+              "action": "remove_refine",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 성장 조작의 항목·적용·결과를 원자 단위로 확인하지 않음."
+              ]
+            }
+          ],
+          "configuration_context": [
+            {
+              "status": "confirmed",
+              "value": "동료·유물·공양을 얻어 패와 점수 전략을 바꾼다. 예를 들어 Temptress의 수동 효과는 대나무 패를 치한 횟수 조건과 배수에 연결된다. 모든 패·유물의 수치·처리 순서는 미검수.",
+              "evidence_refs": [
+                "stage2_3444020_D4"
+              ],
+              "limits": []
+            }
+          ]
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "보스전과 경로 사건으로 진행하는 도전이 있다. 도전 중 유물 효과의 지속과 새 도전으로의 능력 계승은 구분하며, 실패·포기별 손실표는 미확인.",
+            "status": "partial",
+            "scope": "기본 PC 단독 / 수동 마작 보스전·경로",
+            "note": "PC 기본 수동 보스전의 확인한 패 행동만 검수. Auto-Play·DLC·모바일·모든 시간 제한과 일반 마작 세부 규칙은 범위 밖. 확인된 핵심과 선택적 미검수 예외를 분리함.",
+            "evidence_ref": "stage2_3444020_D5"
+          },
+          "challenge_units": [
+            {
+              "id": "run",
+              "kind": "run",
+              "parent_unit_id": null,
+              "status": "confirmed",
+              "value": "검수한 기본 단독 도전의 활동 단위. 게임 간 같은 run 명칭이 같은 초기화를 뜻하지 않음.",
+              "evidence_refs": [
+                "stage2_3444020_D5"
+              ],
+              "limits": []
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "3444020_failure",
+              "trigger": "failure",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "이 종료 원인의 항목별 손실표는 미검수."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "이 종료 원인의 항목별 보존표는 미검수."
+                ]
+              }
+            },
+            {
+              "id": "3444020_new_attempt",
+              "trigger": "new_attempt",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "이 종료 원인의 항목별 손실표는 미검수."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "이 종료 원인의 항목별 보존표는 미검수."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [],
+          "progression": [],
+          "unresolved": [
+            {
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "모든 실패·포기·저장·특수 모드의 초기화와 계승은 확인하지 않음."
+              ]
+            }
+          ]
+        },
+        "D6A": {
+          "description": "이번 핵심 검수에서는 위험 정보 공개·패턴 학습·행동 유도의 원자 범위를 확정하지 않았다.",
+          "status": "unknown",
+          "scope": "기본 PC 단독 / 수동 마작 보스전·경로",
+          "note": "PC 기본 수동 보스전의 확인한 패 행동만 검수. Auto-Play·DLC·모바일·모든 시간 제한과 일반 마작 세부 규칙은 범위 밖. 미확인은 기능 부재를 뜻하지 않음.",
+          "evidence_ref": "stage2_3444020_D6A"
+        },
+        "D6B": {
+          "description": "이번 핵심 검수에서는 위험 정보 공개·패턴 학습·행동 유도의 원자 범위를 확정하지 않았다.",
+          "status": "unknown",
+          "scope": "기본 PC 단독 / 수동 마작 보스전·경로",
+          "note": "PC 기본 수동 보스전의 확인한 패 행동만 검수. Auto-Play·DLC·모바일·모든 시간 제한과 일반 마작 세부 규칙은 범위 밖. 미확인은 기능 부재를 뜻하지 않음.",
+          "evidence_ref": "stage2_3444020_D6B"
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "stage2_3444020_D1",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://steamcommunity.com/app/3444020/announcements/",
+      "locator": "26.8.31 Update Notes: manual tile actions, same turn swaps, Auto-Play, multiplier fixes",
+      "excerpt": "손패를 보고 버릴 패와 치·펑·깡·화료 등의 가능한 행동, 동료의 활성 스킬과 공양 사용을 선택한다. 자동 진행 옵션과 수동 패 선택을 구분한다.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "PC 기본 수동 보스전의 확인한 패 행동만 검수. Auto-Play·DLC·모바일·모든 시간 제한과 일반 마작 세부 규칙은 범위 밖.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    },
+    {
+      "id": "stage2_3444020_D2",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://steamcommunity.com/app/3444020/announcements/",
+      "locator": "26.8.31 Update Notes: manual tile actions, same turn swaps, Auto-Play, multiplier fixes",
+      "excerpt": "기본 수동 대국에서는 패를 뽑고 버리며 차례별 행동으로 보스에 맞설 점수 조합을 만든다. 모든 특수 모드의 제한시간이 없다는 뜻은 아니다.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "PC 기본 수동 보스전의 확인한 패 행동만 검수. Auto-Play·DLC·모바일·모든 시간 제한과 일반 마작 세부 규칙은 범위 밖.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    },
+    {
+      "id": "stage2_3444020_D3",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/3444020/?l=english",
+      "locator": "About This Game: Mahjong, allies/relics/offerings, boss battles",
+      "excerpt": "패 조합으로 점수를 만들고 보스를 상대하며 경로의 사건·보상을 고른다. 동료의 활성·수동 스킬, 유물과 공양으로 손패 및 조합 효과를 바꾼다. 일반 대전 마작의 규칙 전부와 같다고 보지 않는다.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "PC 기본 수동 보스전의 확인한 패 행동만 검수. Auto-Play·DLC·모바일·모든 시간 제한과 일반 마작 세부 규칙은 범위 밖.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    },
+    {
+      "id": "stage2_3444020_D4",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/3444020/?l=english",
+      "locator": "About This Game: Mahjong, allies/relics/offerings, boss battles",
+      "excerpt": "동료·유물·공양을 얻어 패와 점수 전략을 바꾼다. 예를 들어 Temptress의 수동 효과는 대나무 패를 치한 횟수 조건과 배수에 연결된다. 모든 패·유물의 수치·처리 순서는 미검수.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "PC 기본 수동 보스전의 확인한 패 행동만 검수. Auto-Play·DLC·모바일·모든 시간 제한과 일반 마작 세부 규칙은 범위 밖.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님.",
+        "대조 출처: https://steamcommunity.com/app/3444020/announcements/ ; 26.8.31 Update Notes: manual tile actions, same turn swaps, Auto-Play, multiplier fixes"
+      ]
+    },
+    {
+      "id": "stage2_3444020_D5",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/3444020/?l=english",
+      "locator": "About This Game: Mahjong, allies/relics/offerings, boss battles",
+      "excerpt": "보스전과 경로 사건으로 진행하는 도전이 있다. 도전 중 유물 효과의 지속과 새 도전으로의 능력 계승은 구분하며, 실패·포기별 손실표는 미확인.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "PC 기본 수동 보스전의 확인한 패 행동만 검수. Auto-Play·DLC·모바일·모든 시간 제한과 일반 마작 세부 규칙은 범위 밖.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    },
+    {
+      "id": "stage2_3444020_D6A",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/3444020/?l=english",
+      "locator": "About This Game: Mahjong, allies/relics/offerings, boss battles",
+      "excerpt": "해당 원자 주장과 실제 정보 제공 범위는 이번 검수 대상에서 확정하지 않음.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "PC 기본 수동 보스전의 확인한 패 행동만 검수. Auto-Play·DLC·모바일·모든 시간 제한과 일반 마작 세부 규칙은 범위 밖.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    },
+    {
+      "id": "stage2_3444020_D6B",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/3444020/?l=english",
+      "locator": "About This Game: Mahjong, allies/relics/offerings, boss battles",
+      "excerpt": "해당 원자 주장과 실제 정보 제공 범위는 이번 검수 대상에서 확정하지 않음.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "PC 기본 수동 보스전의 확인한 패 행동만 검수. Auto-Play·DLC·모바일·모든 시간 제한과 일반 마작 세부 규칙은 범위 밖.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    }
+  ]
+}

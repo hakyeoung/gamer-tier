@@ -1,0 +1,395 @@
+{
+  "document_type": "development_feature_packet",
+  "schema_version": "development-feature-packet/1",
+  "feature_definition_version": "0.10",
+  "dataset_role": "development_only",
+  "games": [
+    {
+      "appid": 615120,
+      "name": "COMPOUND",
+      "edition_scope": "룸스케일 VR 전투",
+      "dimensions": {
+        "D1": {
+          "description": "VR에서 몸을 숙이고 적의 사격을 피한다.",
+          "status": "confirmed",
+          "scope": "룸스케일 VR 전투",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_615120_D1"
+        },
+        "D2": {
+          "description": "룸스케일 VR의 활성 총격전에서 날아오는 적 탄을 몸을 숙이거나 움직여 피한다. 이는 실시간 반응 사실이며 장치 이용 가능성·신체 수행·이동 편안함을 보증하지 않는다.",
+          "status": "confirmed",
+          "scope": "룸스케일 VR 전투",
+          "note": "시간의 의미는 E_REALTIME과 맞지만 독립 VR 가능 조건을 표현할 기존 응답 계약이 없다. runtime 매핑은 보류. 원래 기록은 이전 릴리스에 보존.",
+          "evidence_ref": "enrich_615120_compound_store"
+        },
+        "D3": {
+          "description": "무작위 공간을 이동하며 총격을 피하고 중심부로 진입한다.",
+          "status": "confirmed",
+          "scope": "룸스케일 VR 전투",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_615120_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "도전 중 출현한 무기를 얻어 손에 들고 사용한다. 일반 무기 접근 해금과 해당 도전의 실제 출현을 구분한다.",
+            "status": "partial",
+            "scope": "룸스케일 VR 전투",
+            "note": "확인된 원자만 추가. 나머지 성장 조작·모든 중첩/소비 규칙은 미확인.",
+            "evidence_ref": "enrich_615120_compound_unlock"
+          },
+          "growth_operations": [
+            {
+              "id": "enrich_615120_acquire_0",
+              "action": "acquire",
+              "targets": [
+                "weapon"
+              ],
+              "phases": [
+                "in_run"
+              ],
+              "unit_id": "run",
+              "status": "confirmed",
+              "value": "출현한 무기를 집어 든다.",
+              "evidence_refs": [
+                "enrich_615120_compound_unlock",
+                "enrich_615120_compound_handling"
+              ],
+              "limits": [
+                "보유·선택 변화이며 모든 장착·적용·효과 중첩을 확정하지 않음."
+              ],
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "사용할 수 있는 보유 무기가 달라진다.",
+                  "evidence_refs": [
+                    "enrich_615120_compound_handling"
+                  ],
+                  "limits": []
+                }
+              ]
+            }
+          ],
+          "unresolved_actions": [
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 행위의 적용·비용·결과를 독립적으로 확인하지 않음. 부재 주장이 아님."
+              ]
+            },
+            {
+              "action": "upgrade",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 행위의 적용·비용·결과를 독립적으로 확인하지 않음. 부재 주장이 아님."
+              ]
+            },
+            {
+              "action": "remove_refine",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 행위의 적용·비용·결과를 독립적으로 확인하지 않음. 부재 주장이 아님."
+              ]
+            }
+          ],
+          "configuration_context": []
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "일부 무기는 조건 달성으로 접근이 해금된다. 해금 후에도 출현은 랜덤이다. 모든 사망·포기 시 보유품 손실표는 미확인.",
+            "status": "partial",
+            "scope": "룸스케일 VR 전투",
+            "note": "도전 단위, 진행과 보존을 분리. 조건별 손실표와 전체 영구 계승은 별도 미확인.",
+            "evidence_ref": "enrich_615120_compound_unlock"
+          },
+          "challenge_units": [
+            {
+              "id": "run",
+              "kind": "run",
+              "parent_unit_id": null,
+              "status": "confirmed",
+              "value": "시작해서 층을 진행하는 한 번의 VR 총격 도전.",
+              "evidence_refs": [
+                "enrich_615120_compound_unlock"
+              ],
+              "limits": [
+                "한 도전의 식별이며 모든 종료/저장/계승 규칙의 확인이 아님."
+              ]
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "enrich_615120_failure",
+              "trigger": "failure",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 소지품·재화·예외 전체는 미검수."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 소지품·재화·예외 전체는 미검수."
+                ]
+              }
+            },
+            {
+              "id": "enrich_615120_new_attempt",
+              "trigger": "new_attempt",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 소지품·재화·예외 전체는 미검수."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 소지품·재화·예외 전체는 미검수."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [
+            {
+              "id": "enrich_615120_persist_0",
+              "kind": "content_access",
+              "from_unit_id": "run",
+              "to_unit_id": "run",
+              "state": {
+                "status": "confirmed",
+                "value": "해금한 Dart Gun의 이후 출현 가능성",
+                "evidence_refs": [
+                  "enrich_615120_compound_unlock"
+                ],
+                "limits": []
+              },
+              "condition": {
+                "status": "confirmed",
+                "value": "해금 이후 도전에서 랜덤 출현을 기다림",
+                "evidence_refs": [
+                  "enrich_615120_compound_unlock"
+                ],
+                "limits": []
+              }
+            }
+          ],
+          "progression": [
+            {
+              "id": "enrich_615120_progress_0",
+              "kind": "content_unlock",
+              "unit_id": "run",
+              "targets": [
+                "weapon"
+              ],
+              "condition": {
+                "status": "confirmed",
+                "value": "Damage Amplifier mutator를 켜고 임의 난이도에서 완주함",
+                "evidence_refs": [
+                  "enrich_615120_compound_unlock"
+                ],
+                "limits": []
+              },
+              "effect": {
+                "status": "confirmed",
+                "value": "Dart Gun이 해금됨",
+                "evidence_refs": [
+                  "enrich_615120_compound_unlock"
+                ],
+                "limits": []
+              }
+            }
+          ],
+          "unresolved": [
+            {
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "종료 원인별 소지품·재화·예외 전체는 미검수."
+              ]
+            }
+          ]
+        },
+        "D6A": {
+          "description": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+          "status": "unknown",
+          "scope": "룸스케일 VR 전투",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_615120_D6A"
+        },
+        "D6B": {
+          "description": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+          "status": "unknown",
+          "scope": "룸스케일 VR 전투",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_615120_D6B"
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "stage3_615120_D1",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/615120/",
+      "locator": "About This Game; approved game 615120 play_description",
+      "excerpt": "VR에서 몸을 숙이고 적의 사격을 피한다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_615120_D2",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/615120/",
+      "locator": "About This Game; approved game 615120 play_description",
+      "excerpt": "적의 사격에 몸을 움직여 대응한다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_615120_D3",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/615120/",
+      "locator": "About This Game; approved game 615120 play_description",
+      "excerpt": "무작위 공간을 이동하며 총격을 피하고 중심부로 진입한다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_615120_D4",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/615120/",
+      "locator": "About This Game; approved game 615120 play_description",
+      "excerpt": "무기 성장과 교체 조건은 미확인이다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_615120_D5",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/615120/",
+      "locator": "About This Game; approved game 615120 play_description",
+      "excerpt": "죽고 다시 도전한다. 항목별 계승은 미확인이다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_615120_D6A",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/615120/",
+      "locator": "About This Game; approved game 615120 play_description",
+      "excerpt": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_615120_D6B",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/615120/",
+      "locator": "About This Game; approved game 615120 play_description",
+      "excerpt": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "enrich_615120_compound_store",
+      "kind": "external_mechanic",
+      "document": "recommender-mvp/feature-data-enrichment-2026-12-03/evidence-ledger.json",
+      "document_sha256": "26ce1c0661135afad247c47ebc4b7509f345fd97302d48fc6a70157ad08cbfad",
+      "url": "https://store.steampowered.com/app/615120/COMPOUND/",
+      "locator": "About This Game / room-scale shooting, locomotion and teleport comfort",
+      "excerpt": "VR 총격·신체 회피와 복수 이동/편안함 옵션이 있다.",
+      "accessed_on": "2026-12-03",
+      "verification": "web_search_page_content",
+      "limits": [
+        "한국어 의역. 문서를 읽었으며 직접 플레이·영상 프레임 관찰·사용자 선호가 아니다.",
+        "기본 PC 단독 범위. 개별 장치/옵션/모든 실패·포기 손실표와 실제 만족은 별도 미확인."
+      ]
+    },
+    {
+      "id": "enrich_615120_compound_unlock",
+      "kind": "external_mechanic",
+      "document": "recommender-mvp/feature-data-enrichment-2026-12-03/evidence-ledger.json",
+      "document_sha256": "26ce1c0661135afad247c47ebc4b7509f345fd97302d48fc6a70157ad08cbfad",
+      "url": "https://steamcommunity.com/app/615120/discussions/0/5179725348510452743/",
+      "locator": "BEVAN [developer], 2022-09-16/17 / Dart Gun unlock and random weapon spawns",
+      "excerpt": "특정 조건으로 Dart Gun 접근을 해금한다. 해금과 실제 랜덤 출현은 다르다.",
+      "accessed_on": "2026-12-03",
+      "verification": "web_search_page_content",
+      "limits": [
+        "한국어 의역. 문서를 읽었으며 직접 플레이·영상 프레임 관찰·사용자 선호가 아니다.",
+        "기본 PC 단독 범위. 개별 장치/옵션/모든 실패·포기 손실표와 실제 만족은 별도 미확인."
+      ]
+    },
+    {
+      "id": "enrich_615120_compound_handling",
+      "kind": "external_mechanic",
+      "document": "recommender-mvp/feature-data-enrichment-2026-12-03/evidence-ledger.json",
+      "document_sha256": "26ce1c0661135afad247c47ebc4b7509f345fd97302d48fc6a70157ad08cbfad",
+      "url": "https://steamcommunity.com/app/615120/announcements/",
+      "locator": "1.0 launch / weapon handling and reload tutorial",
+      "excerpt": "무기를 손으로 잡고 다루며 재장전하는 구조.",
+      "accessed_on": "2026-12-03",
+      "verification": "web_search_page_content",
+      "limits": [
+        "한국어 의역. 문서를 읽었으며 직접 플레이·영상 프레임 관찰·사용자 선호가 아니다.",
+        "기본 PC 단독 범위. 개별 장치/옵션/모든 실패·포기 손실표와 실제 만족은 별도 미확인."
+      ]
+    }
+  ]
+}

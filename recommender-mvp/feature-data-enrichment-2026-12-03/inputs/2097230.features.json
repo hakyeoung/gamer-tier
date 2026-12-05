@@ -1,0 +1,449 @@
+{
+  "document_type": "development_feature_packet",
+  "schema_version": "development-feature-packet/1",
+  "feature_definition_version": "0.10",
+  "dataset_role": "development_only",
+  "games": [
+    {
+      "appid": 2097230,
+      "name": "Turnip Boy Robs a Bank",
+      "edition_scope": "기본 은행 강도",
+      "dimensions": {
+        "D1": {
+          "description": "은행을 돌아다니며 귀중품을 훔치고 경비와 총격전을 벌인다.",
+          "status": "confirmed",
+          "scope": "기본 은행 강도",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_2097230_D1"
+        },
+        "D2": {
+          "description": "기본 은행 강도에서 이동·전투 중 실시간으로 탄을 피하고 대응하며, 도전 타이머가 줄어든다. 만료 뒤에는 추격 압박이 커지며 즉시 강제 종료로 동일시하지 않는다.",
+          "status": "confirmed",
+          "scope": "기본 은행 강도",
+          "note": "능동 탐색·전투의 시간만 확인. 일부 연출은 타이머 정지가 보고됐으며 모든 메뉴, 자동 발사/조준 옵션은 미확인. 원래 기록은 이전 릴리스에 보존.",
+          "evidence_ref": "enrich_2097230_turnip_play"
+        },
+        "D3": {
+          "description": "은행을 탐색하며 전리품을 챙기고 경비와 싸운다.",
+          "status": "confirmed",
+          "scope": "기본 은행 강도",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_2097230_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "강도 도중 무기를 얻고 보유 무기를 바꿀 수 있다. 회수한 무기는 연구에 쓸 수 있다. 외형 모자는 능력 강화로 세지 않는다.",
+            "status": "partial",
+            "scope": "기본 은행 강도",
+            "note": "확인된 원자만 추가. 나머지 성장 조작·모든 중첩/소비 규칙은 미확인.",
+            "evidence_ref": "enrich_2097230_turnip_play"
+          },
+          "growth_operations": [
+            {
+              "id": "enrich_2097230_acquire_0",
+              "action": "acquire",
+              "targets": [
+                "weapon"
+              ],
+              "phases": [
+                "in_run"
+              ],
+              "unit_id": "run",
+              "status": "confirmed",
+              "value": "적이 떨어뜨린 무기를 얻는다.",
+              "evidence_refs": [
+                "enrich_2097230_turnip_play"
+              ],
+              "limits": [
+                "보유·선택 변화이며 모든 장착·적용·효과 중첩을 확정하지 않음."
+              ],
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "보유 무기 선택지가 바뀐다.",
+                  "evidence_refs": [
+                    "enrich_2097230_turnip_play"
+                  ],
+                  "limits": []
+                }
+              ]
+            },
+            {
+              "id": "enrich_2097230_replace_1",
+              "action": "replace",
+              "targets": [
+                "weapon"
+              ],
+              "phases": [
+                "in_run"
+              ],
+              "unit_id": "run",
+              "status": "confirmed",
+              "value": "기존 무기를 버리고 새 무기를 들어 본다.",
+              "evidence_refs": [
+                "enrich_2097230_turnip_play"
+              ],
+              "limits": [
+                "보유·선택 변화이며 모든 장착·적용·효과 중첩을 확정하지 않음."
+              ],
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "실제로 들고 쓰는 무기 구성이 바뀐다.",
+                  "evidence_refs": [
+                    "enrich_2097230_turnip_play"
+                  ],
+                  "limits": []
+                }
+              ]
+            }
+          ],
+          "unresolved_actions": [
+            {
+              "action": "upgrade",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 행위의 적용·비용·결과를 독립적으로 확인하지 않음. 부재 주장이 아님."
+              ]
+            },
+            {
+              "action": "remove_refine",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 행위의 적용·비용·결과를 독립적으로 확인하지 않음. 부재 주장이 아님."
+              ]
+            }
+          ],
+          "configuration_context": []
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "은행 도전·탈출과 은신처 영구 강화를 구분한다. 연구로 새 기본 무기 접근을 얻는다. 사망 시 전리품/금전 손실의 정확한 비율은 미확인.",
+            "status": "partial",
+            "scope": "기본 은행 강도",
+            "note": "도전 단위, 진행과 보존을 분리. 조건별 손실표와 전체 영구 계승은 별도 미확인.",
+            "evidence_ref": "enrich_2097230_turnip_play"
+          },
+          "challenge_units": [
+            {
+              "id": "run",
+              "kind": "run",
+              "parent_unit_id": null,
+              "status": "confirmed",
+              "value": "은행 진입에서 탈출 또는 사망까지의 강도 도전.",
+              "evidence_refs": [
+                "enrich_2097230_turnip_play",
+                "enrich_2097230_turnip_progress"
+              ],
+              "limits": [
+                "한 도전의 식별이며 모든 종료/저장/계승 규칙의 확인이 아님."
+              ]
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "enrich_2097230_failure",
+              "trigger": "failure",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "partial",
+                "value": "사망 시 전리품·금전 및 들고 온 무기에 손실이 보고됨.",
+                "evidence_refs": [
+                  "enrich_2097230_turnip_play"
+                ],
+                "limits": [
+                  "정확한 비율·보관함·특수 전투 예외는 미확인."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 소지품·재화·예외 전체는 미검수."
+                ]
+              }
+            },
+            {
+              "id": "enrich_2097230_new_attempt",
+              "trigger": "new_attempt",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 소지품·재화·예외 전체는 미검수."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 소지품·재화·예외 전체는 미검수."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [
+            {
+              "id": "enrich_2097230_persist_0",
+              "kind": "existing_power",
+              "from_unit_id": "run",
+              "to_unit_id": "run",
+              "state": {
+                "status": "confirmed",
+                "value": "구매한 영구 전력 강화",
+                "evidence_refs": [
+                  "enrich_2097230_turnip_progress"
+                ],
+                "limits": []
+              },
+              "condition": {
+                "status": "confirmed",
+                "value": "후속 은행 도전을 시작함",
+                "evidence_refs": [
+                  "enrich_2097230_turnip_progress"
+                ],
+                "limits": []
+              }
+            },
+            {
+              "id": "enrich_2097230_persist_1",
+              "kind": "content_access",
+              "from_unit_id": "run",
+              "to_unit_id": "run",
+              "state": {
+                "status": "confirmed",
+                "value": "연구로 연 기본 무기 선택지",
+                "evidence_refs": [
+                  "enrich_2097230_turnip_play"
+                ],
+                "limits": []
+              },
+              "condition": {
+                "status": "confirmed",
+                "value": "무기 연구 후 후속 도전을 준비함",
+                "evidence_refs": [
+                  "enrich_2097230_turnip_play"
+                ],
+                "limits": []
+              }
+            }
+          ],
+          "progression": [
+            {
+              "id": "enrich_2097230_progress_0",
+              "kind": "power_development",
+              "unit_id": "run",
+              "targets": [
+                "character"
+              ],
+              "condition": {
+                "status": "confirmed",
+                "value": "은신처에서 재화로 영구 강화를 구매함",
+                "evidence_refs": [
+                  "enrich_2097230_turnip_progress"
+                ],
+                "limits": []
+              },
+              "effect": {
+                "status": "confirmed",
+                "value": "체력·공격력 등의 기본 전력 강화",
+                "evidence_refs": [
+                  "enrich_2097230_turnip_progress"
+                ],
+                "limits": []
+              }
+            },
+            {
+              "id": "enrich_2097230_progress_1",
+              "kind": "content_unlock",
+              "unit_id": "run",
+              "targets": [
+                "weapon"
+              ],
+              "condition": {
+                "status": "confirmed",
+                "value": "회수한 무기를 연구에 투입함",
+                "evidence_refs": [
+                  "enrich_2097230_turnip_play"
+                ],
+                "limits": []
+              },
+              "effect": {
+                "status": "confirmed",
+                "value": "새 기본 무기 접근을 해금함",
+                "evidence_refs": [
+                  "enrich_2097230_turnip_play"
+                ],
+                "limits": []
+              }
+            }
+          ],
+          "unresolved": [
+            {
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "종료 원인별 소지품·재화·예외 전체는 미검수."
+              ]
+            }
+          ]
+        },
+        "D6A": {
+          "description": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+          "status": "unknown",
+          "scope": "기본 은행 강도",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_2097230_D6A"
+        },
+        "D6B": {
+          "description": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+          "status": "unknown",
+          "scope": "기본 은행 강도",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_2097230_D6B"
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "stage3_2097230_D1",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/2097230/",
+      "locator": "About This Game; approved game 2097230 play_description",
+      "excerpt": "은행을 돌아다니며 귀중품을 훔치고 경비와 총격전을 벌인다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_2097230_D2",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/2097230/",
+      "locator": "About This Game; approved game 2097230 play_description",
+      "excerpt": "총격전은 확인했으나 조준·자동 발사 및 시간 제한은 미확인이다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_2097230_D3",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/2097230/",
+      "locator": "About This Game; approved game 2097230 play_description",
+      "excerpt": "은행을 탐색하며 전리품을 챙기고 경비와 싸운다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_2097230_D4",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/2097230/",
+      "locator": "About This Game; approved game 2097230 play_description",
+      "excerpt": "여러 무기와 수집용 모자가 등장한다. 성장 조건은 미확인이다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_2097230_D5",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/2097230/",
+      "locator": "About This Game; approved game 2097230 play_description",
+      "excerpt": "실패 시 전리품의 손실·유지는 미확인이다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_2097230_D6A",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/2097230/",
+      "locator": "About This Game; approved game 2097230 play_description",
+      "excerpt": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_2097230_D6B",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/2097230/",
+      "locator": "About This Game; approved game 2097230 play_description",
+      "excerpt": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "enrich_2097230_turnip_play",
+      "kind": "external_mechanic",
+      "document": "recommender-mvp/feature-data-enrichment-2026-12-03/evidence-ledger.json",
+      "document_sha256": "26ce1c0661135afad247c47ebc4b7509f345fd97302d48fc6a70157ad08cbfad",
+      "url": "https://www.pcgamer.com/turnip-boy-robs-a-bank-review-quirky-roguelite-fun-in-a-bite-size-package/",
+      "locator": "Mollie Taylor, 2024-01-18 PC review / timer, projectile dodging, pickups, research, death",
+      "excerpt": "실제 PC 플레이 서술: 타이머 뒤 추격 증가, 탄 회피, 무기 회수·연구, 사망 손실.",
+      "accessed_on": "2026-12-03",
+      "verification": "web_search_page_content",
+      "limits": [
+        "한국어 의역. 문서를 읽었으며 직접 플레이·영상 프레임 관찰·사용자 선호가 아니다.",
+        "기본 PC 단독 범위. 개별 장치/옵션/모든 실패·포기 손실표와 실제 만족은 별도 미확인."
+      ]
+    },
+    {
+      "id": "enrich_2097230_turnip_progress",
+      "kind": "external_mechanic",
+      "document": "recommender-mvp/feature-data-enrichment-2026-12-03/evidence-ledger.json",
+      "document_sha256": "26ce1c0661135afad247c47ebc4b7509f345fd97302d48fc6a70157ad08cbfad",
+      "url": "https://gamingtrend.com/reviews/turnip-boy-robs-a-bank-review-they-gave-him-a-gun/",
+      "locator": "Jackson Lustberg, 2024-01-18 / run timer, permanent Rafael upgrades, scripted-action timer pauses",
+      "excerpt": "탈출 후 영구 강화 구매. 타이머 0은 즉시 종료가 아니며 일부 연출은 타이머를 멈춘다.",
+      "accessed_on": "2026-12-03",
+      "verification": "web_search_page_content",
+      "limits": [
+        "한국어 의역. 문서를 읽었으며 직접 플레이·영상 프레임 관찰·사용자 선호가 아니다.",
+        "기본 PC 단독 범위. 개별 장치/옵션/모든 실패·포기 손실표와 실제 만족은 별도 미확인."
+      ]
+    }
+  ]
+}
