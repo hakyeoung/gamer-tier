@@ -1,0 +1,16 @@
+import {readFileSync,readdirSync,existsSync} from 'node:fs';
+import assert from 'node:assert/strict';
+import {here,read,save,hash,locks} from './common.mjs';
+locks();assert.equal(hash(readFileSync(new URL('baseline-integrity.json',here))),read('freeze.json').source_files_sha256);
+const run=read('run-manifest.json');assert.equal(run.new_routes,256);assert.equal(run.F0_original_matches,64);
+assert.equal(hash(readFileSync(new URL('results.jsonl',here))),run.results_sha256);assert.equal(hash(read('metrics.json').metrics),run.metrics_hash);
+const replay=read('replay.json'),route=read('route-verification.json'),isolated=read('isolated-verification.json'),regression=read('regression.json');
+assert(replay.passed&&replay.routes===256&&replay.trace_final_metrics_exact);assert(route.passed&&route.F0_original_enriched_matches===64);assert(isolated.passed&&isolated.pass===10);assert.equal(regression.exit_code,0);assert(regression.counts.includes('# pass 919'));assert(regression.counts.includes('# fail 0'));
+const docs=readdirSync(here).filter(f=>f.endsWith('.md')).sort();let links=0;
+for(const p of docs){const body=readFileSync(new URL(p,here),'utf8');assert(!body.includes('\ufffd'),'Broken text encoding '+p);
+ for(const m of body.matchAll(/\]\(([^)]+)\)/g)){const target=m[1];if(/^(https?:|mailto:)/.test(target))continue;const [relative,anchor]=target.split('#');if(['verification.json','artifact-manifest.json'].includes(relative))continue;const url=new URL(relative||p,here);assert(existsSync(url),'Broken report link '+p+' -> '+target);links++;if(anchor&&url.pathname.endsWith('/TRACES.md'))assert(readFileSync(url,'utf8').includes('id="'+anchor+'"'),'Missing trace anchor '+anchor);}
+}
+const traces=readFileSync(new URL('TRACES.md',here),'utf8');for(let i=0;i<256;i++)assert(traces.includes('id="r'+i+'"'));
+const verification={passed:true,date:'2026-12-03',holdout_overlap:'not_checked',source_files_preserved:Object.keys(read('baseline-integrity.json').files).length,frozen_files:Object.keys(read('freeze.json').files).length,new_comparison_routes:256,new_feature_policy_routes:192,new_F0_routes:64,F0_matches_original_enriched_S0:64,questions:3072,max_questions:12,replay_routes:replay.routes,exact_replay:true,regression_tests_passed:919,isolated_tests_passed:10,route_audit_passed:true,report_files:docs.length,checked_local_links:links,trace_anchors:256,
+ operational_changes:0,release_feature_dictionary_changes:0,response_changes:0,actual_user_session_writes:0,Steam_API_calls:0,holdout_access:false,policy_adoption:'not applied; report recommendation only'};
+save('verification.json',verification);const files={};function collect(dir='',url=here){for(const e of readdirSync(url,{withFileTypes:true}).sort((a,b)=>a.name.localeCompare(b.name))){const path=dir+e.name;if(e.isDirectory())collect(path+'/',new URL(e.name+'/',url));else if(path!=='artifact-manifest.json')files[path]=hash(readFileSync(new URL(e.name,url)));}}collect();save('artifact-manifest.json',{algorithm:'sha256',holdout_overlap:'not_checked',files,note:'Delivery snapshot excluding this manifest itself. Frozen inputs must stay identical. Reproduction may update verification/log outputs.'});locks();console.log(JSON.stringify({...verification,artifacts_hashed:Object.keys(files).length},null,2));

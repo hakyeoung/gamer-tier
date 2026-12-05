@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {readFileSync,existsSync} from 'node:fs';
+import {here,root,pkg,read,json,hash,save,release} from './common.mjs';
+assert(!existsSync(new URL('results.jsonl',here)),'Cannot freeze after results');assert(!existsSync(new URL('freeze.json',here)),'Freeze already exists');
+const files={...json(new URL('recommender-mvp/avoid-core-audit-2026-12-04/preservation.json',root)).files};
+for(const [p,h]of Object.entries(files))assert.equal(hash(readFileSync(new URL(p,root))),h,p);
+const baseline=readFileSync(new URL('recommender-mvp/fine-feature-hybrid-trial-2026-12-03/results.jsonl',root),'utf8').trim().split('\n').map(JSON.parse).filter(r=>r.arm==='F0');
+save('baseline-manifest.json',{routes:baseline.map(r=>({id:r.id,trace:hash(r.trace.map(t=>({key:t.key,answers:t.answers,changes:t.changes}))),final:r.final_hash})),holdout_overlap:'not_checked'});
+for(const p of ['POLICIES.md','common.mjs','optimistic.mjs','selector.mjs','runner.mjs','baseline-manifest.json'])files['recommender-mvp/budget-avoid-trial-2026-12-04/'+p]=hash(readFileSync(new URL(p,here)));
+for(const p of ['recommender-mvp/feature-discovery-trial-2026-12-03/evaluate.mjs','recommender-mvp/feature-discovery-trial-2026-12-03/selector.mjs','recommender-mvp/fine-feature-hybrid-trial-2026-12-03/public-context.json','recommender-mvp/feature-data-enrichment-2026-12-03/s0-oracles.json','recommender-mvp/avoid-core-audit-2026-12-04/existing-path-events.json'])files[p]=hash(readFileSync(new URL(p,root)));
+save('freeze.json',{release:release.receipt,conditions:384,independent_runs:384,checkpoint_reuse:0,policies:['A12','A16','A20','B12','B16','B20'],holdout_overlap:'not_checked',files});console.log(JSON.stringify({frozen:true,files:Object.keys(files).length,policy_sha256:files['recommender-mvp/budget-avoid-trial-2026-12-04/POLICIES.md']}));
