@@ -1,0 +1,159 @@
+[
+  {
+    "output": "recommender-mvp/web/config.mjs",
+    "base_path": "recommender-mvp/web/config.mjs",
+    "input": {
+      "kind": "source",
+      "path": "recommender-mvp/staged-budget-deployment-2026-12-04/overrides/config.mjs",
+      "sha256": "cb4795241f5a7a81d12256c022089139d43ad4f46cf316ff21e4a256f292c692",
+      "transforms": []
+    },
+    "output_sha256": "cb4795241f5a7a81d12256c022089139d43ad4f46cf316ff21e4a256f292c692"
+  },
+  {
+    "output": "recommender-mvp/web/question-media.mjs",
+    "base_path": "recommender-mvp/web/question-media.mjs",
+    "input": {
+      "kind": "source",
+      "path": "recommender-mvp/video-expansion-2026-12-04/overrides/question-media.mjs",
+      "sha256": "f353ae4eb357c19d3b664ec2b15d41836bde1587849f9379db90c050685f0151",
+      "transforms": []
+    },
+    "output_sha256": "f353ae4eb357c19d3b664ec2b15d41836bde1587849f9379db90c050685f0151"
+  },
+  {
+    "output": "recommender-mvp/web/question-media-v1.json",
+    "base_path": "recommender-mvp/web/question-media-v1.json",
+    "input": {
+      "kind": "source",
+      "path": "recommender-mvp/video-expansion-2026-12-04/overrides/question-media-v1.json",
+      "sha256": "bf98acc5d9142b050a4685d3ac924c0af24de218d46a2124fb60e6dd96296511",
+      "transforms": []
+    },
+    "output_sha256": "bf98acc5d9142b050a4685d3ac924c0af24de218d46a2124fb60e6dd96296511"
+  },
+  {
+    "output": "recommender-mvp/web/server.mjs",
+    "base_path": "recommender-mvp/web/server.mjs",
+    "input": {
+      "kind": "source",
+      "path": "recommender-mvp/video-expansion-2026-12-04/overrides/server.mjs",
+      "sha256": "6bd538176b3cbc6d740bfb15349bbfae5b1632af8faca93769821b640866a243",
+      "transforms": [
+        {
+          "id": "hls-full-static-route",
+          "find": "const assets = new Map([",
+          "replace": "const assets = new Map([\n  ['/vendor/hls-1.7.3.mjs',['vendor/hls-1.7.3.mjs','text/javascript; charset=utf-8']],",
+          "occurrences": 1
+        }
+      ]
+    },
+    "output_sha256": "fc64a39454ed0a7623622ed11a9b48fa4f54c8ced6263ea657c2b15428b5b161"
+  },
+  {
+    "output": "recommender-mvp/web/service.mjs",
+    "base_path": "recommender-mvp/web/service.mjs",
+    "input": {
+      "kind": "source",
+      "path": "recommender-mvp/staged-budget-deployment-2026-12-04/overrides/service.mjs",
+      "sha256": "5a4524be85ae8bb344bf549722bb27c1bccf924cc85a775222bc4ad7fca82c6e",
+      "transforms": []
+    },
+    "output_sha256": "5a4524be85ae8bb344bf549722bb27c1bccf924cc85a775222bc4ad7fca82c6e"
+  },
+  {
+    "output": "recommender-mvp/web/study-export.mjs",
+    "base_path": "recommender-mvp/web/study-export.mjs",
+    "input": {
+      "kind": "source",
+      "path": "recommender-mvp/staged-budget-deployment-2026-12-04/overrides/study-export.mjs",
+      "sha256": "dc47b34cd34c6246d219a55543d821d07a13608c982c08a0dfbeb0b3e4b175cf",
+      "transforms": []
+    },
+    "output_sha256": "dc47b34cd34c6246d219a55543d821d07a13608c982c08a0dfbeb0b3e4b175cf"
+  },
+  {
+    "output": "recommender-mvp/web/user-study.mjs",
+    "base_path": "recommender-mvp/web/user-study.mjs",
+    "input": {
+      "kind": "source",
+      "path": "recommender-mvp/staged-budget-deployment-2026-12-04/overrides/user-study.mjs",
+      "sha256": "118bc964f8a9f7d79d91b642a09920f47f58405eed65f5b50d4573dedfb9d898",
+      "transforms": []
+    },
+    "output_sha256": "118bc964f8a9f7d79d91b642a09920f47f58405eed65f5b50d4573dedfb9d898"
+  },
+  {
+    "output": "recommender-mvp/web/dist/app.js",
+    "base_path": "recommender-mvp/web/public/app.js",
+    "input": {
+      "kind": "source",
+      "path": "recommender-mvp/staged-budget-deployment-2026-12-04/overrides/app.js",
+      "sha256": "c1a7736f943c76d7059c58562ca3711f44b59f75cea650af12246e5327ab68e5",
+      "transforms": []
+    },
+    "output_sha256": "c1a7736f943c76d7059c58562ca3711f44b59f75cea650af12246e5327ab68e5"
+  },
+  {
+    "output": "recommender-mvp/web/dist/segment-player.mjs",
+    "base_path": "recommender-mvp/web/public/segment-player.mjs",
+    "input": {
+      "kind": "source",
+      "path": "recommender-mvp/video-expansion-2026-12-04/overrides/public/segment-player.mjs",
+      "sha256": "ccfc208d3aa2379c553e55aee9b6e1d0ba81b6fc474b3011a704f88a34d11e53",
+      "transforms": [
+        {
+          "id": "hls-full-lazy-import",
+          "find": "./vendor/hls.light-1.7.3.mjs",
+          "replace": "./vendor/hls-1.7.3.mjs",
+          "occurrences": 1
+        }
+      ]
+    },
+    "output_sha256": "ab392a30ea3f53cbc322845e0002910557f7af1a3ca598e0056afff9d711c6a2"
+  },
+  {
+    "output": "recommender-mvp/web/official-steam-playback.mjs",
+    "base_path": "recommender-mvp/web/official-steam-playback.mjs",
+    "input": {
+      "kind": "source",
+      "path": "recommender-mvp/video-expansion-2026-12-04/overrides/official-steam-playback.mjs",
+      "sha256": "e7bb359d3919b1d0e4b5327b5ab1028c56bb0748fa1ea76a7869721e072ea8fc",
+      "transforms": []
+    },
+    "output_sha256": "e7bb359d3919b1d0e4b5327b5ab1028c56bb0748fa1ea76a7869721e072ea8fc"
+  },
+  {
+    "output": "recommender-mvp/web/dist/vendor/hls.light-1.7.3.mjs",
+    "base_path": "recommender-mvp/web/public/vendor/hls.light-1.7.3.mjs",
+    "input": {
+      "kind": "npm-tar-member",
+      "path": "recommender-mvp/video-expansion-2026-12-04/sources/hls.js-1.7.3.tgz",
+      "sha256": "a7290f1645f7c605baec75638acda6c6f7b08dde8a615c841a19d0e38df88729",
+      "member": "package/dist/hls.light.mjs"
+    },
+    "output_sha256": "0c4f60fc126ef62dc18e8e5e7b1984cf77628aa2a230688dcf5bea7f3966e052"
+  },
+  {
+    "output": "recommender-mvp/web/dist/vendor/hls.js-LICENSE",
+    "base_path": "recommender-mvp/web/public/vendor/hls.js-LICENSE",
+    "input": {
+      "kind": "npm-tar-member",
+      "path": "recommender-mvp/video-expansion-2026-12-04/sources/hls.js-1.7.3.tgz",
+      "sha256": "a7290f1645f7c605baec75638acda6c6f7b08dde8a615c841a19d0e38df88729",
+      "member": "package/LICENSE"
+    },
+    "output_sha256": "ca8773cf798c7ed997d4dd7c8e23c348699f8d5b7462636694cc14de6cda12db"
+  },
+  {
+    "output": "recommender-mvp/web/dist/vendor/hls-1.7.3.mjs",
+    "base_path": "recommender-mvp/web/public/vendor/hls-1.7.3.mjs",
+    "input": {
+      "kind": "npm-tar-member",
+      "path": "recommender-mvp/video-expansion-2026-12-04/sources/hls.js-1.7.3.tgz",
+      "sha256": "a7290f1645f7c605baec75638acda6c6f7b08dde8a615c841a19d0e38df88729",
+      "member": "package/dist/hls.mjs"
+    },
+    "output_sha256": "11e668e41247b44b5807a10264f36e2edd9eaaa681167c46c9a681bd3757059b"
+  }
+]

@@ -1,0 +1,279 @@
+{
+  "document_type": "development_feature_packet",
+  "schema_version": "development-feature-packet/1",
+  "feature_definition_version": "0.10",
+  "dataset_role": "development_only",
+  "games": [
+    {
+      "appid": 4914600,
+      "name": "Pot's On!",
+      "edition_scope": "냄비 내부 배치",
+      "dimensions": {
+        "D1": {
+          "description": "제한된 칸에 재료를 배치해 시너지를 만든다.",
+          "status": "confirmed",
+          "scope": "냄비 내부 배치",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_4914600_D1"
+        },
+        "D2": {
+          "description": "기본적으로 매초 무작위 칸에 MSG가 떨어져 그 칸 아이템의 재사용 시간을 줄인다.",
+          "status": "confirmed",
+          "scope": "냄비 내부 배치",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_4914600_D2"
+        },
+        "D3": {
+          "description": "상점을 다시 굴리고 재료를 배치해 아이템 발동을 앞당긴다.",
+          "status": "confirmed",
+          "scope": "냄비 내부 배치",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_4914600_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "시너지 단계가 높을수록 MSG가 더 많이 빠르게 떨어진다.",
+            "status": "partial",
+            "scope": "냄비 내부 배치",
+            "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+            "evidence_ref": "stage3_4914600_D4"
+          },
+          "growth_operations": [],
+          "unresolved_actions": [
+            {
+              "action": "acquire",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+              ]
+            },
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+              ]
+            },
+            {
+              "action": "upgrade",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+              ]
+            },
+            {
+              "action": "remove_refine",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+              ]
+            }
+          ],
+          "configuration_context": []
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "탑을 오르며 몬스터를 상대한다. 재도전 시 유지 규칙은 미확인이다.",
+            "status": "partial",
+            "scope": "냄비 내부 배치",
+            "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+            "evidence_ref": "stage3_4914600_D5"
+          },
+          "challenge_units": [
+            {
+              "id": "run",
+              "kind": "run",
+              "parent_unit_id": null,
+              "status": "partial",
+              "value": "냄비 내부 배치",
+              "evidence_refs": [
+                "stage3_4914600_D5"
+              ],
+              "limits": [
+                "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+              ]
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "POT_failure",
+              "trigger": "failure",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+                ]
+              }
+            },
+            {
+              "id": "POT_new_attempt",
+              "trigger": "new_attempt",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [],
+          "progression": [],
+          "unresolved": [
+            {
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+              ]
+            }
+          ]
+        },
+        "D6A": {
+          "description": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+          "status": "unknown",
+          "scope": "냄비 내부 배치",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_4914600_D6A"
+        },
+        "D6B": {
+          "description": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+          "status": "unknown",
+          "scope": "냄비 내부 배치",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_4914600_D6B"
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "stage3_4914600_D1",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/4914600/",
+      "locator": "About This Game; approved game 4914600 play_description",
+      "excerpt": "제한된 칸에 재료를 배치해 시너지를 만든다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_4914600_D2",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/4914600/",
+      "locator": "About This Game; approved game 4914600 play_description",
+      "excerpt": "기본적으로 매초 무작위 칸에 MSG가 떨어져 그 칸 아이템의 재사용 시간을 줄인다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_4914600_D3",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/4914600/",
+      "locator": "About This Game; approved game 4914600 play_description",
+      "excerpt": "상점을 다시 굴리고 재료를 배치해 아이템 발동을 앞당긴다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_4914600_D4",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/4914600/",
+      "locator": "About This Game; approved game 4914600 play_description",
+      "excerpt": "시너지 단계가 높을수록 MSG가 더 많이 빠르게 떨어진다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_4914600_D5",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/4914600/",
+      "locator": "About This Game; approved game 4914600 play_description",
+      "excerpt": "탑을 오르며 몬스터를 상대한다. 재도전 시 유지 규칙은 미확인이다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_4914600_D6A",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/4914600/",
+      "locator": "About This Game; approved game 4914600 play_description",
+      "excerpt": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_4914600_D6B",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/4914600/",
+      "locator": "About This Game; approved game 4914600 play_description",
+      "excerpt": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    }
+  ]
+}

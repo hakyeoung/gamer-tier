@@ -1,0 +1,196 @@
+{
+  "schema_version": "reviewed-reference-cues/1",
+  "version": 1,
+  "selection": "review_priority_then_catalog_order",
+  "entries": [
+    {
+      "question_id": "E_TURN",
+      "question_version": 1,
+      "semantic_key": "Q02/Q02_b",
+      "appid": 262060,
+      "name": "Darkest Dungeon",
+      "review_priority": 1,
+      "source_status": "confirmed",
+      "scope": "영웅 턴 전투",
+      "evidence": [
+        {
+          "dimension": "D2",
+          "evidence_ref": "v09_262060_D2",
+          "status": "confirmed",
+          "description": "전투는 턴제, 마을에서 모집·훈련·회복을 관리하는 별도 준비 국면이 있음. 준비 국면의 시간 압박 여부는 미확인."
+        }
+      ],
+      "cue": "Darkest Dungeon에서의 턴제 전투를 떠올려 보세요.",
+      "prompt": "새로운 게임에서도 차례마다 다음 행동을 고르고 계산하는 전투를 즐기고 싶으신가요?",
+      "role": "general_expected_preference"
+    },
+    {
+      "question_id": "E_TURN",
+      "question_version": 1,
+      "semantic_key": "Q02/Q02_b",
+      "appid": 590380,
+      "name": "Into the Breach",
+      "review_priority": 1,
+      "source_status": "confirmed",
+      "scope": "격자 턴 전투",
+      "evidence": [
+        {
+          "dimension": "D2",
+          "evidence_ref": "v09_590380_D2",
+          "status": "confirmed",
+          "description": "턴제 전투이며 적의 공격이 실행 전에 예고됨. 제한시간/실시간 반응이 필수인지는 현재 자료에서 확인하지 않음."
+        }
+      ],
+      "cue": "Into the Breach에서의 턴제 전투를 떠올려 보세요.",
+      "prompt": "새로운 게임에서도 차례마다 다음 행동을 고르고 계산하는 전투를 즐기고 싶으신가요?",
+      "role": "general_expected_preference"
+    },
+    {
+      "question_id": "E_TURN",
+      "question_version": 1,
+      "semantic_key": "Q02/Q02_b",
+      "appid": 1102190,
+      "name": "Monster Train",
+      "review_priority": 1,
+      "source_status": "confirmed",
+      "scope": "기본 PC 솔로 표준 런 / 전투의 선택과 해결",
+      "evidence": [
+        {
+          "dimension": "D2",
+          "evidence_ref": "mt_D2",
+          "status": "confirmed",
+          "description": "전투는 턴제로, 플레이어가 손의 카드로 배치·주문을 선택한 뒤 턴 종료를 누르면 양쪽 유닛들의 교전이 처리된다. 살아남은 일반 적은 위층으로 이동하고 다음 선택 국면이 온다."
+        }
+      ],
+      "cue": "Monster Train에서 턴마다 카드로 행동을 고르는 전투를 떠올려 보세요.",
+      "prompt": "새로운 게임에서도 차례마다 다음 행동을 고르고 계산하는 전투를 즐기고 싶으신가요?",
+      "role": "general_expected_preference"
+    },
+    {
+      "question_id": "E_REALTIME",
+      "question_version": 1,
+      "semantic_key": "Q02/Q02_a",
+      "appid": 1942280,
+      "name": "Brotato",
+      "review_priority": 1,
+      "source_status": "confirmed",
+      "scope": "실시간 웨이브",
+      "evidence": [
+        {
+          "dimension": "D2",
+          "evidence_ref": "v09_1942280_D2",
+          "status": "confirmed",
+          "description": "20~90초 동안 지속되는 실시간 적 웨이브와 웨이브 사이 상점 선택이 구별됨. 상점의 제한시간은 미확인."
+        }
+      ],
+      "cue": "Brotato의 웨이브에서 실시간으로 적을 피하며 생존하던 플레이를 떠올려 보세요.",
+      "prompt": "새로운 게임에서도 실시간으로 상황을 판단하고 반응하는 플레이를 즐기고 싶으신가요?",
+      "role": "general_expected_preference"
+    },
+    {
+      "question_id": "E_REALTIME",
+      "question_version": 1,
+      "semantic_key": "Q02/Q02_a",
+      "appid": 588650,
+      "name": "Dead Cells",
+      "review_priority": 1,
+      "source_status": "confirmed",
+      "scope": "기본 PC 솔로 / 활성 전투와 생물군계 탐험",
+      "evidence": [
+        {
+          "dimension": "D2",
+          "evidence_ref": "dc_D2",
+          "status": "confirmed",
+          "description": "활성 전투와 탐험에서 이동·점프·회피·공격이 실시간으로 진행되고 적과 함정의 움직임에 맞춰 즉시 입력한다."
+        }
+      ],
+      "cue": "Dead Cells에서 실시간으로 적과 함정에 대응하던 전투·탐험을 떠올려 보세요.",
+      "prompt": "새로운 게임에서도 실시간으로 상황을 판단하고 반응하는 플레이를 즐기고 싶으신가요?",
+      "role": "general_expected_preference"
+    },
+    {
+      "question_id": "E_REALTIME",
+      "question_version": 1,
+      "semantic_key": "Q02/Q02_a",
+      "appid": 692890,
+      "name": "Roboquest",
+      "review_priority": 1,
+      "source_status": "confirmed",
+      "scope": "기본 PC 솔로 정규 런 / 활성 전투·레벨 이동",
+      "evidence": [
+        {
+          "dimension": "D2",
+          "evidence_ref": "rq_D2",
+          "status": "confirmed",
+          "description": "정규 런의 교전과 레벨 이동은 실시간이다. 적이 움직이고 탄을 쏘는 동안 이동·점프·조준·사격을 동시에 조절한다."
+        }
+      ],
+      "cue": "Roboquest에서 실시간으로 이동하며 적과 탄막에 대응하던 플레이를 떠올려 보세요.",
+      "prompt": "새로운 게임에서도 실시간으로 상황을 판단하고 반응하는 플레이를 즐기고 싶으신가요?",
+      "role": "general_expected_preference"
+    },
+    {
+      "question_id": "E_MANUAL",
+      "question_version": 2,
+      "semantic_key": "Q01/Q01_a",
+      "appid": 247080,
+      "name": "Crypt of the NecroDancer",
+      "review_priority": 1,
+      "source_status": "confirmed",
+      "scope": "박자에 맞춘 직접 전투",
+      "evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "v09_247080_D1",
+          "status": "confirmed",
+          "description": "박자에 맞춰 캐릭터 이동과 전투 행동을 직접 입력함. 캐릭터별 플레이 방식 차이는 별도 조건."
+        }
+      ],
+      "cue": "Crypt of the NecroDancer에서 박자에 맞춰 이동과 전투 행동을 직접 입력하던 플레이를 떠올려 보세요.",
+      "prompt": "새로운 게임에서도 캐릭터의 이동과 공격 타이밍을 모두 직접 조작하는 방식을 즐기고 싶으신가요?",
+      "role": "general_expected_preference"
+    },
+    {
+      "question_id": "E_MANUAL",
+      "question_version": 2,
+      "semantic_key": "Q01/Q01_a",
+      "appid": 266510,
+      "name": "Hand of Fate",
+      "review_priority": 1,
+      "source_status": "confirmed",
+      "scope": "실시간 액션 전투",
+      "evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "v09_266510_D1",
+          "status": "confirmed",
+          "description": "덱을 직접 구성하고 카드로 진행하는 탐험 단계와, 액션 RPG 방식으로 직접 싸우는 전투 단계를 모두 가짐."
+        }
+      ],
+      "cue": "Hand of Fate의 액션 전투에서 직접 싸우던 플레이를 떠올려 보세요.",
+      "prompt": "새로운 게임에서도 캐릭터의 이동과 공격 타이밍을 모두 직접 조작하는 방식을 즐기고 싶으신가요?",
+      "role": "general_expected_preference"
+    },
+    {
+      "question_id": "E_ORIENTATION",
+      "question_version": 1,
+      "semantic_key": "Q04/Q04_b",
+      "appid": 262060,
+      "name": "Darkest Dungeon",
+      "review_priority": 1,
+      "source_status": "confirmed",
+      "scope": "원정 계획·파티·자원 운영",
+      "evidence": [
+        {
+          "dimension": "D3",
+          "evidence_ref": "v09_262060_D3",
+          "status": "confirmed",
+          "description": "파티 전투·스트레스·회복·영지 관리를 수행한다. **원정 전에 방문 지역의 적·상태 이상·Curio 위험에 대비해 보급품을 구입하고 파티를 준비**하며, 원정 중 이를 활용한다. 전투에서는 적을 이동시켜 위치별 기술을 제한·유도할 수 있고, 일부 적은 특정 위치에서 행동이 하나로 정해질 수 있다."
+        }
+      ],
+      "cue": "Darkest Dungeon의 원정 계획과 파티·자원 관리를 떠올려 보세요.",
+      "prompt": "새로운 게임에서도 전술·구성·계산과 자원 배분을 중심으로 하는 플레이를 즐기고 싶으신가요?",
+      "role": "general_expected_preference"
+    }
+  ]
+}

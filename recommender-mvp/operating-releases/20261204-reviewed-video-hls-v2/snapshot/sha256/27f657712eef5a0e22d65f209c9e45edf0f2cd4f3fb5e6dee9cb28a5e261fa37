@@ -1,0 +1,1441 @@
+{
+  "schema_version": "activity-groups/isolated/1",
+  "reviewed_feature_version": 2,
+  "runtime_sha256": "76c8f5d5c5ee4613768cae0c0ff47ee1313f3886a76d3424deece343b66ee5e2",
+  "catalog_input_sha256": "5cdefd7a2e019af637c999aeff2eae222bbee949d51bb838c41f4e53d3bf0abd",
+  "base_registry_sha256": "3dee0188ab4658ded56a5b3c4cae50c52d806ec8baff021181f9be386078aac7",
+  "activity_review_sha256": "404c2885dfd13542dff8f7e97866aa108eae133f7a0e7398fb78c55df6420e86",
+  "groups": [
+    {
+      "id": "cards",
+      "version": 1,
+      "title": "카드·덱으로 진행 방식 바꾸기",
+      "summary": "카드나 덱의 구성을 직접 바꾸고, 선택한 구성이 이후 도전 방식에 영향을 줍니다.",
+      "scope": {
+        "edition": "base_game",
+        "platform": "pc",
+        "mode": "solo",
+        "phases": [
+          "deck_configuration"
+        ],
+        "detail": "기본 PC 단독 도전의 카드·덱 구성. 각 게임의 구성 시점과 역할을 구별한다."
+      },
+      "required_claims": [
+        {
+          "id": "affects_play",
+          "description": "선택한 카드 구성이 이후 진행 방식에 영향을 준다.",
+          "phases": [
+            "deck_configuration"
+          ],
+          "dimensions": [
+            "D3",
+            "D4"
+          ]
+        },
+        {
+          "id": "build_deck",
+          "description": "플레이어가 카드·덱 구성을 선택하거나 변경한다.",
+          "phases": [
+            "deck_configuration"
+          ],
+          "dimensions": [
+            "D4"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "appid": 266510,
+          "reason": "도전 전에 덱을 구성해 모험에 등장할 만남과 던전 층을 바꾼다.",
+          "scope": {
+            "edition": "base_game",
+            "platform": "pc",
+            "mode": "solo",
+            "phases": [
+              "deck_configuration"
+            ],
+            "detail": "원작 PC 기본 카드 모험의 도전 전 덱 구성."
+          },
+          "status": "confirmed",
+          "evidence": [
+            {
+              "claim_id": "affects_play",
+              "dimension": "D3",
+              "evidence_ref": "v09_266510_D3",
+              "phases": [
+                "deck_configuration"
+              ],
+              "source_scope": "퀘스트/던전",
+              "basis": "자신이 만든 덱으로 생성되는 던전·만남을 진행한다."
+            },
+            {
+              "claim_id": "build_deck",
+              "dimension": "D4",
+              "evidence_ref": "v09_266510_D4",
+              "phases": [
+                "deck_configuration"
+              ],
+              "source_scope": "런 전 덱 구성 ↔ 런 중 장비",
+              "basis": "도전 전 덱의 카드 구성을 변경한다."
+            }
+          ]
+        },
+        {
+          "appid": 646570,
+          "reason": "탑을 오르며 카드 덱과 유물을 구성하고 카드로 공격과 방어를 선택한다.",
+          "scope": {
+            "edition": "base_game",
+            "platform": "pc",
+            "mode": "solo",
+            "phases": [
+              "deck_configuration"
+            ],
+            "detail": "원작 PC 기본 런의 덱 구성과 이어지는 전투."
+          },
+          "status": "confirmed",
+          "evidence": [
+            {
+              "claim_id": "affects_play",
+              "dimension": "D3",
+              "evidence_ref": "pilot_v2_646570_D3_20261116",
+              "phases": [
+                "deck_configuration"
+              ],
+              "source_scope": "원작 PC 기본 런의 경로·덱/유물·턴 전투 / 의도 변경은 명시된 일부 적 사례에 한정",
+              "basis": "구성한 덱의 카드로 전투에서 공격·방어를 수행한다."
+            },
+            {
+              "claim_id": "build_deck",
+              "dimension": "D4",
+              "evidence_ref": "v09_646570_D4",
+              "phases": [
+                "deck_configuration"
+              ],
+              "source_scope": "런 내 덱 구성",
+              "basis": "런마다 카드 덱을 만들고 유물을 획득한다."
+            }
+          ]
+        },
+        {
+          "appid": 2379780,
+          "reason": "덱과 조커 등 카드 구성을 선택해 해당 런의 점수 계산과 전략을 바꾼다.",
+          "scope": {
+            "edition": "base_game",
+            "platform": "pc",
+            "mode": "solo",
+            "phases": [
+              "deck_configuration"
+            ],
+            "detail": "기본 블라인드를 진행하는 런의 덱·조커 등 카드 구성."
+          },
+          "status": "confirmed",
+          "evidence": [
+            {
+              "claim_id": "affects_play",
+              "dimension": "D4",
+              "evidence_ref": "v09_2379780_D4",
+              "phases": [
+                "deck_configuration"
+              ],
+              "source_scope": "런 내 구성",
+              "basis": "조합이 현재 런의 점수 계산과 전략에 영향을 준다."
+            },
+            {
+              "claim_id": "build_deck",
+              "dimension": "D4",
+              "evidence_ref": "v09_2379780_D4",
+              "phases": [
+                "deck_configuration"
+              ],
+              "source_scope": "런 내 구성",
+              "basis": "조커·덱·타로·행성 카드·바우처 등 런 내 구성 선택."
+            }
+          ]
+        },
+        {
+          "appid": 1102190,
+          "reason": "카드를 추가·강화·제거해 이후 전투의 유닛·주문 구성과 방어 선택을 바꾼다.",
+          "scope": {
+            "edition": "base_game",
+            "platform": "pc",
+            "mode": "solo",
+            "phases": [
+              "deck_configuration"
+            ],
+            "detail": "Steam 원작 기본 PC 솔로 표준 런의 전투 사이 카드 구성."
+          },
+          "status": "confirmed",
+          "evidence": [
+            {
+              "claim_id": "build_deck",
+              "dimension": "D4",
+              "evidence_ref": "mt_D4",
+              "basis": "전투 사이에 카드 구성 변경을 선택한다.",
+              "record_path": "configuration_context/0",
+              "phases": [
+                "deck_configuration"
+              ],
+              "source_scope": "기본 PC 솔로 표준 런 / 덱 구성 및 전투 효과의 연계"
+            },
+            {
+              "claim_id": "affects_play",
+              "dimension": "D4",
+              "evidence_ref": "mt_floor",
+              "basis": "덱의 변경이 이후 전투의 유닛 배치와 주문 선택에 반영된다.",
+              "record_path": "configuration_context/1",
+              "phases": [
+                "deck_configuration"
+              ],
+              "source_scope": "기본 PC 솔로 표준 런 / 덱 구성 및 전투 효과의 연계"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dive_food",
+      "version": 1,
+      "title": "잠수 어획과 식당 운영",
+      "summary": "실시간으로 잠수해 물고기를 잡고, 얻은 자원은 식당 운영에 사용합니다.",
+      "scope": {
+        "edition": "base_game",
+        "platform": "pc",
+        "mode": "solo",
+        "phases": [
+          "diving",
+          "restaurant_service"
+        ],
+        "detail": "기본 PC 단독 플레이의 낮 잠수·저녁 초밥집 운영."
+      },
+      "required_claims": [
+        {
+          "id": "dive",
+          "description": "직접 잠수하여 어류를 포획한다.",
+          "phases": [
+            "diving"
+          ],
+          "dimensions": [
+            "D1"
+          ]
+        },
+        {
+          "id": "realtime_dive",
+          "description": "활성 잠수에서 이동과 포획은 실시간으로 진행된다.",
+          "dimensions": [
+            "D2"
+          ],
+          "phases": [
+            "diving"
+          ]
+        },
+        {
+          "id": "restaurant",
+          "description": "잠수에서 얻은 자원을 식당 운영에 연결한다.",
+          "phases": [
+            "diving",
+            "restaurant_service"
+          ],
+          "dimensions": [
+            "D3"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "appid": 1868140,
+          "reason": "낮에는 물고기를 포획하고 밤에는 어획 자원을 초밥집 영업에 사용한다.",
+          "scope": {
+            "edition": "base_game",
+            "platform": "pc",
+            "mode": "solo",
+            "phases": [
+              "diving",
+              "restaurant_service"
+            ],
+            "detail": "기본 잠수·포획·탈출과 초밥집 영업. 모든 미니게임이나 시작 상태 초기화는 별도."
+          },
+          "status": "confirmed",
+          "evidence": [
+            {
+              "claim_id": "dive",
+              "dimension": "D1",
+              "evidence_ref": "v09_1868140_D1",
+              "phases": [
+                "diving"
+              ],
+              "source_scope": "낮 잠수 ↔ 밤 식당",
+              "basis": "직접 잠수해 작살 등의 수단으로 어류를 포획한다."
+            },
+            {
+              "claim_id": "realtime_dive",
+              "dimension": "D2",
+              "evidence_ref": "pilot_v2_1868140_D2_20261116",
+              "phases": [
+                "diving"
+              ],
+              "source_scope": "기본 PC 단독 일반 잠수의 이동·어획·위험 대응 / 초밥집 메뉴 준비와 영업 서비스의 단계 구분",
+              "basis": "일반 잠수에서 직접 이동·포획·탈출을 실시간으로 수행한다."
+            },
+            {
+              "claim_id": "restaurant",
+              "dimension": "D3",
+              "evidence_ref": "v09_1868140_D3",
+              "phases": [
+                "diving",
+                "restaurant_service"
+              ],
+              "source_scope": "잠수 ↔ 식당/강화",
+              "basis": "해저 어획 자원으로 초밥집을 운영하는 이중 루프가 확인됐다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "expedition",
+      "version": 1,
+      "title": "보급·파티와 장기 원정 관리",
+      "summary": "원정 전에 보급과 파티를 준비하고, 원정의 스트레스와 장기 영지·영웅을 관리합니다.",
+      "scope": {
+        "edition": "base_game",
+        "platform": "pc",
+        "mode": "solo",
+        "phases": [
+          "before_expedition",
+          "expedition",
+          "campaign"
+        ],
+        "detail": "기본 PC 단독 캠페인의 원정 준비·진행과 장기 운영."
+      },
+      "required_claims": [
+        {
+          "id": "campaign_management",
+          "description": "원정을 포함하는 캠페인에서 영지·영웅을 장기 운영한다.",
+          "phases": [
+            "campaign"
+          ],
+          "dimensions": [
+            "D5"
+          ]
+        },
+        {
+          "id": "expedition_stress",
+          "description": "원정에서 파티의 스트레스에 대응한다.",
+          "phases": [
+            "expedition"
+          ],
+          "dimensions": [
+            "D3"
+          ]
+        },
+        {
+          "id": "prepare_party",
+          "description": "원정을 앞두고 파티를 준비한다.",
+          "phases": [
+            "before_expedition"
+          ],
+          "dimensions": [
+            "D3"
+          ]
+        },
+        {
+          "id": "prepare_provisions",
+          "description": "예상하는 원정 위험에 맞춰 출발 전에 보급품을 마련한다.",
+          "phases": [
+            "before_expedition"
+          ],
+          "dimensions": [
+            "D3"
+          ]
+        },
+        {
+          "id": "train_skills",
+          "description": "캠페인에서 원정 전에 영웅 기술을 학습할 수 있다.",
+          "dimensions": [
+            "D4"
+          ],
+          "phases": [
+            "before_expedition"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "appid": 262060,
+          "reason": "원정 전에 보급을 사고 파티를 준비하며, 원정의 스트레스와 장기 캠페인을 관리한다.",
+          "scope": {
+            "edition": "base_game",
+            "platform": "pc",
+            "mode": "solo",
+            "phases": [
+              "before_expedition",
+              "expedition",
+              "campaign"
+            ],
+            "detail": "원작 기본 캠페인. 보급 구매·파티 준비·원정·영지 운영의 구별에 한정."
+          },
+          "status": "confirmed",
+          "evidence": [
+            {
+              "claim_id": "campaign_management",
+              "dimension": "D5",
+              "evidence_ref": "v09_262060_D5",
+              "record_path": "challenge_units/0",
+              "phases": [
+                "campaign"
+              ],
+              "source_scope": "campaign",
+              "basis": "영지와 영웅을 장기 관리하는 캠페인 단위가 확인됐다."
+            },
+            {
+              "claim_id": "expedition_stress",
+              "dimension": "D3",
+              "evidence_ref": "v09_262060_D3",
+              "phases": [
+                "expedition"
+              ],
+              "source_scope": "원정 지역 선택·보급 구매 / 원정 전투 / 영지",
+              "basis": "파티 전투 및 스트레스·회복이 원정 운영에 포함된다."
+            },
+            {
+              "claim_id": "prepare_party",
+              "dimension": "D3",
+              "evidence_ref": "v09_262060_D3",
+              "phases": [
+                "before_expedition"
+              ],
+              "source_scope": "원정 지역 선택·보급 구매 / 원정 전투 / 영지",
+              "basis": "원정 역할과 위험에 맞게 파티를 준비한다."
+            },
+            {
+              "claim_id": "prepare_provisions",
+              "dimension": "D3",
+              "evidence_ref": "v09_262060_D3",
+              "phases": [
+                "before_expedition"
+              ],
+              "source_scope": "원정 지역 선택·보급 구매 / 원정 전투 / 영지",
+              "basis": "지역의 적·상태 이상·Curio 위험에 대비해 보급품을 구매한다."
+            },
+            {
+              "claim_id": "train_skills",
+              "dimension": "D4",
+              "evidence_ref": "dd1_guild",
+              "record_path": "growth_operations/1",
+              "phases": [
+                "before_expedition"
+              ],
+              "source_scope": "campaign / campaign_management / before_expedition",
+              "basis": "원정 전 캠페인 시설 Guild에서 학습 가능한 전투 기술을 추가할 수 있다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physical_environment",
+      "version": 1,
+      "title": "동굴 물질·지형 활용",
+      "summary": "동굴에서 지형과 물질을 변형하거나 활용해 위험에 대응합니다.",
+      "scope": {
+        "edition": "base_game",
+        "platform": "pc",
+        "mode": "solo",
+        "phases": [
+          "exploration"
+        ],
+        "detail": "기본 PC 단독 런의 동굴 탐험과 확인된 생물군계별 환경 대응."
+      },
+      "required_claims": [
+        {
+          "id": "use_environment",
+          "description": "탐험 중 지형 또는 물질을 변형·활용해 생존한다.",
+          "phases": [
+            "exploration"
+          ],
+          "dimensions": [
+            "D3"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "appid": 881100,
+          "reason": "동굴에서 물질과 지형의 위험·기회를 이용하거나 환경을 변형해 생존한다.",
+          "scope": {
+            "edition": "base_game",
+            "platform": "pc",
+            "mode": "solo",
+            "phases": [
+              "exploration"
+            ],
+            "detail": "기본 런에서 기록된 생물군계별 탐험. 모든 물질 반응과 발견 조건은 별도."
+          },
+          "status": "confirmed",
+          "evidence": [
+            {
+              "claim_id": "use_environment",
+              "dimension": "D3",
+              "evidence_ref": "v09_881100_D3",
+              "phases": [
+                "exploration"
+              ],
+              "source_scope": "런 / 지역별 탐험·전투",
+              "basis": "환경을 변형·활용하고 생물군계별 지형과 물질 위험에 대응한다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "positions",
+      "version": 1,
+      "title": "위치로 적의 위협에 대응하는 턴 전술",
+      "summary": "턴 전투에서 위치를 바꿔 적의 공격 결과를 바꾸거나 적의 행동을 제한합니다.",
+      "scope": {
+        "edition": "base_game",
+        "platform": "pc",
+        "mode": "solo",
+        "phases": [
+          "battle"
+        ],
+        "detail": "기본 PC 단독 전투의 위치 기반 대응. 게임별 효과와 대상은 소속 근거를 따른다."
+      },
+      "required_claims": [
+        {
+          "id": "position_response",
+          "description": "위치 변경으로 적의 위협이나 행동에 대응할 수 있다.",
+          "phases": [
+            "battle"
+          ],
+          "dimensions": [
+            "D3"
+          ]
+        },
+        {
+          "id": "turns",
+          "description": "전투가 턴 단위로 진행된다.",
+          "phases": [
+            "battle"
+          ],
+          "dimensions": [
+            "D2"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "appid": 262060,
+          "reason": "원정의 턴 전투에서 적의 위치를 바꿔 위치별 기술을 제한하거나 유도한다.",
+          "scope": {
+            "edition": "base_game",
+            "platform": "pc",
+            "mode": "solo",
+            "phases": [
+              "battle"
+            ],
+            "detail": "기본 원정의 파티 전투. 확인된 위치별 기술 제약에 한정."
+          },
+          "status": "confirmed",
+          "evidence": [
+            {
+              "claim_id": "position_response",
+              "dimension": "D3",
+              "evidence_ref": "v09_262060_D3",
+              "phases": [
+                "battle"
+              ],
+              "source_scope": "원정 지역 선택·보급 구매 / 원정 전투 / 영지",
+              "basis": "적의 위치 이동이 쓸 수 있는 기술과 행동에 영향을 준다."
+            },
+            {
+              "claim_id": "turns",
+              "dimension": "D2",
+              "evidence_ref": "v09_262060_D2",
+              "phases": [
+                "battle"
+              ],
+              "source_scope": "전투 ↔ 마을 관리",
+              "basis": "원정 전투가 턴 단위로 진행된다."
+            }
+          ]
+        },
+        {
+          "appid": 590380,
+          "reason": "격자에서 공격 방향·차단·이동으로 예고된 공격의 결과를 바꿔 민간 건물을 방어한다.",
+          "scope": {
+            "edition": "base_game",
+            "platform": "pc",
+            "mode": "solo",
+            "phases": [
+              "battle"
+            ],
+            "detail": "일반 섬 임무의 격자 턴 전투."
+          },
+          "status": "confirmed",
+          "evidence": [
+            {
+              "claim_id": "position_response",
+              "dimension": "D3",
+              "evidence_ref": "v09_590380_D3",
+              "phases": [
+                "battle"
+              ],
+              "source_scope": "섬·임무 선택 / 턴 전투",
+              "basis": "이동·방향 변경·차단으로 예고된 공격의 결과를 조정한다."
+            },
+            {
+              "claim_id": "turns",
+              "dimension": "D2",
+              "evidence_ref": "v09_590380_D2",
+              "phases": [
+                "battle"
+              ],
+              "source_scope": "전술 전투",
+              "basis": "전술 전투가 턴 단위로 진행된다."
+            }
+          ]
+        },
+        {
+          "appid": 1102190,
+          "reason": "턴마다 유닛을 놓을 층과 앞뒤 순서를 선택해 어느 층에서 교전하고 어느 아군이 일반 공격을 받는지 바꾼다.",
+          "scope": {
+            "edition": "base_game",
+            "platform": "pc",
+            "mode": "solo",
+            "phases": [
+              "battle"
+            ],
+            "detail": "Steam 원작 기본 PC 솔로 표준 런의 층별 전투와 앞뒤 배치."
+          },
+          "status": "confirmed",
+          "evidence": [
+            {
+              "claim_id": "position_response",
+              "dimension": "D3",
+              "evidence_ref": "mt_D3",
+              "basis": "Dripfall은 이동 가능한 적을 아래층으로 보내 교전 위치를 바꾸는 보조 사례다. Dazed 적용은 별도 효과다.",
+              "phases": [
+                "battle"
+              ],
+              "source_scope": "기본 PC 솔로 표준 런 / 다층 배치·적 위치 개입·전투 사이 경로"
+            },
+            {
+              "claim_id": "turns",
+              "dimension": "D2",
+              "evidence_ref": "mt_D2",
+              "basis": "턴마다 카드를 선택하고 턴 종료로 층별 전투를 처리한다.",
+              "phases": [
+                "battle"
+              ],
+              "source_scope": "기본 PC 솔로 표준 런 / 전투의 선택과 해결"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "realtime_combat",
+      "version": 1,
+      "title": "실시간 직접 조작 전투",
+      "summary": "실시간 전투에서 직접 공격하고 이동하거나 회피하며 위험에 대응합니다.",
+      "scope": {
+        "edition": "base_game",
+        "platform": "pc",
+        "mode": "solo",
+        "phases": [
+          "live_combat"
+        ],
+        "detail": "기본 PC 단독 플레이의 실시간 전투 국면. 게임 전체의 시간 구조와 분리한다."
+      },
+      "required_claims": [
+        {
+          "id": "direct_combat",
+          "description": "플레이어가 전투 중 공격과 이동 또는 회피를 직접 조작한다.",
+          "phases": [
+            "live_combat"
+          ],
+          "dimensions": [
+            "D1",
+            "D2"
+          ]
+        },
+        {
+          "id": "live_timing",
+          "description": "전투 중 적과 주변 상황이 실시간으로 진행된다.",
+          "phases": [
+            "live_combat"
+          ],
+          "dimensions": [
+            "D2"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "appid": 250900,
+          "reason": "일반 방의 전투에서 이동과 눈물 공격 방향을 직접 조작한다.",
+          "scope": {
+            "edition": "base_game",
+            "platform": "pc",
+            "mode": "solo",
+            "phases": [
+              "live_combat"
+            ],
+            "detail": "출시기 Rebirth v1.0 PC 단독 Normal의 기본 방 이동과 눈물 전투."
+          },
+          "status": "confirmed",
+          "evidence": [
+            {
+              "claim_id": "direct_combat",
+              "dimension": "D1",
+              "evidence_ref": "isaac_pc_D1_review_20261114",
+              "phases": [
+                "live_combat"
+              ],
+              "source_scope": "출시기 Rebirth v1.0 / PC 단독 Normal / Isaac의 기본 이동·눈물 공격. 기본 키보드 배치는 기록 대조, 동작 영상은 패드 안내 표시.",
+              "basis": "이동과 눈물 발사 방향을 별도 입력으로 직접 조작한다."
+            },
+            {
+              "claim_id": "live_timing",
+              "dimension": "D2",
+              "evidence_ref": "isaac_pc_D2_review_20261114",
+              "phases": [
+                "live_combat"
+              ],
+              "source_scope": "출시기 Rebirth v1.0 / PC 단독 Normal / 일반 방 이동·전투, 관찰한 아이템방과 일반 메뉴 정지·재개. 특수 시간 효과·모드 제외.",
+              "basis": "일반 방 전투가 실시간으로 실행된다."
+            }
+          ]
+        },
+        {
+          "appid": 266510,
+          "reason": "카드 모험 중 전투 경기장에 들어가 적의 움직임에 맞춰 직접 공격·반격·회피한다.",
+          "scope": {
+            "edition": "base_game",
+            "platform": "pc",
+            "mode": "solo",
+            "phases": [
+              "live_combat"
+            ],
+            "detail": "출시기 원작 PC 단독의 액션 전투 경기장. 테이블 카드 선택 국면은 별도."
+          },
+          "status": "confirmed",
+          "evidence": [
+            {
+              "claim_id": "direct_combat",
+              "dimension": "D2",
+              "evidence_ref": "pilot_v2_266510_D2_20261116",
+              "phases": [
+                "live_combat"
+              ],
+              "source_scope": "출시기 원작 PC 단독 / 일반 카드 이동·텍스트 선택과 전투 경기장",
+              "basis": "경기장 전투에서 적의 움직임에 맞춰 공격·반격·회피한다."
+            },
+            {
+              "claim_id": "live_timing",
+              "dimension": "D2",
+              "evidence_ref": "pilot_v2_266510_D2_20261116",
+              "phases": [
+                "live_combat"
+              ],
+              "source_scope": "출시기 원작 PC 단독 / 일반 카드 이동·텍스트 선택과 전투 경기장",
+              "basis": "별도 실시간 전투 국면에서 공격·반격·회피를 입력한다."
+            }
+          ]
+        },
+        {
+          "appid": 881100,
+          "reason": "활성 동굴 전투에서 이동·부유와 조준·지팡이 발사를 직접 입력한다.",
+          "scope": {
+            "edition": "base_game",
+            "platform": "pc",
+            "mode": "solo",
+            "phases": [
+              "live_combat"
+            ],
+            "detail": "출시기 1.0 PC 키보드·마우스 단독의 활성 동굴 전투."
+          },
+          "status": "confirmed",
+          "evidence": [
+            {
+              "claim_id": "direct_combat",
+              "dimension": "D1",
+              "evidence_ref": "noita_20261114_base_D1",
+              "phases": [
+                "live_combat"
+              ],
+              "source_scope": "출시기 1.0 PC 키보드·마우스 단독 기본 플레이 / 활성 동굴 탐험·전투의 이동·조준·지팡이 발사",
+              "basis": "캐릭터 이동·부유, 조준, 지팡이 발사를 직접 제어한다."
+            },
+            {
+              "claim_id": "live_timing",
+              "dimension": "D2",
+              "evidence_ref": "noita_20261114_base_D2",
+              "phases": [
+                "live_combat"
+              ],
+              "source_scope": "출시기 1.0 PC 단독 기본 플레이 / 메뉴·선택창이 열리지 않은 활성 동굴 탐험·전투",
+              "basis": "적·발사체·환경이 움직이는 동안 전투 입력에 반응한다."
+            }
+          ]
+        },
+        {
+          "appid": 588650,
+          "reason": "횡스크롤에서 적의 움직임에 맞춰 공격·점프·구르기를 직접 입력한다.",
+          "scope": {
+            "edition": "base_game",
+            "platform": "pc",
+            "mode": "solo",
+            "phases": [
+              "live_combat"
+            ],
+            "detail": "기본 PC Normal 솔로의 활성 교전. Assist Auto-hit 비활성."
+          },
+          "status": "confirmed",
+          "evidence": [
+            {
+              "claim_id": "direct_combat",
+              "dimension": "D1",
+              "evidence_ref": "dc_D1",
+              "basis": "이동과 무기 공격·구르기를 직접 입력한다.",
+              "phases": [
+                "live_combat"
+              ],
+              "source_scope": "기본 PC 솔로 / 활성 전투·탐험"
+            },
+            {
+              "claim_id": "live_timing",
+              "dimension": "D2",
+              "evidence_ref": "dc_D2",
+              "basis": "적과 함정이 움직이는 중 공격과 회피를 실시간으로 입력한다.",
+              "phases": [
+                "live_combat"
+              ],
+              "source_scope": "기본 PC 솔로 / 활성 전투와 생물군계 탐험"
+            }
+          ]
+        },
+        {
+          "appid": 692890,
+          "reason": "1인칭으로 조준·사격하면서 달리기·점프·파워슬라이드로 회피한다.",
+          "scope": {
+            "edition": "base_game",
+            "platform": "pc",
+            "mode": "solo",
+            "phases": [
+              "live_combat"
+            ],
+            "detail": "기본 PC 솔로 정규 런, 일반 무기 장착 클래스의 활성 교전."
+          },
+          "status": "confirmed",
+          "evidence": [
+            {
+              "claim_id": "direct_combat",
+              "dimension": "D1",
+              "evidence_ref": "rq_D1",
+              "basis": "조준·발사와 이동·회피를 직접 입력한다.",
+              "phases": [
+                "live_combat"
+              ],
+              "source_scope": "기본 PC 솔로 정규 런 / 일반 클래스 활성 전투"
+            },
+            {
+              "claim_id": "live_timing",
+              "dimension": "D2",
+              "evidence_ref": "rq_D2",
+              "basis": "적이 움직이고 탄막을 쏘는 동안 사격과 이동을 조절한다.",
+              "phases": [
+                "live_combat"
+              ],
+              "source_scope": "기본 PC 솔로 정규 런 / 활성 전투·레벨 이동"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "realtime_dungeon",
+      "version": 1,
+      "title": "실시간 던전·동굴 탐험",
+      "summary": "매 시도 달라지는 던전이나 동굴을 탐험하며 위험에 실시간으로 대응합니다.",
+      "scope": {
+        "edition": "base_game",
+        "platform": "pc",
+        "mode": "solo",
+        "phases": [
+          "exploration"
+        ],
+        "detail": "기본 PC 단독 런의 활성 탐험. 일시정지·설정·선택창의 시간 구조는 별개다."
+      },
+      "required_claims": [
+        {
+          "id": "active_time",
+          "description": "던전·동굴을 탐험할 때 실시간으로 진행된다.",
+          "phases": [
+            "exploration"
+          ],
+          "dimensions": [
+            "D2"
+          ]
+        },
+        {
+          "id": "generated_area",
+          "description": "변화하는 던전·동굴을 탐험하며 위험에 대응한다.",
+          "phases": [
+            "exploration"
+          ],
+          "dimensions": [
+            "D3"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "appid": 250900,
+          "reason": "무작위로 생성되는 던전의 방을 탐험하며 적과 실시간으로 전투한다.",
+          "scope": {
+            "edition": "base_game",
+            "platform": "pc",
+            "mode": "solo",
+            "phases": [
+              "exploration"
+            ],
+            "detail": "출시기 Rebirth v1.0 PC 단독 Normal의 일반 방 이동과 활성 런."
+          },
+          "status": "confirmed",
+          "evidence": [
+            {
+              "claim_id": "active_time",
+              "dimension": "D2",
+              "evidence_ref": "isaac_pc_D2_review_20261114",
+              "phases": [
+                "exploration"
+              ],
+              "source_scope": "출시기 Rebirth v1.0 / PC 단독 Normal / 일반 방 이동·전투, 관찰한 아이템방과 일반 메뉴 정지·재개. 특수 시간 효과·모드 제외.",
+              "basis": "일반 방 이동·탐색과 전투가 실시간으로 실행된다."
+            },
+            {
+              "claim_id": "generated_area",
+              "dimension": "D3",
+              "evidence_ref": "v09_250900_D3",
+              "phases": [
+                "exploration"
+              ],
+              "source_scope": "런",
+              "basis": "무작위 던전을 탐험하며 적과 전투하고 비밀을 발견한다."
+            }
+          ]
+        },
+        {
+          "appid": 881100,
+          "reason": "절차 생성 동굴을 탐험하며 지형과 물질의 위험에 실시간으로 대응한다.",
+          "scope": {
+            "edition": "base_game",
+            "platform": "pc",
+            "mode": "solo",
+            "phases": [
+              "exploration"
+            ],
+            "detail": "출시기 1.0 PC 단독 기본 플레이의 활성 동굴 탐험."
+          },
+          "status": "confirmed",
+          "evidence": [
+            {
+              "claim_id": "active_time",
+              "dimension": "D2",
+              "evidence_ref": "noita_20261114_base_D2",
+              "phases": [
+                "exploration"
+              ],
+              "source_scope": "출시기 1.0 PC 단독 기본 플레이 / 메뉴·선택창이 열리지 않은 활성 동굴 탐험·전투",
+              "basis": "활성 동굴에서 캐릭터와 적·환경이 실시간으로 함께 진행된다."
+            },
+            {
+              "claim_id": "generated_area",
+              "dimension": "D3",
+              "evidence_ref": "v09_881100_D3",
+              "phases": [
+                "exploration"
+              ],
+              "source_scope": "런 / 지역별 탐험·전투",
+              "basis": "절차 생성과 생물군계별 위험에 따라 탐험 중 대응을 바꾼다."
+            }
+          ]
+        },
+        {
+          "appid": 588650,
+          "reason": "달라지는 생물군계에서 플랫폼과 함정을 통과하고 출구와 다음 경로를 고른다.",
+          "scope": {
+            "edition": "base_game",
+            "platform": "pc",
+            "mode": "solo",
+            "phases": [
+              "exploration"
+            ],
+            "detail": "기본 PC Normal 솔로의 일반 생물군계. Assist Continue 비활성."
+          },
+          "status": "confirmed",
+          "evidence": [
+            {
+              "claim_id": "active_time",
+              "dimension": "D2",
+              "evidence_ref": "dc_D2",
+              "basis": "이동·점프와 환경 위험 대응이 활성 탐험에서 실시간으로 진행된다.",
+              "phases": [
+                "exploration"
+              ],
+              "source_scope": "기본 PC 솔로 / 활성 전투와 생물군계 탐험"
+            },
+            {
+              "claim_id": "generated_area",
+              "dimension": "D3",
+              "evidence_ref": "dc_D3",
+              "basis": "변화하는 생물군계를 탐색하고 적·함정을 통과해 출구를 고른다.",
+              "phases": [
+                "exploration"
+              ],
+              "source_scope": "기본 PC 솔로 / 생물군계 탐험·교전·다음 지역 선택"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rhythm",
+      "version": 1,
+      "title": "박자에 맞춘 던전 탐험과 전투",
+      "summary": "음악의 박자에 맞춰 움직이고 전투 행동을 선택합니다.",
+      "scope": {
+        "edition": "base_game",
+        "platform": "pc",
+        "mode": "solo",
+        "phases": [
+          "rhythm_dungeon"
+        ],
+        "detail": "기본 PC 단독 런에서 박자 입력이 적용되는 던전 활동."
+      },
+      "required_claims": [
+        {
+          "id": "beat_timing",
+          "description": "이동·전투 행동이 음악의 박자에 동기화된다.",
+          "phases": [
+            "rhythm_dungeon"
+          ],
+          "dimensions": [
+            "D1",
+            "D2"
+          ]
+        },
+        {
+          "id": "dungeon_battle",
+          "description": "던전을 탐험하며 박자에 맞춰 적과 전투한다.",
+          "phases": [
+            "rhythm_dungeon"
+          ],
+          "dimensions": [
+            "D3"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "appid": 247080,
+          "reason": "변화하는 던전에서 박자에 맞춰 캐릭터를 움직이고 전투한다.",
+          "scope": {
+            "edition": "base_game",
+            "platform": "pc",
+            "mode": "solo",
+            "phases": [
+              "rhythm_dungeon"
+            ],
+            "detail": "기본 박자 입력이 적용되는 던전 탐험·전투. 캐릭터별 예외와 별도 모드는 범위 밖."
+          },
+          "status": "confirmed",
+          "evidence": [
+            {
+              "claim_id": "beat_timing",
+              "dimension": "D1",
+              "evidence_ref": "v09_247080_D1",
+              "phases": [
+                "rhythm_dungeon"
+              ],
+              "source_scope": "던전 탐험/전투",
+              "basis": "박자에 맞춰 캐릭터 이동과 전투 행동을 직접 입력한다."
+            },
+            {
+              "claim_id": "beat_timing",
+              "dimension": "D2",
+              "evidence_ref": "v09_247080_D2",
+              "phases": [
+                "rhythm_dungeon"
+              ],
+              "source_scope": "던전 탐험/전투",
+              "basis": "음악의 박자가 행동을 동기화한다."
+            },
+            {
+              "claim_id": "dungeon_battle",
+              "dimension": "D3",
+              "evidence_ref": "v09_247080_D3",
+              "phases": [
+                "rhythm_dungeon"
+              ],
+              "source_scope": "런",
+              "basis": "변화하는 던전을 탐험하고 박자에 맞춰 적과 전투한다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "score",
+      "version": 1,
+      "title": "카드 조합으로 목표 점수 맞추기",
+      "summary": "포커 족보로 목표 점수를 충족하고 카드 조합으로 계산 방식을 바꿉니다.",
+      "scope": {
+        "edition": "base_game",
+        "platform": "pc",
+        "mode": "solo",
+        "phases": [
+          "blind",
+          "deck_configuration"
+        ],
+        "detail": "기본 PC 단독 런의 블라인드 점수와 런 내 카드 구성."
+      },
+      "required_claims": [
+        {
+          "id": "score_build",
+          "description": "런 내 카드·조커 조합이 점수 계산을 바꾼다.",
+          "phases": [
+            "deck_configuration"
+          ],
+          "dimensions": [
+            "D4"
+          ]
+        },
+        {
+          "id": "score_target",
+          "description": "블라인드의 요구 점수를 포커 족보로 충족한다.",
+          "phases": [
+            "blind"
+          ],
+          "dimensions": [
+            "D3"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "appid": 2379780,
+          "reason": "블라인드의 점수 목표에 맞춰 포커 족보를 내고 조커·카드 조합을 조정한다.",
+          "scope": {
+            "edition": "base_game",
+            "platform": "pc",
+            "mode": "solo",
+            "phases": [
+              "blind",
+              "deck_configuration"
+            ],
+            "detail": "기본 런의 블라인드와 런 내 조합. 카드별 정확한 발동 순서와 특수 모드는 별도."
+          },
+          "status": "confirmed",
+          "evidence": [
+            {
+              "claim_id": "score_build",
+              "dimension": "D4",
+              "evidence_ref": "v09_2379780_D4",
+              "phases": [
+                "deck_configuration"
+              ],
+              "source_scope": "런 내 구성",
+              "basis": "조커와 여러 카드의 조합이 점수 계산과 전략을 바꾼다."
+            },
+            {
+              "claim_id": "score_target",
+              "dimension": "D3",
+              "evidence_ref": "v09_2379780_D3",
+              "phases": [
+                "blind"
+              ],
+              "source_scope": "블라인드/런",
+              "basis": "포커 족보로 블라인드의 요구 점수를 충족한다."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "turncombat",
+      "version": 1,
+      "title": "턴 단위 전투",
+      "summary": "전투에서 다음 행동을 고르고 턴 단위로 결과를 처리합니다.",
+      "scope": {
+        "edition": "base_game",
+        "platform": "pc",
+        "mode": "solo",
+        "phases": [
+          "battle"
+        ],
+        "detail": "기본 PC 단독 전투 국면. 카드 점수 처리나 전투 사이 선택만으로 그룹을 정의하지 않는다."
+      },
+      "required_claims": [
+        {
+          "id": "turns",
+          "description": "플레이어가 전투 행동을 턴 단위로 선택한다.",
+          "phases": [
+            "battle"
+          ],
+          "dimensions": [
+            "D2"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "appid": 262060,
+          "reason": "원정 전투에서 파티 영웅의 행동을 턴 단위로 지시한다.",
+          "scope": {
+            "edition": "base_game",
+            "platform": "pc",
+            "mode": "solo",
+            "phases": [
+              "battle"
+            ],
+            "detail": "원정 전투. 마을의 시간 압박 여부는 별도."
+          },
+          "status": "confirmed",
+          "evidence": [
+            {
+              "claim_id": "turns",
+              "dimension": "D2",
+              "evidence_ref": "v09_262060_D2",
+              "phases": [
+                "battle"
+              ],
+              "source_scope": "전투 ↔ 마을 관리",
+              "basis": "마을 관리와 분리된 전투가 턴제다."
+            }
+          ]
+        },
+        {
+          "appid": 590380,
+          "reason": "한 런 안의 전술 전투에서 메카의 행동을 턴 단위로 선택한다.",
+          "scope": {
+            "edition": "base_game",
+            "platform": "pc",
+            "mode": "solo",
+            "phases": [
+              "battle"
+            ],
+            "detail": "기본 런에 포함된 턴 전투 단위. 분대 해금과 파일럿 계승은 별도."
+          },
+          "status": "confirmed",
+          "evidence": [
+            {
+              "claim_id": "turns",
+              "dimension": "D2",
+              "evidence_ref": "v09_590380_D2",
+              "phases": [
+                "battle"
+              ],
+              "source_scope": "전술 전투",
+              "basis": "전술 전투가 턴 단위로 진행된다."
+            }
+          ]
+        },
+        {
+          "appid": 646570,
+          "reason": "자신의 턴에 카드를 내고 턴을 종료해 적 행동 처리로 넘어간다.",
+          "scope": {
+            "edition": "base_game",
+            "platform": "pc",
+            "mode": "solo",
+            "phases": [
+              "battle"
+            ],
+            "detail": "원작 PC 단독 기본 전투의 플레이어·적 턴."
+          },
+          "status": "confirmed",
+          "evidence": [
+            {
+              "claim_id": "turns",
+              "dimension": "D2",
+              "evidence_ref": "pilot_v2_646570_D2_20261116",
+              "phases": [
+                "battle"
+              ],
+              "source_scope": "원작 PC 단독 기본 전투의 플레이어/적 턴, 경로·보상 선택",
+              "basis": "카드 행동 선택과 턴 종료로 적의 행동 처리 단계에 넘긴다."
+            }
+          ]
+        },
+        {
+          "appid": 1102190,
+          "reason": "손패에서 배치·주문을 선택하고 턴을 끝내 층별 전투를 해결한다.",
+          "scope": {
+            "edition": "base_game",
+            "platform": "pc",
+            "mode": "solo",
+            "phases": [
+              "battle"
+            ],
+            "detail": "Steam 원작 기본 PC 솔로 표준 런의 손패 선택과 층별 교전."
+          },
+          "status": "confirmed",
+          "evidence": [
+            {
+              "claim_id": "turns",
+              "dimension": "D2",
+              "evidence_ref": "mt_D2",
+              "basis": "턴마다 카드를 선택하고 턴 종료로 층별 전투를 처리한다.",
+              "phases": [
+                "battle"
+              ],
+              "source_scope": "기본 PC 솔로 표준 런 / 전투의 선택과 해결"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "waves",
+      "version": 1,
+      "title": "자동 발사 중 웨이브 생존·사이 준비",
+      "summary": "자동 공격 중 이동해 웨이브에서 살아남고, 웨이브 사이에 장비를 준비합니다.",
+      "scope": {
+        "edition": "base_game",
+        "platform": "pc",
+        "mode": "solo",
+        "phases": [
+          "wave_combat",
+          "between_waves"
+        ],
+        "detail": "기본 PC 단독 런의 실시간 웨이브와 웨이브 사이 상점."
+      },
+      "required_claims": [
+        {
+          "id": "automatic_fire",
+          "description": "전투 중 이동을 직접 하며 무기는 기본 자동 발사한다.",
+          "phases": [
+            "wave_combat"
+          ],
+          "dimensions": [
+            "D1"
+          ]
+        },
+        {
+          "id": "shop",
+          "description": "웨이브 사이 상점에서 무기·아이템을 구매한다.",
+          "phases": [
+            "between_waves"
+          ],
+          "dimensions": [
+            "D4"
+          ]
+        },
+        {
+          "id": "survive_waves",
+          "description": "웨이브에서 적을 피하며 생존한다.",
+          "dimensions": [
+            "D3"
+          ],
+          "phases": [
+            "wave_combat"
+          ]
+        },
+        {
+          "id": "wave_timing",
+          "description": "적 웨이브는 실시간으로 진행된다.",
+          "phases": [
+            "wave_combat"
+          ],
+          "dimensions": [
+            "D2"
+          ]
+        }
+      ],
+      "members": [
+        {
+          "appid": 1942280,
+          "reason": "무기는 기본 자동 발사하고 이동·회피로 적 웨이브를 버틴 뒤 상점에서 준비한다.",
+          "scope": {
+            "edition": "base_game",
+            "platform": "pc",
+            "mode": "solo",
+            "phases": [
+              "wave_combat",
+              "between_waves"
+            ],
+            "detail": "기본 무기 발사 방식, 실시간 웨이브와 웨이브 사이 상점. 수동 조준 옵션과 효과 중첩은 별도."
+          },
+          "status": "confirmed",
+          "evidence": [
+            {
+              "claim_id": "automatic_fire",
+              "dimension": "D1",
+              "evidence_ref": "v09_1942280_D1",
+              "phases": [
+                "wave_combat"
+              ],
+              "source_scope": "웨이브 전투",
+              "basis": "직접 이동 중 무기가 기본 자동 발사한다."
+            },
+            {
+              "claim_id": "shop",
+              "dimension": "D4",
+              "evidence_ref": "brotato_shop",
+              "record_path": "growth_operations/0",
+              "phases": [
+                "between_waves"
+              ],
+              "source_scope": "run / between_waves / shop",
+              "basis": "웨이브 사이 상점에서 무기·아이템을 구매한다."
+            },
+            {
+              "claim_id": "survive_waves",
+              "dimension": "D3",
+              "evidence_ref": "v09_1942280_D3",
+              "phases": [
+                "wave_combat"
+              ],
+              "source_scope": "웨이브 진행",
+              "basis": "적을 피하고 살아남으며 다음 웨이브를 준비한다."
+            },
+            {
+              "claim_id": "wave_timing",
+              "dimension": "D2",
+              "evidence_ref": "v09_1942280_D2",
+              "phases": [
+                "wave_combat"
+              ],
+              "source_scope": "웨이브 전투 ↔ 웨이브 사이",
+              "basis": "적 웨이브가 실시간으로 진행된다."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "anchor_hints": [
+    {
+      "appid": 250900,
+      "group_keys": [
+        "realtime_dungeon@1",
+        "realtime_combat@1"
+      ]
+    },
+    {
+      "appid": 2379780,
+      "group_keys": [
+        "cards@1"
+      ]
+    },
+    {
+      "appid": 590380,
+      "group_keys": [
+        "positions@1",
+        "turncombat@1"
+      ]
+    }
+  ]
+}

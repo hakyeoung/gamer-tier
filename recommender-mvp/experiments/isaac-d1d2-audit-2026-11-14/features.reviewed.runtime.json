@@ -1,0 +1,4287 @@
+{
+  "document_type": "internal_game_features",
+  "schema_version": "0.10",
+  "dataset_role": "development_only",
+  "validation_games_accessed": false,
+  "games": [
+    {
+      "appid": 250900,
+      "name": "The Binding of Isaac: Rebirth",
+      "edition_scope": "Rebirth 기본판을 중심으로 기록; 기존 해금 근거는 Rebirth+DLC 계열이므로 판본 한정",
+      "dimensions": {
+        "D1": {
+          "description": "Rebirth 기본 PC 단독 Normal의 Isaac은 이동과 공격 방향 입력을 분리하여 캐릭터 이동과 기본 눈물 발사를 직접 조작한다. 기본 키보드 배치는 이동 WASD, 공격 방향키로 기록되어 있다. 반복 투사체 발사는 각 탄마다 별도 클릭을 해야 한다는 뜻이 아니다.",
+          "status": "confirmed",
+          "scope": "출시기 Rebirth v1.0 / PC 단독 Normal / Isaac의 기본 이동·눈물 공격. 기본 키보드 배치는 기록 대조, 동작 영상은 패드 안내 표시.",
+          "note": "기본 채널의 문서·실제 화면 대조에 한정. 에이전트의 직접 입력 실험이 아니다. 특수 아이템의 자동 공격·차지·조준, 재설정·마우스·DLC·모드·현행 설치판은 미검수이며 자동화가 전혀 없다고 주장하지 않는다.",
+          "evidence_ref": "isaac_pc_D1_review_20261114"
+        },
+        "D2": {
+          "description": "검수한 Rebirth PC 단독 Normal의 일반 방 이동·탐색과 전투는 실시간으로 실행된다. 일반 일시정지 메뉴에서는 보이는 월드 투사체 위치가 유지되고 재개 뒤 실행이 이어진다. 관찰한 아이템방에서는 필드 이동·접촉으로 아이템에 접근하며 이를 턴제 선택 국면으로 분류하지 않는다.",
+          "status": "confirmed",
+          "scope": "출시기 Rebirth v1.0 / PC 단독 Normal / 일반 방 이동·전투, 관찰한 아이템방과 일반 메뉴 정지·재개. 특수 시간 효과·모드 제외.",
+          "note": "일반 메뉴 정지를 전술 명령 예약 기능으로 세지 않는다. 모든 메뉴에서 명령 예약이 불가능하다는 전역 부재 주장은 미확인. 아이템 접촉 애니메이션의 세부 정지 프레임과 모든 선택 화면은 미측정이며, 항상 시간이 흐른다는 주장도 하지 않는다.",
+          "evidence_ref": "isaac_pc_D2_review_20261114"
+        },
+        "D3": {
+          "description": "무작위 생성 던전을 탐험하며 적과 전투하고 비밀을 발견하는 반복 도전.",
+          "status": "confirmed",
+          "scope": "런",
+          "note": "—",
+          "evidence_ref": "v09_250900_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "런 중 획득한 아이템이 캐릭터의 능력과 공격 방식을 바꿈. 일반적인 중첩·합성·순서 의존 규칙은 미확인.",
+            "status": "partial",
+            "scope": "런 중 아이템 획득",
+            "note": "일부 아이템의 상호작용 사례는 과거 별도 검수에 있었으나 전체 규칙으로 확대하지 않음.",
+            "evidence_ref": "v09_250900_D4"
+          },
+          "growth_operations": [
+            {
+              "id": "250900_growth_items",
+              "targets": [
+                "item"
+              ],
+              "action": "acquire",
+              "phases": [
+                "in_run"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "available_actions_change",
+                  "status": "partial",
+                  "value": "획득 아이템이 능력과 공격 방식을 바꿈.",
+                  "evidence_refs": [
+                    "v09_250900_D4"
+                  ],
+                  "limits": [
+                    "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                  ]
+                }
+              ],
+              "status": "partial",
+              "value": "런 중 아이템을 획득함.",
+              "evidence_refs": [
+                "v09_250900_D4"
+              ],
+              "limits": [
+                "모든 아이템의 중첩·합성·획득 순서 및 능력치 변화량은 미확인."
+              ]
+            }
+          ],
+          "unresolved_actions": [
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_250900_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            },
+            {
+              "action": "upgrade",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_250900_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            },
+            {
+              "action": "remove_refine",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_250900_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            }
+          ],
+          "configuration_context": []
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "개별 도전(런)에서 진행하고 재시도함. 특정 처치·달성에 따른 이후 런의 경로/콘텐츠 해금 사례가 있음. 모든 아이템·자원 초기화 목록은 미확인.",
+            "status": "partial",
+            "scope": "런 ↔ 세이브 해금",
+            "note": "이후 런의 해금은 이전 Rebirth 역할별 추출·원문 대조의 제한된 범위에만 근거함; DLC 조건 재검수 필요.",
+            "evidence_ref": "v09_250900_D5"
+          },
+          "challenge_units": [
+            {
+              "id": "run",
+              "kind": "run",
+              "parent_unit_id": null,
+              "status": "partial",
+              "value": "개별 던전 도전을 진행하고 새 시도를 시작함.",
+              "evidence_refs": [
+                "v09_250900_D5"
+              ],
+              "limits": [
+                "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+              ]
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "250900_reset_failure",
+              "trigger": "failure",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_250900_D5"
+                ],
+                "limits": [
+                  "일반 실패 사건의 소실 상태는 별도 확인 필요. 다른 사건의 손실을 복사하지 않음."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_250900_D5"
+                ],
+                "limits": [
+                  "일반 실패 사건의 유지 상태는 별도 확인 필요. 일반적인 다음 도전 접근 기록과 구별."
+                ]
+              }
+            },
+            {
+              "id": "250900_reset_abandonment",
+              "trigger": "abandonment",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_250900_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 소실 상태는 별도 확인 필요. 다른 사건의 손실을 복사하지 않음."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_250900_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 유지 상태는 별도 확인 필요. 일반적인 다음 도전 접근 기록과 구별."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [
+            {
+              "id": "250900_persistent_content",
+              "kind": "content_access",
+              "from_unit_id": "run",
+              "to_unit_id": "run",
+              "state": {
+                "status": "partial",
+                "value": "일부 처치·달성에 따른 이후 런의 콘텐츠·경로 해금.",
+                "evidence_refs": [
+                  "v09_250900_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              },
+              "condition": {
+                "status": "partial",
+                "value": "해당 콘텐츠의 조건을 달성한 경우.",
+                "evidence_refs": [
+                  "v09_250900_D5"
+                ],
+                "limits": [
+                  "전체 해금 목록과 DLC별 조건은 미확인."
+                ]
+              }
+            }
+          ],
+          "progression": [
+            {
+              "id": "250900_progression_epic_fetus",
+              "kind": "content_unlock",
+              "unit_id": "run",
+              "targets": [
+                "item"
+              ],
+              "condition": {
+                "status": "confirmed",
+                "value": "The Family Man 도전을 완료함.",
+                "evidence_refs": [
+                  "isaac_epic_fetus"
+                ],
+                "limits": []
+              },
+              "effect": {
+                "status": "confirmed",
+                "value": "Epic Fetus 아이템의 접근을 해금함.",
+                "evidence_refs": [
+                  "isaac_epic_fetus"
+                ],
+                "limits": []
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "D6A": {
+          "description": "기본 HUD에서 체력·자원(동전·폭탄·열쇠), 발견된 방 중심의 지도 등을 확인할 수 있음. 아이템 효과의 사전 설명은 **판본·설정에 따라 달라짐**: Repentance+에서는 아이템 접근 시 설명 팝업 기능이 추가됨. 이는 Rebirth 기본판 전반의 공통 기능이 아님. 적 행동 예고·미발견 경로의 정보 공개 범위는 미확인.",
+          "status": "partial",
+          "scope": "일반 HUD / 아이템 접근(Repentance+ 별도)",
+          "note": "출처: [Isaac wiki.gg HUD](https://bindingofisaacrebirth.wiki.gg/wiki/Item_Slot). Repentance+ 기능을 기본판으로 일반화하지 말 것.",
+          "evidence_ref": "v09_250900_D6A"
+        },
+        "D6B": {
+          "description": "비밀 요소를 탐험 중 발견하는 활동은 공식 소개에 명시됨. 아이템 조합 규칙을 시행착오로 학습해야 하는 정도는 미확인.",
+          "status": "partial",
+          "scope": "탐험/아이템",
+          "note": "—",
+          "evidence_ref": "v09_250900_D6B"
+        }
+      }
+    },
+    {
+      "appid": 1942280,
+      "name": "Brotato",
+      "edition_scope": "기본 게임; 확장팩/모드별 변경은 별도 확인",
+      "dimensions": {
+        "D1": {
+          "description": "캐릭터 이동은 직접 수행하며 무기는 기본 자동 발사. 수동 조준 옵션이 있음.",
+          "status": "confirmed",
+          "scope": "웨이브 전투",
+          "note": "—",
+          "evidence_ref": "v09_1942280_D1"
+        },
+        "D2": {
+          "description": "20~90초 동안 지속되는 실시간 적 웨이브와 웨이브 사이 상점 선택이 구별됨. 상점의 제한시간은 미확인.",
+          "status": "confirmed",
+          "scope": "웨이브 전투 ↔ 웨이브 사이",
+          "note": "—",
+          "evidence_ref": "v09_1942280_D2"
+        },
+        "D3": {
+          "description": "웨이브에서 적을 피하고 생존하며 재료를 모아 다음 웨이브를 준비.",
+          "status": "confirmed",
+          "scope": "웨이브 진행",
+          "note": "—",
+          "evidence_ref": "v09_1942280_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "동시에 최대 6개 무기를 사용하고, 웨이브 사이 상점에서 무기·아이템을 선택해 구성을 바꿈. 효과 중첩 세부는 미확인.",
+            "status": "confirmed",
+            "scope": "런 중 준비/웨이브 사이",
+            "note": "—",
+            "evidence_ref": "v09_1942280_D4"
+          },
+          "growth_operations": [
+            {
+              "id": "1942280_growth_purchases",
+              "targets": [
+                "weapon",
+                "item"
+              ],
+              "action": "acquire",
+              "phases": [
+                "between_waves",
+                "shop"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "보유 무기·아이템 구성을 변경함.",
+                  "evidence_refs": [
+                    "v09_1942280_D4",
+                    "brotato_shop"
+                  ],
+                  "limits": []
+                }
+              ],
+              "status": "confirmed",
+              "value": "웨이브 사이 상점에서 무기·아이템을 구매함.",
+              "evidence_refs": [
+                "brotato_shop"
+              ],
+              "limits": []
+            },
+            {
+              "id": "1942280_growth_combine",
+              "targets": [
+                "weapon"
+              ],
+              "action": "upgrade",
+              "phases": [
+                "between_waves",
+                "shop"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "같은 종류·등급의 두 무기를 한 등급 높은 하나로 결합함.",
+                  "evidence_refs": [
+                    "brotato_shop"
+                  ],
+                  "limits": []
+                }
+              ],
+              "status": "confirmed",
+              "value": "동종·동급 무기를 결합하여 강화함.",
+              "evidence_refs": [
+                "brotato_shop"
+              ],
+              "limits": [
+                "일반적인 모든 아이템 강화나 런 간 영구 강화로 확대하지 않음."
+              ]
+            },
+            {
+              "id": "1942280_growth_recycle_weapon",
+              "targets": [
+                "weapon"
+              ],
+              "action": "remove_refine",
+              "phases": [
+                "between_waves",
+                "shop"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "소유 무기를 잃고 재료 일부를 돌려받음.",
+                  "evidence_refs": [
+                    "brotato_shop"
+                  ],
+                  "limits": []
+                }
+              ],
+              "status": "confirmed",
+              "value": "소유 무기를 재활용하여 제거할 수 있음.",
+              "evidence_refs": [
+                "brotato_shop"
+              ],
+              "limits": [
+                "새로 나온 상자 아이템의 획득 거절과 이미 소유한 무기 제거를 구별. 제거가 언제나 효율 향상은 아님."
+              ]
+            }
+          ],
+          "unresolved_actions": [
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_1942280_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            }
+          ],
+          "configuration_context": []
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "여러 웨이브로 구성되는 개별 런에서 무기·자원·성장치를 모아 사용함. **런 사이에 캐릭터, 무기, 아이템, 난이도 단계가 해금**될 수 있으나, 이전 런에서 올린 수치가 다음 런의 영구 능력치로 직접 누적되는 방식은 아님. 정확한 사망·예외 모드 처리까지 일반화하지 않음.",
+            "status": "partial",
+            "scope": "웨이브 ⊂ 런 / 콘텐츠 해금",
+            "note": "출처: [Brotato 진행 구조](https://teemo.dev/game-design/brotato/systems/shop-economy-and-run-structure-reference/), [캐릭터 해금](https://brotato.wiki.spellsandguns.com/Characters).",
+            "evidence_ref": "v09_1942280_D5"
+          },
+          "challenge_units": [
+            {
+              "id": "run",
+              "kind": "run",
+              "parent_unit_id": null,
+              "status": "partial",
+              "value": "여러 웨이브를 거치는 개별 도전.",
+              "evidence_refs": [
+                "v09_1942280_D5"
+              ],
+              "limits": [
+                "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+              ]
+            },
+            {
+              "id": "wave",
+              "kind": "wave",
+              "parent_unit_id": "run",
+              "status": "confirmed",
+              "value": "런 안의 웨이브 전투와 그 사이 상점.",
+              "evidence_refs": [
+                "v09_1942280_D2"
+              ],
+              "limits": []
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "1942280_reset_failure",
+              "trigger": "failure",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_1942280_D5"
+                ],
+                "limits": [
+                  "일반 실패 사건의 소실 상태는 별도 확인 필요. 다른 사건의 손실을 복사하지 않음."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_1942280_D5"
+                ],
+                "limits": [
+                  "일반 실패 사건의 유지 상태는 별도 확인 필요. 일반적인 다음 도전 접근 기록과 구별."
+                ]
+              }
+            },
+            {
+              "id": "1942280_reset_abandonment",
+              "trigger": "abandonment",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_1942280_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 소실 상태는 별도 확인 필요. 다른 사건의 손실을 복사하지 않음."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_1942280_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 유지 상태는 별도 확인 필요. 일반적인 다음 도전 접근 기록과 구별."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [
+            {
+              "id": "1942280_persistent_content",
+              "kind": "content_access",
+              "from_unit_id": "run",
+              "to_unit_id": "run",
+              "state": {
+                "status": "partial",
+                "value": "런 사이 캐릭터·무기·아이템·난이도 해금 접근.",
+                "evidence_refs": [
+                  "v09_1942280_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              },
+              "condition": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_1942280_D5"
+                ],
+                "limits": [
+                  "대상별 해금 조건 미확인."
+                ]
+              }
+            }
+          ],
+          "progression": [
+            {
+              "id": "1942280_progression_content",
+              "kind": "content_unlock",
+              "unit_id": "run",
+              "targets": [
+                "character",
+                "weapon",
+                "item"
+              ],
+              "condition": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_1942280_D5"
+                ],
+                "limits": [
+                  "캐릭터·무기·아이템별 정확한 요구 조건 미수집."
+                ]
+              },
+              "effect": {
+                "status": "partial",
+                "value": "새 캐릭터·무기·아이템 해금.",
+                "evidence_refs": [
+                  "v09_1942280_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              }
+            },
+            {
+              "id": "1942280_progression_difficulty",
+              "kind": "difficulty_unlock",
+              "unit_id": "run",
+              "targets": [
+                "difficulty"
+              ],
+              "condition": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_1942280_D5"
+                ],
+                "limits": [
+                  "난이도 단계별 조건 미수집."
+                ]
+              },
+              "effect": {
+                "status": "partial",
+                "value": "추가 난이도 접근.",
+                "evidence_refs": [
+                  "v09_1942280_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              }
+            }
+          ],
+          "unresolved": [
+            {
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_1942280_D5"
+              ],
+              "limits": [
+                "정확한 사망·포기·예외 모드 초기화 목록 미확인. 런 성장의 직접 영구 누적과 구별한다는 원문만 보존."
+              ]
+            }
+          ]
+        },
+        "D6A": {
+          "description": "웨이브 사이 상점에서 최대 4개의 무기·아이템 **후보와 구매 가격**이 제시되고, 재추첨과 후보 잠금이 가능함. 즉 **구매 전에 선택지 일부와 그 비용**을 알 수 있음. 개별 아이템 효과의 UI 표시 방식과 전투 중 적 공격 예고 범위는 이번 자료로 확정하지 않음.",
+          "status": "partial",
+          "scope": "웨이브 사이 상점",
+          "note": "출처: [Brotato Wiki Shop](https://brotato.wiki.spellsandguns.com/Shop). 상점의 공개 정보를 전투 정보 공개와 동일시하지 않음.",
+          "evidence_ref": "v09_1942280_D6A"
+        },
+        "D6B": {
+          "description": "플레이어가 반드시 숨겨진 규칙을 실험해 알아내야 하는지에 관한 근거 부족.",
+          "status": "unknown",
+          "scope": "게임 전반",
+          "note": "—",
+          "evidence_ref": "v09_1942280_D6B"
+        }
+      }
+    },
+    {
+      "appid": 881100,
+      "name": "Noita",
+      "edition_scope": "기본 게임; 확장팩/모드별 변경은 별도 확인",
+      "dimensions": {
+        "D1": {
+          "description": "마법을 사용하여 직접 전투·탐험하고 지형에 개입하는 액션형 조작. 이동·발사 채널의 세부 입력은 미확인.",
+          "status": "partial",
+          "scope": "동굴 탐험/전투",
+          "note": "—",
+          "evidence_ref": "v09_881100_D1"
+        },
+        "D2": {
+          "description": "전투·환경 조작이 실시간으로 진행되는 액션 구조. 정지 중 행동 명령 입력·예약 가능 여부는 현재 근거에서 미확인. 단순 메뉴 정지는 별도 특징으로 세지 않음.",
+          "status": "partial",
+          "scope": "탐험/전투",
+          "note": "—",
+          "evidence_ref": "v09_881100_D2"
+        },
+        "D3": {
+          "description": "절차 생성 동굴을 탐험하며 환경을 변형·활용해 생존. **생물군계에 따라 적·지형·물질 위험·자원 기회가 달라져** 진행 중 대응 방식을 바꿔야 한다. 예: Snowy Depths의 개방 지형·원거리 적·프로판 위험, Hiisi Base의 좁은 금속 복도·폭발/전기 위험.",
+          "status": "confirmed",
+          "scope": "런 / 지역별 탐험·전투",
+          "note": "[Biomes](https://noita.wiki.gg/wiki/Biomes), [Snowy Depths](https://noita.wiki.gg/wiki/Snowy_Depths), [Hiisi Base](https://noita.wiki.gg/wiki/Hiisi_Base). 모든 판에 동일한 위험이 등장한다고 단정하지 않음.",
+          "evidence_ref": "v09_881100_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "주문을 조합해 지팡이의 발동 효과를 구성하며, **보통 생물군계 사이의 Holy Mountain에서 지팡이·주문을 재편집**할 수 있다. 특정 능력·장소 등에서는 다른 곳에서도 편집 가능함. 일반적인 모든 슬롯·발동 순서·조합 예외는 미확인.",
+            "status": "partial",
+            "scope": "런 중 / 구간 사이 주문 편집",
+            "note": "[Wands](https://noita.wiki.gg/wiki/Wands), [Holy Mountain](https://noita.wiki.gg/wiki/Holy_Mountain). 지역별 대비는 가능하지만 항상 전용 구매/정비 단계가 강제되는 건 아님.",
+            "evidence_ref": "v09_881100_D4"
+          },
+          "growth_operations": [
+            {
+              "id": "881100_growth_spells",
+              "targets": [
+                "spell"
+              ],
+              "action": "acquire",
+              "phases": [
+                "in_run",
+                "shop"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "새 주문을 확보해 사용 가능한 주문 구성 재료를 늘림.",
+                  "evidence_refs": [
+                    "noita_spell_acquisition"
+                  ],
+                  "limits": []
+                }
+              ],
+              "status": "confirmed",
+              "value": "지팡이·상자·상점·장소 등에서 새 주문을 획득함.",
+              "evidence_refs": [
+                "noita_spell_acquisition"
+              ],
+              "limits": []
+            },
+            {
+              "id": "881100_growth_edit_spells",
+              "targets": [
+                "spell",
+                "wand"
+              ],
+              "action": "replace",
+              "phases": [
+                "between_regions"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "partial",
+                  "value": "장착 주문과 배열을 편집하여 지팡이의 발동 구성을 바꿈.",
+                  "evidence_refs": [
+                    "v09_881100_D4",
+                    "noita_wand_editing"
+                  ],
+                  "limits": [
+                    "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                  ]
+                }
+              ],
+              "status": "partial",
+              "value": "편집 가능한 곳에서 지팡이에 사용하는 주문 구성을 다른 주문 구성으로 바꿈.",
+              "evidence_refs": [
+                "v09_881100_D4",
+                "noita_wand_editing"
+              ],
+              "limits": [
+                "장착 구성의 대체만 기록. 보통 Holy Mountain에서 가능하며 다른 편집 조건은 별도. 주문 자체의 등급 강화나 최적화 목적의 제거로 일반화하지 않음."
+              ]
+            }
+          ],
+          "unresolved_actions": [
+            {
+              "action": "upgrade",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_881100_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            },
+            {
+              "action": "remove_refine",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_881100_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            }
+          ],
+          "configuration_context": []
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "매 시도마다 생성되는 세계를 탐험하고 사망은 영구적인 실패로 취급. 다음 시도에 플레이어의 학습 경험은 남지만 게임 내 영구 강화의 존재·범위는 미확인.",
+            "status": "confirmed",
+            "scope": "런 ↔ 다음 런",
+            "note": "플레이어 지식의 지속과 게임 내 저장된 성장 상태를 반드시 구분.",
+            "evidence_ref": "v09_881100_D5"
+          },
+          "challenge_units": [
+            {
+              "id": "run",
+              "kind": "run",
+              "parent_unit_id": null,
+              "status": "confirmed",
+              "value": "생성된 세계를 탐험하는 시도이며 사망은 해당 시도의 영구 실패.",
+              "evidence_refs": [
+                "v09_881100_D5"
+              ],
+              "limits": []
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "881100_reset_death",
+              "trigger": "death",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "confirmed",
+                "value": "사망한 시도는 영구적인 실패로 끝남.",
+                "evidence_refs": [
+                  "v09_881100_D5"
+                ],
+                "limits": [
+                  "모든 개별 아이템·자원의 소실 목록을 확인한 것은 아님."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_881100_D5"
+                ],
+                "limits": [
+                  "게임에 저장되는 영구 강화·해금의 전체 범위 미확인. 사람의 학습 지식을 게임 상태로 넣지 않음."
+                ]
+              }
+            },
+            {
+              "id": "881100_reset_failure",
+              "trigger": "failure",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_881100_D5"
+                ],
+                "limits": [
+                  "일반 실패 사건의 소실 상태는 별도 확인 필요. 다른 사건의 손실을 복사하지 않음."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_881100_D5"
+                ],
+                "limits": [
+                  "일반 실패 사건의 유지 상태는 별도 확인 필요. 일반적인 다음 도전 접근 기록과 구별."
+                ]
+              }
+            },
+            {
+              "id": "881100_reset_abandonment",
+              "trigger": "abandonment",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_881100_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 소실 상태는 별도 확인 필요. 다른 사건의 손실을 복사하지 않음."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_881100_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 유지 상태는 별도 확인 필요. 일반적인 다음 도전 접근 기록과 구별."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [],
+          "progression": [],
+          "unresolved": [
+            {
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_881100_D5"
+              ],
+              "limits": [
+                "게임 내 영구 강화·해금·계승의 존재와 범위는 이 원문으로 확정하지 않음."
+              ]
+            }
+          ]
+        },
+        "D6A": {
+          "description": "환경·물질·적 행동의 결과는 탐험 중 관찰 가능. **다음 생물군계에 등장할 위험과 모든 물질 반응이 진입 전에 어느 정도 안내되는지**는 미확인.",
+          "status": "partial",
+          "scope": "탐험/환경·지역 진입",
+          "note": "지역 위험의 존재를 사전 정보의 공개와 동일시하지 않음.",
+          "evidence_ref": "v09_881100_D6A"
+        },
+        "D6B": {
+          "description": "생물군계마다 다른 적·지형·물질의 **상호작용과 위험 대응법**을 탐색·관찰하며 학습할 수 있다. 예: Fungal Caverns의 물·금속·전기/화재 위험, Hiisi Base의 폭발·감전 환경. 해당 규칙이 인게임에서 모두 숨겨져 있어 반드시 시행착오로만 알아야 하는지는 미확인.",
+          "status": "partial",
+          "scope": "지역별 탐험·환경",
+          "note": "[Fungal Caverns](https://noita.wiki.gg/wiki/Fungal_Caverns), [Hiisi Base](https://noita.wiki.gg/wiki/Hiisi_Base). D3의 실제 대응과 D6B의 규칙 학습을 구분.",
+          "evidence_ref": "v09_881100_D6B"
+        }
+      }
+    },
+    {
+      "appid": 247080,
+      "name": "Crypt of the NecroDancer",
+      "edition_scope": "기본 게임; 확장팩/모드별 변경은 별도 확인",
+      "dimensions": {
+        "D1": {
+          "description": "박자에 맞춰 캐릭터 이동과 전투 행동을 직접 입력함. 캐릭터별 플레이 방식 차이는 별도 조건.",
+          "status": "confirmed",
+          "scope": "던전 탐험/전투",
+          "note": "—",
+          "evidence_ref": "v09_247080_D1"
+        },
+        "D2": {
+          "description": "음악의 박자에 행동이 동기화됨. 단순한 자유 실시간 조작이나 일반 턴제와 동일하게 합치지 않음.",
+          "status": "confirmed",
+          "scope": "던전 탐험/전투",
+          "note": "—",
+          "evidence_ref": "v09_247080_D2"
+        },
+        "D3": {
+          "description": "변화하는 던전을 탐험하며 박자에 맞춰 적과 전투.",
+          "status": "confirmed",
+          "scope": "런",
+          "note": "—",
+          "evidence_ref": "v09_247080_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "서로 다른 특성의 플레이어블 캐릭터가 있음. 런 중 장비·아이템 구성이나 상호작용의 일반 규칙은 현재 근거로 미확인.",
+            "status": "partial",
+            "scope": "캐릭터 선택/런",
+            "note": "캐릭터 선택을 런 중 빌드와 동일한 사실로 취급하지 않음.",
+            "evidence_ref": "v09_247080_D4"
+          },
+          "growth_operations": [],
+          "unresolved_actions": [
+            {
+              "action": "acquire",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_247080_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            },
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_247080_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            },
+            {
+              "action": "upgrade",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_247080_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            },
+            {
+              "action": "remove_refine",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_247080_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            }
+          ],
+          "configuration_context": [
+            {
+              "status": "partial",
+              "value": "특성이 다른 캐릭터를 선택함. 런 중 장비·아이템 구성 규칙의 증거는 아님.",
+              "evidence_refs": [
+                "v09_247080_D4"
+              ],
+              "limits": [
+                "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+              ]
+            }
+          ]
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "던전의 런 중 얻은 **금화·장비는 사망 후 같은 상태로 지속되지 않음**. 로비의 다이아몬드 구매는 아이템 해금과 영구 강화가 될 수 있으나, **Single Zone·All Zones 등 모드에 따라 적용 범위가 다름**. 모든 모드가 동일한 영구 능력치 상승을 제공한다고 기록하지 않음.",
+            "status": "partial",
+            "scope": "런 / 로비 / 모드별 진행",
+            "note": "출처: [NecroDancer Shop](https://crypt-of-the-necrodancer.fandom.com/wiki/Shop), [게임 모드별 진행](https://gemelog.jp/en/games/crypt-of-the-necrodancer/beginners/).",
+            "evidence_ref": "v09_247080_D5"
+          },
+          "challenge_units": [
+            {
+              "id": "run",
+              "kind": "run",
+              "parent_unit_id": null,
+              "status": "partial",
+              "value": "박자 기반 던전 도전. 모드별 진행 단위 차이는 추가 확인 필요.",
+              "evidence_refs": [
+                "v09_247080_D5"
+              ],
+              "limits": [
+                "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+              ]
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "247080_reset_death",
+              "trigger": "death",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "partial",
+                "value": "런 중 금화·장비는 사망 후 같은 상태로 지속되지 않음.",
+                "evidence_refs": [
+                  "v09_247080_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              },
+              "retained_state": {
+                "status": "partial",
+                "value": "로비에서 얻은 해금·강화는 모드에 따라 적용 범위가 다름.",
+                "evidence_refs": [
+                  "v09_247080_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              }
+            },
+            {
+              "id": "247080_reset_failure",
+              "trigger": "failure",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_247080_D5"
+                ],
+                "limits": [
+                  "일반 실패 사건의 소실 상태는 별도 확인 필요. 다른 사건의 손실을 복사하지 않음."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_247080_D5"
+                ],
+                "limits": [
+                  "일반 실패 사건의 유지 상태는 별도 확인 필요. 일반적인 다음 도전 접근 기록과 구별."
+                ]
+              }
+            },
+            {
+              "id": "247080_reset_abandonment",
+              "trigger": "abandonment",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_247080_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 소실 상태는 별도 확인 필요. 다른 사건의 손실을 복사하지 않음."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_247080_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 유지 상태는 별도 확인 필요. 일반적인 다음 도전 접근 기록과 구별."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [
+            {
+              "id": "247080_persistent_lobby",
+              "kind": "existing_power",
+              "from_unit_id": "run",
+              "to_unit_id": "run",
+              "state": {
+                "status": "partial",
+                "value": "로비의 영구 강화가 적용될 수 있음.",
+                "evidence_refs": [
+                  "v09_247080_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              },
+              "condition": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_247080_D5"
+                ],
+                "limits": [
+                  "Single Zone/All Zones 등 모드별 정확한 적용 조건은 미확인."
+                ]
+              }
+            }
+          ],
+          "progression": [
+            {
+              "id": "247080_progression_lobby_content",
+              "kind": "content_unlock",
+              "unit_id": "run",
+              "targets": [
+                "item"
+              ],
+              "condition": {
+                "status": "partial",
+                "value": "로비의 다이아몬드 구매 및 모드별 적용 조건.",
+                "evidence_refs": [
+                  "v09_247080_D5"
+                ],
+                "limits": [
+                  "대상·가격·각 모드의 허용 범위는 미확인."
+                ]
+              },
+              "effect": {
+                "status": "partial",
+                "value": "아이템 해금 접근.",
+                "evidence_refs": [
+                  "v09_247080_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              }
+            },
+            {
+              "id": "247080_progression_lobby_power",
+              "kind": "power_development",
+              "unit_id": "run",
+              "targets": [
+                "character"
+              ],
+              "condition": {
+                "status": "partial",
+                "value": "로비의 다이아몬드 구매 및 모드별 적용 조건.",
+                "evidence_refs": [
+                  "v09_247080_D5"
+                ],
+                "limits": [
+                  "모든 모드의 공통 영구 강화로 일반화하지 않음."
+                ]
+              },
+              "effect": {
+                "status": "partial",
+                "value": "해당 모드에서 적용되는 기존 전력의 영구 강화.",
+                "evidence_refs": [
+                  "v09_247080_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "D6A": {
+          "description": "음악의 박자가 행동 타이밍을 제공하며, 적이 다음 박자에 공격할 전조가 **적 모션**으로 나타남(사용자 플레이 관찰). 이것은 명시적인 공격 목록 표시와 구분함. 모든 적 패턴·아이템 효과의 공개 범위는 미확인.",
+          "status": "partial",
+          "scope": "던전 전투/다음 박자",
+          "note": "사용자 관찰 반영. 모션 해석을 반복 학습해야 하는지는 D6B에서 별도 확인.",
+          "evidence_ref": "v09_247080_D6A"
+        },
+        "D6B": {
+          "description": "적마다 이동·공격이 발생하는 박자와 접근·모션 패턴이 달라, 플레이어가 **관찰과 반복 경험으로 적별 패턴을 익혀야 하는 구조**가 확인됨. 다만 이것이 게임 내 도움말에 전혀 설명되지 않는다는 뜻은 아니며, 모든 적별 숨겨진 규칙 목록을 확인한 것은 아님.",
+          "status": "partial",
+          "scope": "박자 기반 던전 전투",
+          "note": "출처: [NecroDancer 적 패턴 가이드](https://gemelog.jp/en/games/crypt-of-the-necrodancer/enemies/), [게임 설명](https://www.owiki.org/wiki/Crypt_of_the_NecroDancer). D6A의 모션 예고와 D6B의 패턴 학습을 구별.",
+          "evidence_ref": "v09_247080_D6B"
+        }
+      }
+    },
+    {
+      "appid": 2379780,
+      "name": "Balatro",
+      "edition_scope": "기본 게임; 확장팩/모드별 변경은 별도 확인",
+      "dimensions": {
+        "D1": {
+          "description": "손패에서 카드·버리기·조커 등의 선택을 직접 수행하고, 시스템이 제출한 포커 족보의 점수를 처리하는 카드 선택 중심 상호작용.",
+          "status": "confirmed",
+          "scope": "핸드 플레이/구성",
+          "note": "—",
+          "evidence_ref": "v09_2379780_D1"
+        },
+        "D2": {
+          "description": "핸드·버리기·구매 같은 단계별 선택 중심. 실시간 반응 압박이나 개별 선택 제한시간 유무는 미확인.",
+          "status": "partial",
+          "scope": "점수 도전/구성",
+          "note": "—",
+          "evidence_ref": "v09_2379780_D2"
+        },
+        "D3": {
+          "description": "포커 족보를 활용해 블라인드의 요구 점수를 충족하는 점수 최적화.",
+          "status": "confirmed",
+          "scope": "블라인드/런",
+          "note": "—",
+          "evidence_ref": "v09_2379780_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "조커·덱·타로·행성 카드·바우처 등을 조합해 점수 계산과 플레이 전략을 변화시킴. 바우처의 영구 효과 표현은 현재 런 범위에 한정.",
+            "status": "confirmed",
+            "scope": "런 내 구성",
+            "note": "카드 간 발동 순서 등의 정확한 규칙은 별도 확인 필요.",
+            "evidence_ref": "v09_2379780_D4"
+          },
+          "growth_operations": [
+            {
+              "id": "2379780_growth_pickups",
+              "targets": [
+                "card",
+                "item"
+              ],
+              "action": "acquire",
+              "phases": [
+                "in_run"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "partial",
+                  "value": "런에서 얻은 구성 요소를 조커·카드 조합에 사용함.",
+                  "evidence_refs": [
+                    "v09_2379780_D4",
+                    "balatro_pickup"
+                  ],
+                  "limits": [
+                    "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                  ]
+                }
+              ],
+              "status": "partial",
+              "value": "런 중 조합에 쓸 카드·획득물을 확보함.",
+              "evidence_refs": [
+                "v09_2379780_D4",
+                "balatro_pickup"
+              ],
+              "limits": [
+                "공식 소개의 획득·조합 범위. 모든 조커·타로·행성·바우처의 개별 획득 절차는 미확인."
+              ]
+            }
+          ],
+          "unresolved_actions": [
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_2379780_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            },
+            {
+              "action": "upgrade",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_2379780_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            },
+            {
+              "action": "remove_refine",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_2379780_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            }
+          ],
+          "configuration_context": [
+            {
+              "status": "confirmed",
+              "value": "조커·덱·타로·행성 카드·바우처 조합이 점수 계산·플레이 전략을 바꿈. 바우처 효과는 현재 런에 한정.",
+              "evidence_refs": [
+                "v09_2379780_D4"
+              ],
+              "limits": []
+            }
+          ]
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "블라인드와 앤티를 거치는 런 단위의 도전. 진행에 따라 새로운 카드·덱 등의 콘텐츠 발견/해금이 언급되지만 런 간 영구 능력치 강화로 일반화하지 않음.",
+            "status": "partial",
+            "scope": "런 ↔ 콘텐츠 발견",
+            "note": "—",
+            "evidence_ref": "v09_2379780_D5"
+          },
+          "challenge_units": [
+            {
+              "id": "run",
+              "kind": "run",
+              "parent_unit_id": null,
+              "status": "partial",
+              "value": "블라인드와 앤티를 거치는 도전.",
+              "evidence_refs": [
+                "v09_2379780_D5"
+              ],
+              "limits": [
+                "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+              ]
+            },
+            {
+              "id": "ante",
+              "kind": "ante",
+              "parent_unit_id": "run",
+              "status": "partial",
+              "value": "런 안에서 블라인드를 거치는 앤티.",
+              "evidence_refs": [
+                "v09_2379780_D5"
+              ],
+              "limits": [
+                "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+              ]
+            },
+            {
+              "id": "blind",
+              "kind": "blind",
+              "parent_unit_id": "ante",
+              "status": "partial",
+              "value": "요구 점수를 충족하는 블라인드 도전.",
+              "evidence_refs": [
+                "v09_2379780_D3",
+                "v09_2379780_D5"
+              ],
+              "limits": [
+                "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+              ]
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "2379780_reset_failure",
+              "trigger": "failure",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_2379780_D5"
+                ],
+                "limits": [
+                  "일반 실패 사건의 소실 상태는 별도 확인 필요. 다른 사건의 손실을 복사하지 않음."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_2379780_D5"
+                ],
+                "limits": [
+                  "일반 실패 사건의 유지 상태는 별도 확인 필요. 일반적인 다음 도전 접근 기록과 구별."
+                ]
+              }
+            },
+            {
+              "id": "2379780_reset_abandonment",
+              "trigger": "abandonment",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_2379780_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 소실 상태는 별도 확인 필요. 다른 사건의 손실을 복사하지 않음."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_2379780_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 유지 상태는 별도 확인 필요. 일반적인 다음 도전 접근 기록과 구별."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [
+            {
+              "id": "2379780_persistent_content",
+              "kind": "content_access",
+              "from_unit_id": "run",
+              "to_unit_id": "run",
+              "state": {
+                "status": "partial",
+                "value": "진행에 따른 새 카드·덱 등의 발견·해금 접근.",
+                "evidence_refs": [
+                  "v09_2379780_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              },
+              "condition": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_2379780_D5"
+                ],
+                "limits": [
+                  "대상별 발견·해금 조건 미수집."
+                ]
+              }
+            }
+          ],
+          "progression": [
+            {
+              "id": "2379780_progression_content",
+              "kind": "content_unlock",
+              "unit_id": "run",
+              "targets": [
+                "card",
+                "deck"
+              ],
+              "condition": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_2379780_D5"
+                ],
+                "limits": [
+                  "개별 카드·덱의 해금 조건 미수집."
+                ]
+              },
+              "effect": {
+                "status": "partial",
+                "value": "새 카드·덱 등의 콘텐츠 접근.",
+                "evidence_refs": [
+                  "v09_2379780_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "D6A": {
+          "description": "블라인드의 요구 점수와 카드·조커가 판단 대상이며, 플레이어가 **덱에 남은 카드 구성**을 열람해 다음 선택에 참고할 수 있음(사용자 플레이 관찰). 남은 카드의 미래 드로우 순서·개별 점수 공식의 표시 범위는 별도로 확인하지 않음.",
+          "status": "partial",
+          "scope": "핸드 선택/덱 확인/블라인드",
+          "note": "남은 카드 구성의 열람은 사용자 관찰. 특정 카드가 언제 나올지 보장된다는 뜻은 아님.",
+          "evidence_ref": "v09_2379780_D6A"
+        },
+        "D6B": {
+          "description": "진행하며 숨겨진 보너스 족보·덱을 발견한다고 공식 소개에 명시됨. 카드 시너지의 학습 방식 전체는 미확인.",
+          "status": "partial",
+          "scope": "런 간 콘텐츠 발견/런 중 조합",
+          "note": "—",
+          "evidence_ref": "v09_2379780_D6B"
+        }
+      }
+    },
+    {
+      "appid": 646570,
+      "name": "Slay the Spire",
+      "edition_scope": "기본 게임; 확장팩/모드별 변경은 별도 확인",
+      "dimensions": {
+        "D1": {
+          "description": "캐릭터를 실시간으로 조종하기보다 카드·경로·유물 선택을 통해 행동과 전략을 결정함.",
+          "status": "confirmed",
+          "scope": "전투/경로 선택",
+          "note": "—",
+          "evidence_ref": "v09_646570_D1"
+        },
+        "D2": {
+          "description": "카드 기반 턴제 전투와 경로 선택. 턴 타이머나 별도 실시간 모드의 적용 여부는 본 초안에서 미확인.",
+          "status": "partial",
+          "scope": "전투/맵",
+          "note": "턴제는 Steam 상점의 장르·태그와 일반적인 게임 설명을 함께 참고.",
+          "evidence_ref": "v09_646570_D2"
+        },
+        "D3": {
+          "description": "탑을 오르며 전투하고 경로를 결정함. 일부 적에게는 피해 누적·체력 임계값 같은 조건을 만족시켜 **현재 예정된 행동 자체를 중단·전환**시키는 전술적 개입이 가능함.",
+          "status": "partial",
+          "scope": "런 / 일부 적과의 턴 전투",
+          "note": "전투 전반의 보편 규칙으로 일반화하지 않음.",
+          "evidence_ref": "v09_646570_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "매 런 카드 덱을 만들고 유물을 획득하며 카드-유물 효과를 조합함. 구체적인 중첩/교체 규칙은 미확인.",
+            "status": "confirmed",
+            "scope": "런 내 덱 구성",
+            "note": "—",
+            "evidence_ref": "v09_646570_D4"
+          },
+          "growth_operations": [
+            {
+              "id": "646570_growth_cards_relics",
+              "targets": [
+                "card",
+                "relic"
+              ],
+              "action": "acquire",
+              "phases": [
+                "in_run"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "카드 덱과 카드·유물 효과의 구성을 늘리거나 바꿈.",
+                  "evidence_refs": [
+                    "v09_646570_D4"
+                  ],
+                  "limits": []
+                }
+              ],
+              "status": "confirmed",
+              "value": "런 중 카드와 유물을 획득하여 덱·빌드를 구성함.",
+              "evidence_refs": [
+                "v09_646570_D4"
+              ],
+              "limits": [
+                "획득을 항상 선택하는지, 최적 구성·주된 행위 빈도는 판단하지 않음."
+              ]
+            },
+            {
+              "id": "646570_growth_smith",
+              "targets": [
+                "card"
+              ],
+              "action": "upgrade",
+              "phases": [
+                "rest_site"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "available_actions_change",
+                  "status": "unknown",
+                  "value": null,
+                  "evidence_refs": [
+                    "sts1_map_locations"
+                  ],
+                  "limits": [
+                    "카드별 강화 결과가 수치·비용·효과 중 무엇을 바꾸는지 이 기록에서는 전수 확인하지 않음."
+                  ]
+                }
+              ],
+              "status": "confirmed",
+              "value": "휴식 지점에서 Smith를 선택하여 보유 카드를 강화할 수 있음.",
+              "evidence_refs": [
+                "sts1_map_locations"
+              ],
+              "limits": []
+            },
+            {
+              "id": "646570_growth_removal",
+              "targets": [
+                "card"
+              ],
+              "action": "remove_refine",
+              "phases": [
+                "shop"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "선택한 카드를 덱에서 제거함.",
+                  "evidence_refs": [
+                    "sts1_merchant"
+                  ],
+                  "limits": []
+                }
+              ],
+              "status": "confirmed",
+              "value": "상점에서 카드 제거 서비스를 이용할 수 있음.",
+              "evidence_refs": [
+                "sts1_merchant"
+              ],
+              "limits": [
+                "모든 에너지 최적화·정제 행위와 동치가 아님. 카드 미선택이나 전투 중 소멸을 뜻하지 않음."
+              ]
+            }
+          ],
+          "unresolved_actions": [
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_646570_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            }
+          ],
+          "configuration_context": []
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "런마다 덱·유물·경로를 새로 구성한다. 런 사이에는 **플레이어 캐릭터, 카드·유물의 출현 풀, Ascension 난이도 단계** 등의 해금이 유지될 수 있으나, 지난 런의 능력치·덱이 그대로 영구 누적되는 구조와 구별해야 함.",
+            "status": "partial",
+            "scope": "런 ↔ 콘텐츠·난이도 해금",
+            "note": "출처: [Slay the Spire 원작 Ascension](https://slaythespire.wiki.gg/wiki/Ascension), [캐릭터·카드·유물 해금](https://slaythespire.info/en/how-to-unlock-characters-cards-and-relics-spoiler-warning/).",
+            "evidence_ref": "v09_646570_D5"
+          },
+          "challenge_units": [
+            {
+              "id": "run",
+              "kind": "run",
+              "parent_unit_id": null,
+              "status": "partial",
+              "value": "덱·유물·경로를 새로 구성하는 도전.",
+              "evidence_refs": [
+                "v09_646570_D5"
+              ],
+              "limits": [
+                "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+              ]
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "646570_reset_new_attempt",
+              "trigger": "new_attempt",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "partial",
+                "value": "이전 런의 덱·유물·경로를 같은 상태로 이어받지 않고 새로 구성함.",
+                "evidence_refs": [
+                  "v09_646570_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              },
+              "retained_state": {
+                "status": "partial",
+                "value": "해금한 캐릭터·카드/유물 출현 풀·Ascension 단계의 접근.",
+                "evidence_refs": [
+                  "v09_646570_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              }
+            },
+            {
+              "id": "646570_reset_failure",
+              "trigger": "failure",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_646570_D5"
+                ],
+                "limits": [
+                  "일반 실패 사건의 소실 상태는 별도 확인 필요. 다른 사건의 손실을 복사하지 않음."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_646570_D5"
+                ],
+                "limits": [
+                  "일반 실패 사건의 유지 상태는 별도 확인 필요. 일반적인 다음 도전 접근 기록과 구별."
+                ]
+              }
+            },
+            {
+              "id": "646570_reset_abandonment",
+              "trigger": "abandonment",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_646570_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 소실 상태는 별도 확인 필요. 다른 사건의 손실을 복사하지 않음."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_646570_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 유지 상태는 별도 확인 필요. 일반적인 다음 도전 접근 기록과 구별."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [
+            {
+              "id": "646570_persistent_unlocks",
+              "kind": "content_access",
+              "from_unit_id": "run",
+              "to_unit_id": "run",
+              "state": {
+                "status": "partial",
+                "value": "이미 해금한 캐릭터·카드/유물 풀·난이도 단계 접근.",
+                "evidence_refs": [
+                  "v09_646570_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              },
+              "condition": {
+                "status": "partial",
+                "value": "각 해금 조건을 충족한 진행 상태.",
+                "evidence_refs": [
+                  "v09_646570_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              }
+            }
+          ],
+          "progression": [
+            {
+              "id": "646570_progression_pool",
+              "kind": "content_unlock",
+              "unit_id": "run",
+              "targets": [
+                "card",
+                "relic"
+              ],
+              "condition": {
+                "status": "confirmed",
+                "value": "캐릭터별 누적 점수로 해금 단계를 진행함.",
+                "evidence_refs": [
+                  "sts1_progression"
+                ],
+                "limits": []
+              },
+              "effect": {
+                "status": "confirmed",
+                "value": "해당 단계의 카드·유물 출현 풀에 접근함.",
+                "evidence_refs": [
+                  "sts1_progression"
+                ],
+                "limits": []
+              }
+            },
+            {
+              "id": "646570_progression_characters",
+              "kind": "content_unlock",
+              "unit_id": "run",
+              "targets": [
+                "character"
+              ],
+              "condition": {
+                "status": "partial",
+                "value": "런 종료 또는 특정 캐릭터 해금·승리 등 캐릭터별 조건.",
+                "evidence_refs": [
+                  "sts1_progression"
+                ],
+                "limits": [
+                  "캐릭터별 세부 조건·실제 사용자 진행도는 전수 코딩하지 않음."
+                ]
+              },
+              "effect": {
+                "status": "partial",
+                "value": "추가 플레이어 캐릭터에 접근함.",
+                "evidence_refs": [
+                  "v09_646570_D5",
+                  "sts1_progression"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              }
+            },
+            {
+              "id": "646570_progression_ascension",
+              "kind": "difficulty_unlock",
+              "unit_id": "run",
+              "targets": [
+                "difficulty"
+              ],
+              "condition": {
+                "status": "partial",
+                "value": "캐릭터별 승리·해당 최고 단계 진행 조건.",
+                "evidence_refs": [
+                  "sts1_progression"
+                ],
+                "limits": [
+                  "표준/시드/커스텀 런의 모든 예외는 미코딩."
+                ]
+              },
+              "effect": {
+                "status": "partial",
+                "value": "Ascension 난이도 단계에 접근함. 카드·유물 풀 해금과 구별.",
+                "evidence_refs": [
+                  "v09_646570_D5",
+                  "sts1_progression"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "D6A": {
+          "description": "경로·카드·유물 선택 정보를 활용하며, 전투 중 **적의 현재 행동 의도**가 표시됨(사용자 플레이 관찰). 다만 **일부 적의 의도는 특정 조건을 충족하면 턴 중 바뀔 수 있어**, 표시를 무조건 확정된 결과로 취급하면 안 됨. **덱에 남은 카드 구성**도 열람 가능. 향후 드로우 순서의 공개는 별도 미확인.",
+          "status": "partial",
+          "scope": "턴 전투/드로우 더미 열람/경로",
+          "note": "사용자 관찰과 외부 대조 사례를 구분. 현재 의도 표시, 조건에 따른 변화, 남은 덱 구성은 서로 다른 정보임.",
+          "evidence_ref": "v09_646570_D6A"
+        },
+        "D6B": {
+          "description": "일부 적은 **피해 누적·체력 임계값 등 특정 조건**을 만족하면 현재 예고된 행동을 바꾼다. 플레이어는 조건과 변화를 관찰하며 행동을 유도·회피하는 방법을 학습할 수 있음(사용자 플레이 관찰, 일부 적 사례 외부 대조). 카드·유물 상호작용의 학습 방식 전체는 별도 미확인.",
+          "status": "partial",
+          "scope": "일부 적과의 턴 전투/빌드",
+          "note": "적 행동 예고가 있다는 사실과 그것이 바뀌는 조건을 알아내는 것은 별개. 일부 조건은 인게임 상태 정보로 보일 수 있으므로 전부 비공개라고 단정하지 않음.",
+          "evidence_ref": "v09_646570_D6B"
+        }
+      }
+    },
+    {
+      "appid": 590380,
+      "name": "Into the Breach",
+      "edition_scope": "기본 게임; 확장팩/모드별 변경은 별도 확인",
+      "dimensions": {
+        "D1": {
+          "description": "격자 전장에서 메카의 이동과 전투 행동을 턴 단위로 명령함.",
+          "status": "confirmed",
+          "scope": "전술 전투",
+          "note": "—",
+          "evidence_ref": "v09_590380_D1"
+        },
+        "D2": {
+          "description": "턴제 전투이며 적의 공격이 실행 전에 예고됨. 제한시간/실시간 반응이 필수인지는 현재 자료에서 확인하지 않음.",
+          "status": "confirmed",
+          "scope": "전술 전투",
+          "note": "—",
+          "evidence_ref": "v09_590380_D2"
+        },
+        "D3": {
+          "description": "민간 건물을 방어하며 예고된 공격을 위치 이동·방향 변화·차단·무력화로 조정하는 턴제 전술. **섬에 따라 다른 지형·환경 효과·임무 목표**(예: 사막의 연기·균열, 빙하의 동결, 공업 섬의 A.C.I.D.)를 고려해 섬·임무와 전장 내 대응을 선택한다. 보통 적이 선언한 공격 기술을 새로 선택하게 만드는 방식과 구별한다.",
+          "status": "confirmed",
+          "scope": "섬·임무 선택 / 턴 전투",
+          "note": "[Islands](https://intothebreach.fandom.com/wiki/Islands), [Pinnacle Robotics](https://intothebreach.fandom.com/wiki/Pinnacle_Robotics), [섬별 지형](https://gamefaqs.gamespot.com/pc/205477-into-the-breach/faqs/76363/islands). 환경은 특정 섬·임무에 한정.",
+          "evidence_ref": "v09_590380_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "메카에 장비할 무기와 파일럿을 확보해 전술적 수단을 변경함. 슬롯/동시 장착·효과 중첩 일반 규칙은 미확인.",
+            "status": "partial",
+            "scope": "런 중 장비/파일럿",
+            "note": "—",
+            "evidence_ref": "v09_590380_D4"
+          },
+          "growth_operations": [
+            {
+              "id": "590380_growth_weapons_pilots",
+              "targets": [
+                "weapon",
+                "pilot"
+              ],
+              "action": "acquire",
+              "phases": [
+                "in_run"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "available_actions_change",
+                  "status": "partial",
+                  "value": "메카에 사용할 무기·파일럿으로 전술적 수단을 변경함.",
+                  "evidence_refs": [
+                    "v09_590380_D4"
+                  ],
+                  "limits": [
+                    "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                  ]
+                }
+              ],
+              "status": "partial",
+              "value": "런 중 무기·파일럿을 확보함.",
+              "evidence_refs": [
+                "v09_590380_D4"
+              ],
+              "limits": [
+                "장착·교체·동시 슬롯·효과 중첩의 일반 규칙은 미확인."
+              ]
+            }
+          ],
+          "unresolved_actions": [
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_590380_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            },
+            {
+              "action": "upgrade",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_590380_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            },
+            {
+              "action": "remove_refine",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_590380_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            }
+          ],
+          "configuration_context": []
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "패배하면 해당 런의 전투·섬 진행은 초기화되며 새 런을 시작함. 다음 도전에서 **해금된 분대 등을 이용**할 수 있고, 규칙에 따라 **생존 파일럿 한 명을 경험치·기술과 함께 계승**할 수 있음. 이 계승은 선택·생존 조건이 붙는 예외이며 전원 또는 장비 전체의 영구 보존은 아님.",
+            "status": "partial",
+            "scope": "도전(런) / 분대 해금 / 조건부 파일럿 계승",
+            "note": "출처: [Into the Breach 파일럿 계승 가이드](https://gemelog.jp/en/games/into-the-breach/pilots/), [런 간 분대 해금 자료](https://github.com/hintforge/into-the-breach/blob/main/mechanics.md). 서사적 ‘다른 시간선’ 설명을 별개 리셋 단위로 세지 않음.",
+            "evidence_ref": "v09_590380_D5"
+          },
+          "challenge_units": [
+            {
+              "id": "run",
+              "kind": "run",
+              "parent_unit_id": null,
+              "status": "partial",
+              "value": "섬·전투를 진행하는 도전.",
+              "evidence_refs": [
+                "v09_590380_D5"
+              ],
+              "limits": [
+                "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+              ]
+            },
+            {
+              "id": "battle",
+              "kind": "battle",
+              "parent_unit_id": "run",
+              "status": "confirmed",
+              "value": "런 안에서 수행하는 턴 전투.",
+              "evidence_refs": [
+                "v09_590380_D2",
+                "v09_590380_D5"
+              ],
+              "limits": []
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "590380_reset_failure",
+              "trigger": "failure",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "partial",
+                "value": "해당 런의 전투·섬 진행을 초기화함.",
+                "evidence_refs": [
+                  "v09_590380_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              },
+              "retained_state": {
+                "status": "partial",
+                "value": "해금된 분대 접근과 조건에 따른 생존 파일럿 한 명의 경험·기술 계승.",
+                "evidence_refs": [
+                  "v09_590380_D5"
+                ],
+                "limits": [
+                  "파일럿 생존·선택 조건 및 모든 실패 경로의 적용은 추가 확인 필요."
+                ]
+              }
+            },
+            {
+              "id": "590380_reset_abandonment",
+              "trigger": "abandonment",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_590380_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 소실 상태는 별도 확인 필요. 다른 사건의 손실을 복사하지 않음."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_590380_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 유지 상태는 별도 확인 필요. 일반적인 다음 도전 접근 기록과 구별."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [
+            {
+              "id": "590380_persistent_squads",
+              "kind": "content_access",
+              "from_unit_id": "run",
+              "to_unit_id": "run",
+              "state": {
+                "status": "partial",
+                "value": "해금한 분대에 접근함.",
+                "evidence_refs": [
+                  "v09_590380_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              },
+              "condition": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_590380_D5"
+                ],
+                "limits": [
+                  "분대별 해금 요구 조건 미수집."
+                ]
+              }
+            },
+            {
+              "id": "590380_persistent_pilot",
+              "kind": "conditional_carryover",
+              "from_unit_id": "run",
+              "to_unit_id": "run",
+              "state": {
+                "status": "partial",
+                "value": "생존 파일럿 한 명의 경험·기술.",
+                "evidence_refs": [
+                  "v09_590380_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              },
+              "condition": {
+                "status": "partial",
+                "value": "규칙상 생존·선택·계승 조건을 충족함.",
+                "evidence_refs": [
+                  "v09_590380_D5"
+                ],
+                "limits": [
+                  "영웅 전원·무기 전체의 영구 보존이 아님."
+                ]
+              }
+            }
+          ],
+          "progression": [
+            {
+              "id": "590380_progression_squads",
+              "kind": "content_unlock",
+              "unit_id": "run",
+              "targets": [
+                "party"
+              ],
+              "condition": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_590380_D5"
+                ],
+                "limits": [
+                  "분대별 정확한 해금 조건 미수집."
+                ]
+              },
+              "effect": {
+                "status": "partial",
+                "value": "새 분대 접근.",
+                "evidence_refs": [
+                  "v09_590380_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "D6A": {
+          "description": "전투 중 적의 선언된 공격 위치·방향이 행동 전에 예고된다. **섬·임무를 고르는 국면과 실제 전투 국면**을 나누어 기록하며, 지역마다 기믹이 있다는 사실만으로 다음 임무의 모든 환경 이벤트가 선택 전에 공개된다고 단정하지 않는다.",
+          "status": "confirmed",
+          "scope": "임무 선택(공개 범위 미확인) / 전술 전투(공격 예고)",
+          "note": "공개된 현재 공격 의도와 개입 후 실제 결과를 구분. 섬별 기믹의 사전 안내 범위는 추가 확인 필요.",
+          "evidence_ref": "v09_590380_D6A"
+        },
+        "D6B": {
+          "description": "선언된 공격에 대한 밀치기·차단·공격 불능 등의 결과 변화와, **섬별 지형·환경 기믹이 전술에 미치는 작동 관계**를 이해·학습할 수 있다. 환경 규칙 전체가 반드시 숨겨져 있거나 시행착오로만 발견되는지는 미확인.",
+          "status": "partial",
+          "scope": "전투 / 섬별 환경 조건",
+          "note": "[Islands](https://intothebreach.fandom.com/wiki/Islands), [Pinnacle Robotics](https://intothebreach.fandom.com/wiki/Pinnacle_Robotics). 규칙을 이용해 실제 문제를 푸는 행위는 D3에 기록.",
+          "evidence_ref": "v09_590380_D6B"
+        }
+      }
+    },
+    {
+      "appid": 262060,
+      "name": "Darkest Dungeon",
+      "edition_scope": "기본 게임; 확장팩/모드별 변경은 별도 확인",
+      "dimensions": {
+        "D1": {
+          "description": "여러 영웅을 모집·훈련·편성하고 전투에서는 영웅의 행동을 턴 단위로 지시함.",
+          "status": "confirmed",
+          "scope": "마을 준비/원정 전투",
+          "note": "—",
+          "evidence_ref": "v09_262060_D1"
+        },
+        "D2": {
+          "description": "전투는 턴제, 마을에서 모집·훈련·회복을 관리하는 별도 준비 국면이 있음. 준비 국면의 시간 압박 여부는 미확인.",
+          "status": "confirmed",
+          "scope": "전투 ↔ 마을 관리",
+          "note": "—",
+          "evidence_ref": "v09_262060_D2"
+        },
+        "D3": {
+          "description": "파티 전투·스트레스·회복·영지 관리를 수행한다. **원정 전에 방문 지역의 적·상태 이상·Curio 위험에 대비해 보급품을 구입하고 파티를 준비**하며, 원정 중 이를 활용한다. 전투에서는 적을 이동시켜 위치별 기술을 제한·유도할 수 있고, 일부 적은 특정 위치에서 행동이 하나로 정해질 수 있다.",
+          "status": "confirmed",
+          "scope": "원정 지역 선택·보급 구매 / 원정 전투 / 영지",
+          "note": "[Provisions](https://darkestdungeon.wiki.gg/wiki/Provisions), [Locations](https://darkestdungeon.wiki.gg/wiki/Locations_%28Darkest_Dungeon%29). 몬스터·보급품 목록과 구매 수량은 나열하지 않음.",
+          "evidence_ref": "v09_262060_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "영웅을 모집하고 직업·훈련 상태가 다른 파티를 구성함. 장신구 슬롯·시너지의 전체 규칙은 미확인.",
+            "status": "partial",
+            "scope": "원정 전 파티 준비",
+            "note": "—",
+            "evidence_ref": "v09_262060_D4"
+          },
+          "growth_operations": [
+            {
+              "id": "262060_growth_heroes",
+              "targets": [
+                "hero"
+              ],
+              "action": "acquire",
+              "phases": [
+                "campaign_management",
+                "before_expedition"
+              ],
+              "unit_id": "campaign",
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "partial",
+                  "value": "모집한 영웅으로 편성 가능한 파티 구성이 달라짐.",
+                  "evidence_refs": [
+                    "v09_262060_D4"
+                  ],
+                  "limits": [
+                    "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                  ]
+                }
+              ],
+              "status": "partial",
+              "value": "영웅을 모집함.",
+              "evidence_refs": [
+                "v09_262060_D4"
+              ],
+              "limits": [
+                "모집과 이미 보유한 영웅의 파티 편성을 구별. 파티 변경 자체를 성장 행위인 교체로 일반화하지 않음."
+              ]
+            },
+            {
+              "id": "262060_growth_learn_skills",
+              "targets": [
+                "skill"
+              ],
+              "action": "acquire",
+              "phases": [
+                "campaign_management",
+                "before_expedition"
+              ],
+              "unit_id": "campaign",
+              "results": [
+                {
+                  "type": "available_actions_change",
+                  "status": "confirmed",
+                  "value": "영웅에게 학습 가능한 전투 기술을 추가함.",
+                  "evidence_refs": [
+                    "dd1_guild"
+                  ],
+                  "limits": []
+                }
+              ],
+              "status": "confirmed",
+              "value": "Guild에서 영웅의 기술을 학습함.",
+              "evidence_refs": [
+                "dd1_guild"
+              ],
+              "limits": [
+                "동시에 장착하는 기술 수·전투 중 교체 규칙은 미확인."
+              ]
+            },
+            {
+              "id": "262060_growth_skill_upgrade",
+              "targets": [
+                "skill"
+              ],
+              "action": "upgrade",
+              "phases": [
+                "campaign_management",
+                "before_expedition"
+              ],
+              "unit_id": "campaign",
+              "results": [
+                {
+                  "type": "stat_change",
+                  "status": "partial",
+                  "value": "이미 배운 기술의 등급을 높여 기술 성능을 발전시킴.",
+                  "evidence_refs": [
+                    "dd1_guild"
+                  ],
+                  "limits": [
+                    "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                  ]
+                }
+              ],
+              "status": "confirmed",
+              "value": "Guild에서 기존 영웅 기술을 강화함.",
+              "evidence_refs": [
+                "dd1_guild"
+              ],
+              "limits": []
+            },
+            {
+              "id": "262060_growth_gear_upgrade",
+              "targets": [
+                "weapon",
+                "armor"
+              ],
+              "action": "upgrade",
+              "phases": [
+                "campaign_management",
+                "before_expedition"
+              ],
+              "unit_id": "campaign",
+              "results": [
+                {
+                  "type": "stat_change",
+                  "status": "confirmed",
+                  "value": "무기의 공격 성능 및 방어구의 체력·회피 관련 능력치를 발전시킴.",
+                  "evidence_refs": [
+                    "dd1_blacksmith"
+                  ],
+                  "limits": []
+                }
+              ],
+              "status": "confirmed",
+              "value": "Blacksmith에서 기존 무기·방어구의 등급을 강화함.",
+              "evidence_refs": [
+                "dd1_blacksmith",
+                "dd1_linear_gear"
+              ],
+              "limits": [
+                "임의 무기 교체가 아님. 장신구 슬롯·시너지 규칙은 여전히 미확인."
+              ]
+            }
+          ],
+          "unresolved_actions": [
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_262060_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            },
+            {
+              "action": "remove_refine",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_262060_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            }
+          ],
+          "configuration_context": [
+            {
+              "status": "partial",
+              "value": "직업·훈련 상태가 다른 영웅으로 원정 전 파티를 편성함.",
+              "evidence_refs": [
+                "v09_262060_D4"
+              ],
+              "limits": [
+                "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+              ]
+            }
+          ]
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "원정과 장기 영지/영웅 운영이 구분되며 캐릭터 영구 사망이 존재. 원정 실패가 전체 캠페인 리셋이라는 뜻은 아님.",
+            "status": "confirmed",
+            "scope": "원정 ⊂ 캠페인",
+            "note": "정확한 자원 손실 및 건물 성장 규칙은 추가 확인 대상.",
+            "evidence_ref": "v09_262060_D5"
+          },
+          "challenge_units": [
+            {
+              "id": "campaign",
+              "kind": "campaign",
+              "parent_unit_id": null,
+              "status": "confirmed",
+              "value": "영지·영웅을 장기 운영하는 캠페인.",
+              "evidence_refs": [
+                "v09_262060_D5"
+              ],
+              "limits": []
+            },
+            {
+              "id": "expedition",
+              "kind": "expedition",
+              "parent_unit_id": "campaign",
+              "status": "confirmed",
+              "value": "캠페인 안에서 파티를 준비하고 원정을 수행함.",
+              "evidence_refs": [
+                "v09_262060_D5"
+              ],
+              "limits": []
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "262060_reset_failure",
+              "trigger": "failure",
+              "unit_id": "expedition",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_262060_D5"
+                ],
+                "limits": [
+                  "원정 실패 자체의 전체 소실 자원은 미확인. 영웅 사망은 별도 사건."
+                ]
+              },
+              "retained_state": {
+                "status": "confirmed",
+                "value": "원정 실패가 캠페인 전체 초기화를 뜻하지 않음.",
+                "evidence_refs": [
+                  "v09_262060_D5"
+                ],
+                "limits": []
+              }
+            },
+            {
+              "id": "262060_reset_hero_death",
+              "trigger": "hero_death",
+              "unit_id": "expedition",
+              "lost_state": {
+                "status": "confirmed",
+                "value": "사망한 영웅은 영구 손실될 수 있음.",
+                "evidence_refs": [
+                  "v09_262060_D5"
+                ],
+                "limits": [
+                  "특수 부활·이벤트·모드 예외는 전수 검증하지 않음."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_262060_D5"
+                ],
+                "limits": [
+                  "영웅 사망 사건의 장신구·자원 회수 세부는 미확인."
+                ]
+              }
+            },
+            {
+              "id": "262060_reset_abandonment",
+              "trigger": "abandonment",
+              "unit_id": "expedition",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_262060_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 소실 상태는 별도 확인 필요. 다른 사건의 손실을 복사하지 않음."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_262060_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 유지 상태는 별도 확인 필요. 일반적인 다음 도전 접근 기록과 구별."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [
+            {
+              "id": "262060_persistent_estate",
+              "kind": "existing_power",
+              "from_unit_id": "expedition",
+              "to_unit_id": "campaign",
+              "state": {
+                "status": "confirmed",
+                "value": "원정과 구별되는 영지·영웅의 장기 운영 상태.",
+                "evidence_refs": [
+                  "v09_262060_D5"
+                ],
+                "limits": []
+              },
+              "condition": {
+                "status": "partial",
+                "value": "생존·캠페인 진행 조건에 따름.",
+                "evidence_refs": [
+                  "v09_262060_D5"
+                ],
+                "limits": [
+                  "사망 영웅 및 모든 자원의 전부 보존을 뜻하지 않음."
+                ]
+              }
+            }
+          ],
+          "progression": [
+            {
+              "id": "262060_progression_skill_power",
+              "kind": "power_development",
+              "unit_id": "campaign",
+              "targets": [
+                "skill",
+                "hero",
+                "base"
+              ],
+              "condition": {
+                "status": "confirmed",
+                "value": "Guild 시설 단계와 영웅 Resolve Level 등의 훈련 요건을 충족함.",
+                "evidence_refs": [
+                  "dd1_guild"
+                ],
+                "limits": []
+              },
+              "effect": {
+                "status": "confirmed",
+                "value": "기존 영웅 기술의 높은 등급을 훈련할 수 있음.",
+                "evidence_refs": [
+                  "dd1_guild"
+                ],
+                "limits": []
+              }
+            },
+            {
+              "id": "262060_progression_gear_power",
+              "kind": "power_development",
+              "unit_id": "campaign",
+              "targets": [
+                "weapon",
+                "armor",
+                "hero",
+                "base"
+              ],
+              "condition": {
+                "status": "confirmed",
+                "value": "Blacksmith 시설 단계와 영웅 Resolve Level 등의 강화 요건을 충족함.",
+                "evidence_refs": [
+                  "dd1_blacksmith"
+                ],
+                "limits": []
+              },
+              "effect": {
+                "status": "confirmed",
+                "value": "기존 영웅의 무기·방어구 등급을 발전시킬 수 있음.",
+                "evidence_refs": [
+                  "dd1_blacksmith",
+                  "dd1_linear_gear"
+                ],
+                "limits": []
+              }
+            }
+          ],
+          "unresolved": [
+            {
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_262060_D5"
+              ],
+              "limits": [
+                "별도의 새 콘텐츠 해금 전체 조건은 미수집. 시설에 의한 기존 전력 발전과 동일시하지 않음."
+              ]
+            }
+          ]
+        },
+        "D6A": {
+          "description": "원정에서는 **출발할 지역을 선택하고 보급품 구매 화면에서 품목을 확인**할 수 있으며, 전투 중 적의 현재 위치·상태를 관찰할 수 있다. 지역별 모든 몬스터·Curio와 필요한 보급품의 관계가 출발 전에 직접 안내되는 범위, 적의 다음 행동을 명시적으로 예고하는 범위는 미확인.",
+          "status": "partial",
+          "scope": "원정 선택·보급 / 전투",
+          "note": "[Provisions](https://darkestdungeon.wiki.gg/wiki/Provisions). 지역별 유용한 보급품에 관한 위키 지식을 인게임 자동 안내로 착각하지 않음.",
+          "evidence_ref": "v09_262060_D6A"
+        },
+        "D6B": {
+          "description": "적의 위치별 기술·행동 제약을 학습하고 행동을 유도할 수 있다. 또한 **지역별 몬스터·상태 이상·Curio와 보급품 사용 결과의 관계**를 원정 경험으로 학습해 다음 출발 전 구매 판단에 활용할 수 있다. 해당 지식이 모든 상황에서 인게임 비공개인지는 미확인.",
+          "status": "partial",
+          "scope": "적 대열·전투 / 지역별 원정 준비",
+          "note": "지역별 보급·Curio는 사용자 관찰과 [Curios](https://darkestdungeon.wiki.gg/wiki/Curios), [Provisions](https://darkestdungeon.wiki.gg/wiki/Provisions) 대조. 개별 Curio·적·위치·효과 전수 기록은 제외.",
+          "evidence_ref": "v09_262060_D6B"
+        }
+      }
+    },
+    {
+      "appid": 266510,
+      "name": "Hand of Fate",
+      "edition_scope": "기본 게임; 확장팩/모드별 변경은 별도 확인",
+      "dimensions": {
+        "D1": {
+          "description": "덱을 직접 구성하고 카드로 진행하는 탐험 단계와, 액션 RPG 방식으로 직접 싸우는 전투 단계를 모두 가짐.",
+          "status": "confirmed",
+          "scope": "덱 구성 ↔ 전투",
+          "note": "—",
+          "evidence_ref": "v09_266510_D1"
+        },
+        "D2": {
+          "description": "카드·덱을 구성하고 모험 경로를 받아들이는 선택 국면과 액션 전투 국면이 구분됨. 카드 국면의 시간 제한과 세부 시간 규칙은 미확인.",
+          "status": "partial",
+          "scope": "준비/카드 모험 ↔ 액션 전투",
+          "note": "—",
+          "evidence_ref": "v09_266510_D2"
+        },
+        "D3": {
+          "description": "자신이 만든 덱으로 생성된 던전·만남을 통과하며 퀘스트를 수행하고 전투함.",
+          "status": "confirmed",
+          "scope": "퀘스트/던전",
+          "note": "—",
+          "evidence_ref": "v09_266510_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "도전 전 덱의 카드 구성을 변경하고, 덱에 의해 던전 층이 구성됨. 모험 중 무기·장비·아이템도 영향을 줌.",
+            "status": "confirmed",
+            "scope": "런 전 덱 구성 ↔ 런 중 장비",
+            "note": "—",
+            "evidence_ref": "v09_266510_D4"
+          },
+          "growth_operations": [],
+          "unresolved_actions": [
+            {
+              "action": "acquire",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_266510_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            },
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_266510_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            },
+            {
+              "action": "upgrade",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_266510_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            },
+            {
+              "action": "remove_refine",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_266510_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            }
+          ],
+          "configuration_context": [
+            {
+              "status": "confirmed",
+              "value": "도전 전 덱을 변경하여 만남·던전 층 구성을 조정하고 모험 중 무기·장비·아이템도 영향을 줌.",
+              "evidence_refs": [
+                "v09_266510_D4"
+              ],
+              "limits": []
+            }
+          ]
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "반복 퀘스트에서 새 카드를 얻고 해금하는 진행이 명시됨. 사망 시 덱·장비·퀘스트 상태의 정확한 초기화 범위는 미확인.",
+            "status": "partial",
+            "scope": "퀘스트 ↔ 덱 해금",
+            "note": "—",
+            "evidence_ref": "v09_266510_D5"
+          },
+          "challenge_units": [
+            {
+              "id": "quest",
+              "kind": "quest",
+              "parent_unit_id": null,
+              "status": "partial",
+              "value": "반복 퀘스트·도전과 도전 전 덱 구성이 있음.",
+              "evidence_refs": [
+                "v09_266510_D4",
+                "v09_266510_D5"
+              ],
+              "limits": [
+                "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+              ]
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "266510_reset_failure",
+              "trigger": "failure",
+              "unit_id": "quest",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_266510_D5"
+                ],
+                "limits": [
+                  "일반 실패 사건의 소실 상태는 별도 확인 필요. 다른 사건의 손실을 복사하지 않음."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_266510_D5"
+                ],
+                "limits": [
+                  "일반 실패 사건의 유지 상태는 별도 확인 필요. 일반적인 다음 도전 접근 기록과 구별."
+                ]
+              }
+            },
+            {
+              "id": "266510_reset_abandonment",
+              "trigger": "abandonment",
+              "unit_id": "quest",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_266510_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 소실 상태는 별도 확인 필요. 다른 사건의 손실을 복사하지 않음."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_266510_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 유지 상태는 별도 확인 필요. 일반적인 다음 도전 접근 기록과 구별."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [
+            {
+              "id": "266510_persistent_cards",
+              "kind": "content_access",
+              "from_unit_id": "quest",
+              "to_unit_id": "quest",
+              "state": {
+                "status": "partial",
+                "value": "반복 퀘스트에서 새 카드의 획득·해금.",
+                "evidence_refs": [
+                  "v09_266510_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              },
+              "condition": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_266510_D5"
+                ],
+                "limits": [
+                  "카드별 해금 및 사망 후 유지 조건 미확인."
+                ]
+              }
+            }
+          ],
+          "progression": [
+            {
+              "id": "266510_progression_cards",
+              "kind": "content_unlock",
+              "unit_id": "quest",
+              "targets": [
+                "card"
+              ],
+              "condition": {
+                "status": "partial",
+                "value": "반복 퀘스트를 통한 진행.",
+                "evidence_refs": [
+                  "v09_266510_D5"
+                ],
+                "limits": [
+                  "개별 퀘스트 조건·필수 회수는 미확인."
+                ]
+              },
+              "effect": {
+                "status": "partial",
+                "value": "새 카드 해금 접근.",
+                "evidence_refs": [
+                  "v09_266510_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "D6A": {
+          "description": "덱을 통해 모험의 만남이 구성되지만, 카드·만남을 언제 어느 정도 미리 볼 수 있는지는 미확인. 한편 **액션 전투 국면에서는 적의 공격 신호가 화면에 표시됨**(사용자 플레이 관찰). 전투 예고를 카드 모험의 정보 공개로 확대하지 않음.",
+          "status": "partial",
+          "scope": "카드 모험(범위 미확인) / 액션 전투(공격 예고)",
+          "note": "사용자 관찰로 전투 정보만 보강; 덱의 사전 공개 범위는 미확인 유지.",
+          "evidence_ref": "v09_266510_D6A"
+        },
+        "D6B": {
+          "description": "카드를 뽑으며 만남과 모험 전개를 알아감. 숨겨진 전투 규칙을 학습해야 하는 정도는 미확인.",
+          "status": "partial",
+          "scope": "퀘스트/카드 모험",
+          "note": "—",
+          "evidence_ref": "v09_266510_D6B"
+        }
+      }
+    },
+    {
+      "appid": 1868140,
+      "name": "DAVE THE DIVER",
+      "edition_scope": "기본 게임의 낮 잠수/밤 식당 루프. Roguelite는 Steam 사용자 태그; 게임 전체를 런 초기화 구조로 일반화하지 않음",
+      "dimensions": {
+        "D1": {
+          "description": "낮에는 직접 잠수해 작살·무기 등으로 어류를 포획하고, 밤에는 식당을 운영함. 두 국면의 조작을 하나로 합치지 않음.",
+          "status": "confirmed",
+          "scope": "낮 잠수 ↔ 밤 식당",
+          "note": "—",
+          "evidence_ref": "v09_1868140_D1"
+        },
+        "D2": {
+          "description": "낮 탐사·채집과 밤 식당 운영이 주기적으로 교대함. 잠수의 실시간 반응 요소는 있지만 메뉴·식당 운영의 시간 규칙은 현재 소개로 확정 불가.",
+          "status": "partial",
+          "scope": "낮/밤 루프",
+          "note": "—",
+          "evidence_ref": "v09_1868140_D2"
+        },
+        "D3": {
+          "description": "해저 탐험·어획으로 얻은 자원을 초밥집 운영에 쓰고, 수익으로 장비를 강화하는 이중 루프.",
+          "status": "confirmed",
+          "scope": "잠수 ↔ 식당/강화",
+          "note": "—",
+          "evidence_ref": "v09_1868140_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "채집 자원과 식당 수익으로 장비를 업그레이드·제작함. 런별 조합형 빌드의 일반 규칙은 미확인.",
+            "status": "partial",
+            "scope": "다이빙 사이 장비 강화",
+            "note": "장기 장비 성장과 런 중 획득 아이템 조합을 동일시하지 않음.",
+            "evidence_ref": "v09_1868140_D4"
+          },
+          "growth_operations": [
+            {
+              "id": "1868140_growth_craft",
+              "targets": [
+                "equipment"
+              ],
+              "action": "acquire",
+              "phases": [
+                "between_dives",
+                "campaign_management"
+              ],
+              "unit_id": "operation",
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "partial",
+                  "value": "잠수 사이 장비를 제작함.",
+                  "evidence_refs": [
+                    "v09_1868140_D4"
+                  ],
+                  "limits": [
+                    "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                  ]
+                }
+              ],
+              "status": "partial",
+              "value": "채집 자원과 식당 수익으로 장비를 제작·확보함.",
+              "evidence_refs": [
+                "v09_1868140_D4"
+              ],
+              "limits": [
+                "이미 가진 장비의 강화와 별개인 제작. 런 중 무작위 아이템 획득으로 일반화하지 않음."
+              ]
+            },
+            {
+              "id": "1868140_growth_upgrade",
+              "targets": [
+                "equipment"
+              ],
+              "action": "upgrade",
+              "phases": [
+                "between_dives",
+                "campaign_management"
+              ],
+              "unit_id": "operation",
+              "results": [
+                {
+                  "type": "stat_change",
+                  "status": "unknown",
+                  "value": null,
+                  "evidence_refs": [
+                    "v09_1868140_D4"
+                  ],
+                  "limits": [
+                    "강화 항목별 수치·효과와 대체 행동의 변화는 미수집."
+                  ]
+                }
+              ],
+              "status": "partial",
+              "value": "잠수 사이 장비를 강화함.",
+              "evidence_refs": [
+                "v09_1868140_D4"
+              ],
+              "limits": [
+                "장기 장비 발전이며 런별 조합형 빌드와 동일하지 않음."
+              ]
+            }
+          ],
+          "unresolved_actions": [
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_1868140_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            },
+            {
+              "action": "remove_refine",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_1868140_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            }
+          ],
+          "configuration_context": []
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "개별 잠수에서 산소가 소진되면 수집한 물고기·아이템을 잃는다고 명시. 장비 강화·식당 운영은 잠수 사이에 이어지지만 전체 캠페인 초기화는 확인되지 않음.",
+            "status": "partial",
+            "scope": "개별 잠수 ⊂ 장기 탐험/운영",
+            "note": "—",
+            "evidence_ref": "v09_1868140_D5"
+          },
+          "challenge_units": [
+            {
+              "id": "operation",
+              "kind": "ongoing_operation",
+              "parent_unit_id": null,
+              "status": "partial",
+              "value": "잠수와 식당·장비 운영이 이어지는 장기 진행.",
+              "evidence_refs": [
+                "v09_1868140_D5"
+              ],
+              "limits": [
+                "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+              ]
+            },
+            {
+              "id": "dive",
+              "kind": "dive",
+              "parent_unit_id": "operation",
+              "status": "partial",
+              "value": "장기 운영 안에서 수행하는 개별 잠수.",
+              "evidence_refs": [
+                "v09_1868140_D5"
+              ],
+              "limits": [
+                "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+              ]
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "1868140_reset_oxygen_depletion",
+              "trigger": "oxygen_depletion",
+              "unit_id": "dive",
+              "lost_state": {
+                "status": "partial",
+                "value": "해당 잠수에서 수집한 물고기·아이템을 잃는다고 원문에 기록됨.",
+                "evidence_refs": [
+                  "v09_1868140_D5"
+                ],
+                "limits": [
+                  "구출·회수 예외와 정확한 손실 목록은 미검증."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_1868140_D5"
+                ],
+                "limits": [
+                  "산소 소진 사건의 장비·자원별 보존 예외는 미확인."
+                ]
+              }
+            },
+            {
+              "id": "1868140_reset_failure",
+              "trigger": "failure",
+              "unit_id": "dive",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_1868140_D5"
+                ],
+                "limits": [
+                  "일반 실패 사건의 소실 상태는 별도 확인 필요. 다른 사건의 손실을 복사하지 않음."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_1868140_D5"
+                ],
+                "limits": [
+                  "일반 실패 사건의 유지 상태는 별도 확인 필요. 일반적인 다음 도전 접근 기록과 구별."
+                ]
+              }
+            },
+            {
+              "id": "1868140_reset_abandonment",
+              "trigger": "abandonment",
+              "unit_id": "dive",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_1868140_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 소실 상태는 별도 확인 필요. 다른 사건의 손실을 복사하지 않음."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_1868140_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 유지 상태는 별도 확인 필요. 일반적인 다음 도전 접근 기록과 구별."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [
+            {
+              "id": "1868140_persistent_operation",
+              "kind": "existing_power",
+              "from_unit_id": "dive",
+              "to_unit_id": "operation",
+              "state": {
+                "status": "partial",
+                "value": "잠수 사이 장비 강화·식당 운영이 이어짐.",
+                "evidence_refs": [
+                  "v09_1868140_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              },
+              "condition": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_1868140_D5"
+                ],
+                "limits": [
+                  "실패·포기별 모든 유지 예외는 미확인."
+                ]
+              }
+            }
+          ],
+          "progression": [
+            {
+              "id": "1868140_progression_equipment",
+              "kind": "power_development",
+              "unit_id": "operation",
+              "targets": [
+                "equipment"
+              ],
+              "condition": {
+                "status": "partial",
+                "value": "잠수 채집 자원·식당 수익을 사용함.",
+                "evidence_refs": [
+                  "v09_1868140_D3",
+                  "v09_1868140_D4"
+                ],
+                "limits": [
+                  "장비별 자원·스토리 접근 조건은 미수집."
+                ]
+              },
+              "effect": {
+                "status": "partial",
+                "value": "장기 운영에서 기존 장비를 강화함.",
+                "evidence_refs": [
+                  "v09_1868140_D4"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              }
+            }
+          ],
+          "unresolved": [
+            {
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_1868140_D5"
+              ],
+              "limits": [
+                "새 콘텐츠의 구체적 해금 조건과 전체 운영 초기화는 미확인. 장비 강화만으로 해금 구조를 확정하지 않음."
+              ]
+            }
+          ]
+        },
+        "D6A": {
+          "description": "잠수 중 화면 HUD에 **남은 산소(O₂), 수심, 소지 중량/상한**이 수치·게이지로 나타나며, 산소 소진을 피하기 위한 귀환 판단에 활용할 수 있음. 미발견 어종·적 행동의 사전 예고나 숨겨진 장소 정보의 공개 정도는 미확인.",
+          "status": "partial",
+          "scope": "잠수 HUD",
+          "note": "출처: [초보자용 화면 안내](https://www.gamekimagure.work/entry/dave-the-diver-prologue), [다이빙 시스템 설명](https://teemo.dev/game-design/dave-the-diver/systems/diving-controls-oxygen-weapons/). UI 자료는 외부 공략이므로 구체 버전별 배치까지 보증하지 않음.",
+          "evidence_ref": "v09_1868140_D6A"
+        },
+        "D6B": {
+          "description": "변화하는 해저와 미스터리 탐색은 명시됨. 어떤 규칙이 숨겨지고 시행착오가 요구되는지는 미확인.",
+          "status": "partial",
+          "scope": "탐험",
+          "note": "—",
+          "evidence_ref": "v09_1868140_D6B"
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "v09_250900_D1",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 250900 / D1",
+      "excerpt": "| **D1 조작·자동화** | 캐릭터를 직접 이동시키고 공격 방향·발사를 조작하는 슈터형 전투. 공격 자동화의 일반 규칙은 이번 자료에서 검토하지 않음. | 부분 확인 | 전투 | 상점 소개의 슈터 설명과 과거 개발용 입력의 방향 이동 문구를 근거로 한 축약. 구체적인 입력 방식은 플레이 검수 권장. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_250900_D2",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 250900 / D2",
+      "excerpt": "| **D2 핵심 국면의 시간 구조** | 핵심 전투는 실시간 반응형. 전투 외 선택의 시간 구조와 정지 중 명령 입력·예약 가능 여부는 현재 근거에서 미확인. 단순 메뉴 정지는 별도 특징으로 세지 않음. | 부분 확인 | 방 전투 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_250900_D3",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 250900 / D3",
+      "excerpt": "| **D3 핵심 활동·판단 대상** | 무작위 생성 던전을 탐험하며 적과 전투하고 비밀을 발견하는 반복 도전. | 확인 | 런 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_250900_D4",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 250900 / D4",
+      "excerpt": "| **D4 빌드 구성·능력 변화** | 런 중 획득한 아이템이 캐릭터의 능력과 공격 방식을 바꿈. 일반적인 중첩·합성·순서 의존 규칙은 미확인. | 부분 확인 | 런 중 아이템 획득 | 일부 아이템의 상호작용 사례는 과거 별도 검수에 있었으나 전체 규칙으로 확대하지 않음. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_250900_D5",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 250900 / D5",
+      "excerpt": "| **D5 도전 초기화·지속** | 개별 도전(런)에서 진행하고 재시도함. 특정 처치·달성에 따른 이후 런의 경로/콘텐츠 해금 사례가 있음. 모든 아이템·자원 초기화 목록은 미확인. | 부분 확인 | 런 ↔ 세이브 해금 | 이후 런의 해금은 이전 Rebirth 역할별 추출·원문 대조의 제한된 범위에만 근거함; DLC 조건 재검수 필요. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_250900_D6A",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 250900 / D6A",
+      "excerpt": "| **D6A 기본 제공 정보** | 기본 HUD에서 체력·자원(동전·폭탄·열쇠), 발견된 방 중심의 지도 등을 확인할 수 있음. 아이템 효과의 사전 설명은 **판본·설정에 따라 달라짐**: Repentance+에서는 아이템 접근 시 설명 팝업 기능이 추가됨. 이는 Rebirth 기본판 전반의 공통 기능이 아님. 적 행동 예고·미발견 경로의 정보 공개 범위는 미확인. | 부분 확인 | 일반 HUD / 아이템 접근(Repentance+ 별도) | 출처: [Isaac wiki.gg HUD](https://bindingofisaacrebirth.wiki.gg/wiki/Item_Slot). Repentance+ 기능을 기본판으로 일반화하지 말 것. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_250900_D6B",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 250900 / D6B",
+      "excerpt": "| **D6B 정보 발견** | 비밀 요소를 탐험 중 발견하는 활동은 공식 소개에 명시됨. 아이템 조합 규칙을 시행착오로 학습해야 하는 정도는 미확인. | 부분 확인 | 탐험/아이템 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_1942280_D1",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 1942280 / D1",
+      "excerpt": "| **D1 조작·자동화** | 캐릭터 이동은 직접 수행하며 무기는 기본 자동 발사. 수동 조준 옵션이 있음. | 확인 | 웨이브 전투 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_1942280_D2",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 1942280 / D2",
+      "excerpt": "| **D2 핵심 국면의 시간 구조** | 20~90초 동안 지속되는 실시간 적 웨이브와 웨이브 사이 상점 선택이 구별됨. 상점의 제한시간은 미확인. | 확인 | 웨이브 전투 ↔ 웨이브 사이 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_1942280_D3",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 1942280 / D3",
+      "excerpt": "| **D3 핵심 활동·판단 대상** | 웨이브에서 적을 피하고 생존하며 재료를 모아 다음 웨이브를 준비. | 확인 | 웨이브 진행 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_1942280_D4",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 1942280 / D4",
+      "excerpt": "| **D4 빌드 구성·능력 변화** | 동시에 최대 6개 무기를 사용하고, 웨이브 사이 상점에서 무기·아이템을 선택해 구성을 바꿈. 효과 중첩 세부는 미확인. | 확인 | 런 중 준비/웨이브 사이 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_1942280_D5",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 1942280 / D5",
+      "excerpt": "| **D5 도전 초기화·지속** | 여러 웨이브로 구성되는 개별 런에서 무기·자원·성장치를 모아 사용함. **런 사이에 캐릭터, 무기, 아이템, 난이도 단계가 해금**될 수 있으나, 이전 런에서 올린 수치가 다음 런의 영구 능력치로 직접 누적되는 방식은 아님. 정확한 사망·예외 모드 처리까지 일반화하지 않음. | 부분 확인 | 웨이브 ⊂ 런 / 콘텐츠 해금 | 출처: [Brotato 진행 구조](https://teemo.dev/game-design/brotato/systems/shop-economy-and-run-structure-reference/), [캐릭터 해금](https://brotato.wiki.spellsandguns.com/Characters). |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_1942280_D6A",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 1942280 / D6A",
+      "excerpt": "| **D6A 기본 제공 정보** | 웨이브 사이 상점에서 최대 4개의 무기·아이템 **후보와 구매 가격**이 제시되고, 재추첨과 후보 잠금이 가능함. 즉 **구매 전에 선택지 일부와 그 비용**을 알 수 있음. 개별 아이템 효과의 UI 표시 방식과 전투 중 적 공격 예고 범위는 이번 자료로 확정하지 않음. | 부분 확인 | 웨이브 사이 상점 | 출처: [Brotato Wiki Shop](https://brotato.wiki.spellsandguns.com/Shop). 상점의 공개 정보를 전투 정보 공개와 동일시하지 않음. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_1942280_D6B",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 1942280 / D6B",
+      "excerpt": "| **D6B 정보 발견** | 플레이어가 반드시 숨겨진 규칙을 실험해 알아내야 하는지에 관한 근거 부족. | 미확인 | 게임 전반 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_881100_D1",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 881100 / D1",
+      "excerpt": "| **D1 조작·자동화** | 마법을 사용하여 직접 전투·탐험하고 지형에 개입하는 액션형 조작. 이동·발사 채널의 세부 입력은 미확인. | 부분 확인 | 동굴 탐험/전투 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_881100_D2",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 881100 / D2",
+      "excerpt": "| **D2 핵심 국면의 시간 구조** | 전투·환경 조작이 실시간으로 진행되는 액션 구조. 정지 중 행동 명령 입력·예약 가능 여부는 현재 근거에서 미확인. 단순 메뉴 정지는 별도 특징으로 세지 않음. | 부분 확인 | 탐험/전투 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_881100_D3",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 881100 / D3",
+      "excerpt": "| **D3 핵심 활동·판단 대상** | 절차 생성 동굴을 탐험하며 환경을 변형·활용해 생존. **생물군계에 따라 적·지형·물질 위험·자원 기회가 달라져** 진행 중 대응 방식을 바꿔야 한다. 예: Snowy Depths의 개방 지형·원거리 적·프로판 위험, Hiisi Base의 좁은 금속 복도·폭발/전기 위험. | 확인 | 런 / 지역별 탐험·전투 | [Biomes](https://noita.wiki.gg/wiki/Biomes), [Snowy Depths](https://noita.wiki.gg/wiki/Snowy_Depths), [Hiisi Base](https://noita.wiki.gg/wiki/Hiisi_Base). 모든 판에 동일한 위험이 등장한다고 단정하지 않음. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_881100_D4",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 881100 / D4",
+      "excerpt": "| **D4 빌드 구성·능력 변화** | 주문을 조합해 지팡이의 발동 효과를 구성하며, **보통 생물군계 사이의 Holy Mountain에서 지팡이·주문을 재편집**할 수 있다. 특정 능력·장소 등에서는 다른 곳에서도 편집 가능함. 일반적인 모든 슬롯·발동 순서·조합 예외는 미확인. | 부분 확인 | 런 중 / 구간 사이 주문 편집 | [Wands](https://noita.wiki.gg/wiki/Wands), [Holy Mountain](https://noita.wiki.gg/wiki/Holy_Mountain). 지역별 대비는 가능하지만 항상 전용 구매/정비 단계가 강제되는 건 아님. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_881100_D5",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 881100 / D5",
+      "excerpt": "| **D5 도전 초기화·지속** | 매 시도마다 생성되는 세계를 탐험하고 사망은 영구적인 실패로 취급. 다음 시도에 플레이어의 학습 경험은 남지만 게임 내 영구 강화의 존재·범위는 미확인. | 확인 | 런 ↔ 다음 런 | 플레이어 지식의 지속과 게임 내 저장된 성장 상태를 반드시 구분. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_881100_D6A",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 881100 / D6A",
+      "excerpt": "| **D6A 기본 제공 정보** | 환경·물질·적 행동의 결과는 탐험 중 관찰 가능. **다음 생물군계에 등장할 위험과 모든 물질 반응이 진입 전에 어느 정도 안내되는지**는 미확인. | 부분 확인 | 탐험/환경·지역 진입 | 지역 위험의 존재를 사전 정보의 공개와 동일시하지 않음. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_881100_D6B",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 881100 / D6B",
+      "excerpt": "| **D6B 정보 발견** | 생물군계마다 다른 적·지형·물질의 **상호작용과 위험 대응법**을 탐색·관찰하며 학습할 수 있다. 예: Fungal Caverns의 물·금속·전기/화재 위험, Hiisi Base의 폭발·감전 환경. 해당 규칙이 인게임에서 모두 숨겨져 있어 반드시 시행착오로만 알아야 하는지는 미확인. | 부분 확인 | 지역별 탐험·환경 | [Fungal Caverns](https://noita.wiki.gg/wiki/Fungal_Caverns), [Hiisi Base](https://noita.wiki.gg/wiki/Hiisi_Base). D3의 실제 대응과 D6B의 규칙 학습을 구분. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_247080_D1",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 247080 / D1",
+      "excerpt": "| **D1 조작·자동화** | 박자에 맞춰 캐릭터 이동과 전투 행동을 직접 입력함. 캐릭터별 플레이 방식 차이는 별도 조건. | 확인 | 던전 탐험/전투 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_247080_D2",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 247080 / D2",
+      "excerpt": "| **D2 핵심 국면의 시간 구조** | 음악의 박자에 행동이 동기화됨. 단순한 자유 실시간 조작이나 일반 턴제와 동일하게 합치지 않음. | 확인 | 던전 탐험/전투 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_247080_D3",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 247080 / D3",
+      "excerpt": "| **D3 핵심 활동·판단 대상** | 변화하는 던전을 탐험하며 박자에 맞춰 적과 전투. | 확인 | 런 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_247080_D4",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 247080 / D4",
+      "excerpt": "| **D4 빌드 구성·능력 변화** | 서로 다른 특성의 플레이어블 캐릭터가 있음. 런 중 장비·아이템 구성이나 상호작용의 일반 규칙은 현재 근거로 미확인. | 부분 확인 | 캐릭터 선택/런 | 캐릭터 선택을 런 중 빌드와 동일한 사실로 취급하지 않음. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_247080_D5",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 247080 / D5",
+      "excerpt": "| **D5 도전 초기화·지속** | 던전의 런 중 얻은 **금화·장비는 사망 후 같은 상태로 지속되지 않음**. 로비의 다이아몬드 구매는 아이템 해금과 영구 강화가 될 수 있으나, **Single Zone·All Zones 등 모드에 따라 적용 범위가 다름**. 모든 모드가 동일한 영구 능력치 상승을 제공한다고 기록하지 않음. | 부분 확인 | 런 / 로비 / 모드별 진행 | 출처: [NecroDancer Shop](https://crypt-of-the-necrodancer.fandom.com/wiki/Shop), [게임 모드별 진행](https://gemelog.jp/en/games/crypt-of-the-necrodancer/beginners/). |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_247080_D6A",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 247080 / D6A",
+      "excerpt": "| **D6A 기본 제공 정보** | 음악의 박자가 행동 타이밍을 제공하며, 적이 다음 박자에 공격할 전조가 **적 모션**으로 나타남(사용자 플레이 관찰). 이것은 명시적인 공격 목록 표시와 구분함. 모든 적 패턴·아이템 효과의 공개 범위는 미확인. | 부분 확인 | 던전 전투/다음 박자 | 사용자 관찰 반영. 모션 해석을 반복 학습해야 하는지는 D6B에서 별도 확인. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_247080_D6B",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 247080 / D6B",
+      "excerpt": "| **D6B 정보 발견** | 적마다 이동·공격이 발생하는 박자와 접근·모션 패턴이 달라, 플레이어가 **관찰과 반복 경험으로 적별 패턴을 익혀야 하는 구조**가 확인됨. 다만 이것이 게임 내 도움말에 전혀 설명되지 않는다는 뜻은 아니며, 모든 적별 숨겨진 규칙 목록을 확인한 것은 아님. | 부분 확인 | 박자 기반 던전 전투 | 출처: [NecroDancer 적 패턴 가이드](https://gemelog.jp/en/games/crypt-of-the-necrodancer/enemies/), [게임 설명](https://www.owiki.org/wiki/Crypt_of_the_NecroDancer). D6A의 모션 예고와 D6B의 패턴 학습을 구별. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_2379780_D1",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 2379780 / D1",
+      "excerpt": "| **D1 조작·자동화** | 손패에서 카드·버리기·조커 등의 선택을 직접 수행하고, 시스템이 제출한 포커 족보의 점수를 처리하는 카드 선택 중심 상호작용. | 확인 | 핸드 플레이/구성 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_2379780_D2",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 2379780 / D2",
+      "excerpt": "| **D2 핵심 국면의 시간 구조** | 핸드·버리기·구매 같은 단계별 선택 중심. 실시간 반응 압박이나 개별 선택 제한시간 유무는 미확인. | 부분 확인 | 점수 도전/구성 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_2379780_D3",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 2379780 / D3",
+      "excerpt": "| **D3 핵심 활동·판단 대상** | 포커 족보를 활용해 블라인드의 요구 점수를 충족하는 점수 최적화. | 확인 | 블라인드/런 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_2379780_D4",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 2379780 / D4",
+      "excerpt": "| **D4 빌드 구성·능력 변화** | 조커·덱·타로·행성 카드·바우처 등을 조합해 점수 계산과 플레이 전략을 변화시킴. 바우처의 영구 효과 표현은 현재 런 범위에 한정. | 확인 | 런 내 구성 | 카드 간 발동 순서 등의 정확한 규칙은 별도 확인 필요. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_2379780_D5",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 2379780 / D5",
+      "excerpt": "| **D5 도전 초기화·지속** | 블라인드와 앤티를 거치는 런 단위의 도전. 진행에 따라 새로운 카드·덱 등의 콘텐츠 발견/해금이 언급되지만 런 간 영구 능력치 강화로 일반화하지 않음. | 부분 확인 | 런 ↔ 콘텐츠 발견 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_2379780_D6A",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 2379780 / D6A",
+      "excerpt": "| **D6A 기본 제공 정보** | 블라인드의 요구 점수와 카드·조커가 판단 대상이며, 플레이어가 **덱에 남은 카드 구성**을 열람해 다음 선택에 참고할 수 있음(사용자 플레이 관찰). 남은 카드의 미래 드로우 순서·개별 점수 공식의 표시 범위는 별도로 확인하지 않음. | 부분 확인 | 핸드 선택/덱 확인/블라인드 | 남은 카드 구성의 열람은 사용자 관찰. 특정 카드가 언제 나올지 보장된다는 뜻은 아님. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_2379780_D6B",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 2379780 / D6B",
+      "excerpt": "| **D6B 정보 발견** | 진행하며 숨겨진 보너스 족보·덱을 발견한다고 공식 소개에 명시됨. 카드 시너지의 학습 방식 전체는 미확인. | 부분 확인 | 런 간 콘텐츠 발견/런 중 조합 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_646570_D1",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 646570 / D1",
+      "excerpt": "| **D1 조작·자동화** | 캐릭터를 실시간으로 조종하기보다 카드·경로·유물 선택을 통해 행동과 전략을 결정함. | 확인 | 전투/경로 선택 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_646570_D2",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 646570 / D2",
+      "excerpt": "| **D2 핵심 국면의 시간 구조** | 카드 기반 턴제 전투와 경로 선택. 턴 타이머나 별도 실시간 모드의 적용 여부는 본 초안에서 미확인. | 부분 확인 | 전투/맵 | 턴제는 Steam 상점의 장르·태그와 일반적인 게임 설명을 함께 참고. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_646570_D3",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 646570 / D3",
+      "excerpt": "| **D3 핵심 활동·판단 대상** | 탑을 오르며 전투하고 경로를 결정함. 일부 적에게는 피해 누적·체력 임계값 같은 조건을 만족시켜 **현재 예정된 행동 자체를 중단·전환**시키는 전술적 개입이 가능함. | 부분 확인 | 런 / 일부 적과의 턴 전투 | 전투 전반의 보편 규칙으로 일반화하지 않음. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_646570_D4",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 646570 / D4",
+      "excerpt": "| **D4 빌드 구성·능력 변화** | 매 런 카드 덱을 만들고 유물을 획득하며 카드-유물 효과를 조합함. 구체적인 중첩/교체 규칙은 미확인. | 확인 | 런 내 덱 구성 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_646570_D5",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 646570 / D5",
+      "excerpt": "| **D5 도전 초기화·지속** | 런마다 덱·유물·경로를 새로 구성한다. 런 사이에는 **플레이어 캐릭터, 카드·유물의 출현 풀, Ascension 난이도 단계** 등의 해금이 유지될 수 있으나, 지난 런의 능력치·덱이 그대로 영구 누적되는 구조와 구별해야 함. | 부분 확인 | 런 ↔ 콘텐츠·난이도 해금 | 출처: [Slay the Spire 원작 Ascension](https://slaythespire.wiki.gg/wiki/Ascension), [캐릭터·카드·유물 해금](https://slaythespire.info/en/how-to-unlock-characters-cards-and-relics-spoiler-warning/). |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_646570_D6A",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 646570 / D6A",
+      "excerpt": "| **D6A 기본 제공 정보** | 경로·카드·유물 선택 정보를 활용하며, 전투 중 **적의 현재 행동 의도**가 표시됨(사용자 플레이 관찰). 다만 **일부 적의 의도는 특정 조건을 충족하면 턴 중 바뀔 수 있어**, 표시를 무조건 확정된 결과로 취급하면 안 됨. **덱에 남은 카드 구성**도 열람 가능. 향후 드로우 순서의 공개는 별도 미확인. | 부분 확인 | 턴 전투/드로우 더미 열람/경로 | 사용자 관찰과 외부 대조 사례를 구분. 현재 의도 표시, 조건에 따른 변화, 남은 덱 구성은 서로 다른 정보임. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_646570_D6B",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 646570 / D6B",
+      "excerpt": "| **D6B 정보 발견** | 일부 적은 **피해 누적·체력 임계값 등 특정 조건**을 만족하면 현재 예고된 행동을 바꾼다. 플레이어는 조건과 변화를 관찰하며 행동을 유도·회피하는 방법을 학습할 수 있음(사용자 플레이 관찰, 일부 적 사례 외부 대조). 카드·유물 상호작용의 학습 방식 전체는 별도 미확인. | 부분 확인 | 일부 적과의 턴 전투/빌드 | 적 행동 예고가 있다는 사실과 그것이 바뀌는 조건을 알아내는 것은 별개. 일부 조건은 인게임 상태 정보로 보일 수 있으므로 전부 비공개라고 단정하지 않음. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_590380_D1",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 590380 / D1",
+      "excerpt": "| **D1 조작·자동화** | 격자 전장에서 메카의 이동과 전투 행동을 턴 단위로 명령함. | 확인 | 전술 전투 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_590380_D2",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 590380 / D2",
+      "excerpt": "| **D2 핵심 국면의 시간 구조** | 턴제 전투이며 적의 공격이 실행 전에 예고됨. 제한시간/실시간 반응이 필수인지는 현재 자료에서 확인하지 않음. | 확인 | 전술 전투 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_590380_D3",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 590380 / D3",
+      "excerpt": "| **D3 핵심 활동·판단 대상** | 민간 건물을 방어하며 예고된 공격을 위치 이동·방향 변화·차단·무력화로 조정하는 턴제 전술. **섬에 따라 다른 지형·환경 효과·임무 목표**(예: 사막의 연기·균열, 빙하의 동결, 공업 섬의 A.C.I.D.)를 고려해 섬·임무와 전장 내 대응을 선택한다. 보통 적이 선언한 공격 기술을 새로 선택하게 만드는 방식과 구별한다. | 확인 | 섬·임무 선택 / 턴 전투 | [Islands](https://intothebreach.fandom.com/wiki/Islands), [Pinnacle Robotics](https://intothebreach.fandom.com/wiki/Pinnacle_Robotics), [섬별 지형](https://gamefaqs.gamespot.com/pc/205477-into-the-breach/faqs/76363/islands). 환경은 특정 섬·임무에 한정. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_590380_D4",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 590380 / D4",
+      "excerpt": "| **D4 빌드 구성·능력 변화** | 메카에 장비할 무기와 파일럿을 확보해 전술적 수단을 변경함. 슬롯/동시 장착·효과 중첩 일반 규칙은 미확인. | 부분 확인 | 런 중 장비/파일럿 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_590380_D5",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 590380 / D5",
+      "excerpt": "| **D5 도전 초기화·지속** | 패배하면 해당 런의 전투·섬 진행은 초기화되며 새 런을 시작함. 다음 도전에서 **해금된 분대 등을 이용**할 수 있고, 규칙에 따라 **생존 파일럿 한 명을 경험치·기술과 함께 계승**할 수 있음. 이 계승은 선택·생존 조건이 붙는 예외이며 전원 또는 장비 전체의 영구 보존은 아님. | 부분 확인 | 도전(런) / 분대 해금 / 조건부 파일럿 계승 | 출처: [Into the Breach 파일럿 계승 가이드](https://gemelog.jp/en/games/into-the-breach/pilots/), [런 간 분대 해금 자료](https://github.com/hintforge/into-the-breach/blob/main/mechanics.md). 서사적 ‘다른 시간선’ 설명을 별개 리셋 단위로 세지 않음. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_590380_D6A",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 590380 / D6A",
+      "excerpt": "| **D6A 기본 제공 정보** | 전투 중 적의 선언된 공격 위치·방향이 행동 전에 예고된다. **섬·임무를 고르는 국면과 실제 전투 국면**을 나누어 기록하며, 지역마다 기믹이 있다는 사실만으로 다음 임무의 모든 환경 이벤트가 선택 전에 공개된다고 단정하지 않는다. | 확인 | 임무 선택(공개 범위 미확인) / 전술 전투(공격 예고) | 공개된 현재 공격 의도와 개입 후 실제 결과를 구분. 섬별 기믹의 사전 안내 범위는 추가 확인 필요. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_590380_D6B",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 590380 / D6B",
+      "excerpt": "| **D6B 정보 발견** | 선언된 공격에 대한 밀치기·차단·공격 불능 등의 결과 변화와, **섬별 지형·환경 기믹이 전술에 미치는 작동 관계**를 이해·학습할 수 있다. 환경 규칙 전체가 반드시 숨겨져 있거나 시행착오로만 발견되는지는 미확인. | 부분 확인 | 전투 / 섬별 환경 조건 | [Islands](https://intothebreach.fandom.com/wiki/Islands), [Pinnacle Robotics](https://intothebreach.fandom.com/wiki/Pinnacle_Robotics). 규칙을 이용해 실제 문제를 푸는 행위는 D3에 기록. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_262060_D1",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 262060 / D1",
+      "excerpt": "| **D1 조작·자동화** | 여러 영웅을 모집·훈련·편성하고 전투에서는 영웅의 행동을 턴 단위로 지시함. | 확인 | 마을 준비/원정 전투 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_262060_D2",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 262060 / D2",
+      "excerpt": "| **D2 핵심 국면의 시간 구조** | 전투는 턴제, 마을에서 모집·훈련·회복을 관리하는 별도 준비 국면이 있음. 준비 국면의 시간 압박 여부는 미확인. | 확인 | 전투 ↔ 마을 관리 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_262060_D3",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 262060 / D3",
+      "excerpt": "| **D3 핵심 활동·판단 대상** | 파티 전투·스트레스·회복·영지 관리를 수행한다. **원정 전에 방문 지역의 적·상태 이상·Curio 위험에 대비해 보급품을 구입하고 파티를 준비**하며, 원정 중 이를 활용한다. 전투에서는 적을 이동시켜 위치별 기술을 제한·유도할 수 있고, 일부 적은 특정 위치에서 행동이 하나로 정해질 수 있다. | 확인 | 원정 지역 선택·보급 구매 / 원정 전투 / 영지 | [Provisions](https://darkestdungeon.wiki.gg/wiki/Provisions), [Locations](https://darkestdungeon.wiki.gg/wiki/Locations_%28Darkest_Dungeon%29). 몬스터·보급품 목록과 구매 수량은 나열하지 않음. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_262060_D4",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 262060 / D4",
+      "excerpt": "| **D4 빌드 구성·능력 변화** | 영웅을 모집하고 직업·훈련 상태가 다른 파티를 구성함. 장신구 슬롯·시너지의 전체 규칙은 미확인. | 부분 확인 | 원정 전 파티 준비 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_262060_D5",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 262060 / D5",
+      "excerpt": "| **D5 도전 초기화·지속** | 원정과 장기 영지/영웅 운영이 구분되며 캐릭터 영구 사망이 존재. 원정 실패가 전체 캠페인 리셋이라는 뜻은 아님. | 확인 | 원정 ⊂ 캠페인 | 정확한 자원 손실 및 건물 성장 규칙은 추가 확인 대상. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_262060_D6A",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 262060 / D6A",
+      "excerpt": "| **D6A 기본 제공 정보** | 원정에서는 **출발할 지역을 선택하고 보급품 구매 화면에서 품목을 확인**할 수 있으며, 전투 중 적의 현재 위치·상태를 관찰할 수 있다. 지역별 모든 몬스터·Curio와 필요한 보급품의 관계가 출발 전에 직접 안내되는 범위, 적의 다음 행동을 명시적으로 예고하는 범위는 미확인. | 부분 확인 | 원정 선택·보급 / 전투 | [Provisions](https://darkestdungeon.wiki.gg/wiki/Provisions). 지역별 유용한 보급품에 관한 위키 지식을 인게임 자동 안내로 착각하지 않음. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_262060_D6B",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 262060 / D6B",
+      "excerpt": "| **D6B 정보 발견** | 적의 위치별 기술·행동 제약을 학습하고 행동을 유도할 수 있다. 또한 **지역별 몬스터·상태 이상·Curio와 보급품 사용 결과의 관계**를 원정 경험으로 학습해 다음 출발 전 구매 판단에 활용할 수 있다. 해당 지식이 모든 상황에서 인게임 비공개인지는 미확인. | 부분 확인 | 적 대열·전투 / 지역별 원정 준비 | 지역별 보급·Curio는 사용자 관찰과 [Curios](https://darkestdungeon.wiki.gg/wiki/Curios), [Provisions](https://darkestdungeon.wiki.gg/wiki/Provisions) 대조. 개별 Curio·적·위치·효과 전수 기록은 제외. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_266510_D1",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 266510 / D1",
+      "excerpt": "| **D1 조작·자동화** | 덱을 직접 구성하고 카드로 진행하는 탐험 단계와, 액션 RPG 방식으로 직접 싸우는 전투 단계를 모두 가짐. | 확인 | 덱 구성 ↔ 전투 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_266510_D2",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 266510 / D2",
+      "excerpt": "| **D2 핵심 국면의 시간 구조** | 카드·덱을 구성하고 모험 경로를 받아들이는 선택 국면과 액션 전투 국면이 구분됨. 카드 국면의 시간 제한과 세부 시간 규칙은 미확인. | 부분 확인 | 준비/카드 모험 ↔ 액션 전투 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_266510_D3",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 266510 / D3",
+      "excerpt": "| **D3 핵심 활동·판단 대상** | 자신이 만든 덱으로 생성된 던전·만남을 통과하며 퀘스트를 수행하고 전투함. | 확인 | 퀘스트/던전 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_266510_D4",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 266510 / D4",
+      "excerpt": "| **D4 빌드 구성·능력 변화** | 도전 전 덱의 카드 구성을 변경하고, 덱에 의해 던전 층이 구성됨. 모험 중 무기·장비·아이템도 영향을 줌. | 확인 | 런 전 덱 구성 ↔ 런 중 장비 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_266510_D5",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 266510 / D5",
+      "excerpt": "| **D5 도전 초기화·지속** | 반복 퀘스트에서 새 카드를 얻고 해금하는 진행이 명시됨. 사망 시 덱·장비·퀘스트 상태의 정확한 초기화 범위는 미확인. | 부분 확인 | 퀘스트 ↔ 덱 해금 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_266510_D6A",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 266510 / D6A",
+      "excerpt": "| **D6A 기본 제공 정보** | 덱을 통해 모험의 만남이 구성되지만, 카드·만남을 언제 어느 정도 미리 볼 수 있는지는 미확인. 한편 **액션 전투 국면에서는 적의 공격 신호가 화면에 표시됨**(사용자 플레이 관찰). 전투 예고를 카드 모험의 정보 공개로 확대하지 않음. | 부분 확인 | 카드 모험(범위 미확인) / 액션 전투(공격 예고) | 사용자 관찰로 전투 정보만 보강; 덱의 사전 공개 범위는 미확인 유지. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_266510_D6B",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 266510 / D6B",
+      "excerpt": "| **D6B 정보 발견** | 카드를 뽑으며 만남과 모험 전개를 알아감. 숨겨진 전투 규칙을 학습해야 하는 정도는 미확인. | 부분 확인 | 퀘스트/카드 모험 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_1868140_D1",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 1868140 / D1",
+      "excerpt": "| **D1 조작·자동화** | 낮에는 직접 잠수해 작살·무기 등으로 어류를 포획하고, 밤에는 식당을 운영함. 두 국면의 조작을 하나로 합치지 않음. | 확인 | 낮 잠수 ↔ 밤 식당 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_1868140_D2",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 1868140 / D2",
+      "excerpt": "| **D2 핵심 국면의 시간 구조** | 낮 탐사·채집과 밤 식당 운영이 주기적으로 교대함. 잠수의 실시간 반응 요소는 있지만 메뉴·식당 운영의 시간 규칙은 현재 소개로 확정 불가. | 부분 확인 | 낮/밤 루프 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_1868140_D3",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 1868140 / D3",
+      "excerpt": "| **D3 핵심 활동·판단 대상** | 해저 탐험·어획으로 얻은 자원을 초밥집 운영에 쓰고, 수익으로 장비를 강화하는 이중 루프. | 확인 | 잠수 ↔ 식당/강화 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_1868140_D4",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 1868140 / D4",
+      "excerpt": "| **D4 빌드 구성·능력 변화** | 채집 자원과 식당 수익으로 장비를 업그레이드·제작함. 런별 조합형 빌드의 일반 규칙은 미확인. | 부분 확인 | 다이빙 사이 장비 강화 | 장기 장비 성장과 런 중 획득 아이템 조합을 동일시하지 않음. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_1868140_D5",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 1868140 / D5",
+      "excerpt": "| **D5 도전 초기화·지속** | 개별 잠수에서 산소가 소진되면 수집한 물고기·아이템을 잃는다고 명시. 장비 강화·식당 운영은 잠수 사이에 이어지지만 전체 캠페인 초기화는 확인되지 않음. | 부분 확인 | 개별 잠수 ⊂ 장기 탐험/운영 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_1868140_D6A",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 1868140 / D6A",
+      "excerpt": "| **D6A 기본 제공 정보** | 잠수 중 화면 HUD에 **남은 산소(O₂), 수심, 소지 중량/상한**이 수치·게이지로 나타나며, 산소 소진을 피하기 위한 귀환 판단에 활용할 수 있음. 미발견 어종·적 행동의 사전 예고나 숨겨진 장소 정보의 공개 정도는 미확인. | 부분 확인 | 잠수 HUD | 출처: [초보자용 화면 안내](https://www.gamekimagure.work/entry/dave-the-diver-prologue), [다이빙 시스템 설명](https://teemo.dev/game-design/dave-the-diver/systems/diving-controls-oxygen-weapons/). UI 자료는 외부 공략이므로 구체 버전별 배치까지 보증하지 않음. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_1868140_D6B",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 1868140 / D6B",
+      "excerpt": "| **D6B 정보 발견** | 변화하는 해저와 미스터리 탐색은 명시됨. 어떤 규칙이 숨겨지고 시행착오가 요구되는지는 미확인. | 부분 확인 | 탐험 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "sts1_merchant",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Slay the Spire 1 / Card Removal Service",
+      "excerpt": "상점에서 카드를 제거하는 서비스를 구매할 수 있음.",
+      "url": "https://slaythespire.wiki.gg/wiki/The_Merchant",
+      "accessed_on": "2026-11-12",
+      "verification": "web_search_page_content",
+      "limits": [
+        "문서의 해당 규칙만 대조. 사용자 판본·세이브·실제 플레이는 미검증."
+      ]
+    },
+    {
+      "id": "sts1_map_locations",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Slay the Spire 1 / Rest Sites",
+      "excerpt": "휴식 지점의 Smith는 카드 강화 선택지이며, 같은 지점에서 휴식 등 다른 선택과 구별됨.",
+      "url": "https://slaythespire.wiki.gg/wiki/Map_Locations",
+      "accessed_on": "2026-11-12",
+      "verification": "web_search_page_content",
+      "limits": [
+        "문서의 해당 규칙만 대조. 사용자 판본·세이브·실제 플레이는 미검증."
+      ]
+    },
+    {
+      "id": "sts1_progression",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Slay the Spire 1 / Characters, Unlock rules, character unlock levels, Ascension",
+      "excerpt": "캐릭터별 누적 점수에 따른 카드·유물 풀 해금, 캐릭터 접근 조건, 승리에 따른 Ascension 단계 접근이 서로 구분됨.",
+      "url": "https://slayspiredb.com/sts1/progression",
+      "accessed_on": "2026-11-12",
+      "verification": "web_search_page_content",
+      "limits": [
+        "문서의 해당 규칙만 대조. 사용자 판본·세이브·실제 플레이는 미검증.",
+        "제3자 자료. 정확한 필수 반복 횟수와 사용자에게 남은 해금 내용은 기록하지 않음."
+      ]
+    },
+    {
+      "id": "dd1_guild",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Darkest Dungeon 1 / Details and Guild Upgrades",
+      "excerpt": "Guild에서 영웅 기술을 배우고 강화하며, 시설 단계와 영웅 Resolve Level이 높은 기술 등급 접근을 제한함.",
+      "url": "https://darkestdungeon.wiki.gg/wiki/Guild",
+      "accessed_on": "2026-11-12",
+      "verification": "web_search_page_content",
+      "limits": [
+        "문서의 해당 규칙만 대조. 사용자 판본·세이브·실제 플레이는 미검증."
+      ]
+    },
+    {
+      "id": "dd1_blacksmith",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Darkest Dungeon 1 / Blacksmith Details and Upgrades",
+      "excerpt": "Blacksmith에서 무기·방어구 등급을 강화하며 시설 단계와 Resolve Level 조건이 있음.",
+      "url": "https://darkestdungeon.wiki.gg/wiki/Armory",
+      "accessed_on": "2026-11-12",
+      "verification": "web_search_page_content",
+      "limits": [
+        "문서의 해당 규칙만 대조. 사용자 판본·세이브·실제 플레이는 미검증."
+      ]
+    },
+    {
+      "id": "dd1_linear_gear",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Darkest Dungeon 1 / hero equipment",
+      "excerpt": "영웅의 기존 무기·방어구를 선형 강화하는 구조이며 서로 다른 무기를 임의로 교체하는 설명과 구별됨.",
+      "url": "https://darkestdungeon.wiki.gg/wiki/Getting_Started",
+      "accessed_on": "2026-11-12",
+      "verification": "web_search_page_content",
+      "limits": [
+        "문서의 해당 규칙만 대조. 사용자 판본·세이브·실제 플레이는 미검증."
+      ]
+    },
+    {
+      "id": "isaac_epic_fetus",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Rebirth / Effects and Unlock method",
+      "excerpt": "Epic Fetus는 일반 눈물 공격을 조준점 기반 미사일 공격으로 바꾸며 The Family Man 도전 완료로 해금됨.",
+      "url": "https://bindingofisaacrebirth.wiki.gg/wiki/Epic_Fetus",
+      "accessed_on": "2026-11-12",
+      "verification": "web_search_page_content",
+      "limits": [
+        "문서의 해당 규칙만 대조. 사용자 판본·세이브·실제 플레이는 미검증.",
+        "DLC별 상호작용·출현 풀·승리 보장·발생 빈도는 일반화하지 않음."
+      ]
+    },
+    {
+      "id": "noita_spell_acquisition",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Spells / acquisition",
+      "excerpt": "주문은 지팡이·상자·상점·특정 장소 등에서 획득할 수 있음.",
+      "url": "https://noita.wiki.gg/wiki/Magic",
+      "accessed_on": "2026-11-12",
+      "verification": "web_search_page_content",
+      "limits": [
+        "문서의 해당 규칙만 대조. 사용자 판본·세이브·실제 플레이는 미검증."
+      ]
+    },
+    {
+      "id": "noita_wand_editing",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Wands / Wand editing",
+      "excerpt": "지팡이에 사용하는 주문과 배열을 편집할 수 있고 보통 Holy Mountain 또는 편집 특전 조건이 적용됨.",
+      "url": "https://noita.wiki.gg/wiki/Wand_Customization",
+      "accessed_on": "2026-11-12",
+      "verification": "web_search_page_content",
+      "limits": [
+        "문서의 해당 규칙만 대조. 사용자 판본·세이브·실제 플레이는 미검증.",
+        "교체는 장착 주문 구성의 대체를 뜻함. 주문 자체의 영구 강화나 언제 어디서나 자유 편집을 뜻하지 않음."
+      ]
+    },
+    {
+      "id": "brotato_shop",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Shop / purchase, Combining, Recycling",
+      "excerpt": "웨이브 사이 무기·아이템 구매, 같은 종류·등급 무기의 결합에 의한 상위 등급화, 소유 무기 재활용을 구별함.",
+      "url": "https://brotato.wiki.spellsandguns.com/Shop",
+      "accessed_on": "2026-11-12",
+      "verification": "web_search_page_content",
+      "limits": [
+        "문서의 해당 규칙만 대조. 사용자 판본·세이브·실제 플레이는 미검증.",
+        "상점 재추첨·잠금은 소유 전력의 교체·제거가 아님. 상자 아이템 재활용을 기존 소유 아이템 제거로 확대하지 않음."
+      ]
+    },
+    {
+      "id": "balatro_pickup",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "About This Game / pick-ups and Joker combinations",
+      "excerpt": "획득물과 조커를 조합해 런을 구성하는 카드 게임으로 소개됨.",
+      "url": "https://store.steampowered.com/app/2379780/Balatro/",
+      "accessed_on": "2026-11-12",
+      "verification": "web_search_page_content",
+      "limits": [
+        "문서의 해당 규칙만 대조. 사용자 판본·세이브·실제 플레이는 미검증.",
+        "개별 상점·판매·제거·강화 절차와 빈도는 이 소개로 확정하지 않음."
+      ]
+    },
+    {
+      "id": "isaac_pc_D1_review_20261114",
+      "kind": "external_mechanic",
+      "document": "recommender-mvp/experiments/isaac-d1d2-audit-2026-11-14/isaac-core.review.json",
+      "document_sha256": "9ea496752bfe9aca31f669dfc5d8172351f909870263a5dde71074acf80b76ae",
+      "locator": "/evidence_support/D1",
+      "excerpt": "Shoot Up: Up",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=336806525",
+      "accessed_on": "2026-11-14",
+      "verification": "web_search_page_content",
+      "limits": [
+        "The enum records verification of the quoted controls-page text only. Gameplay frame observations, scope, exceptions and their separate method are in the linked review document.",
+        "Launch-era scope only; no direct local input test or verification of all items, DLC, modes or current installation."
+      ]
+    },
+    {
+      "id": "isaac_pc_D2_review_20261114",
+      "kind": "external_mechanic",
+      "document": "recommender-mvp/experiments/isaac-d1d2-audit-2026-11-14/isaac-core.review.json",
+      "document_sha256": "9ea496752bfe9aca31f669dfc5d8172351f909870263a5dde71074acf80b76ae",
+      "locator": "/evidence_support/D2",
+      "excerpt": "Pause: P",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=336806525",
+      "accessed_on": "2026-11-14",
+      "verification": "web_search_page_content",
+      "limits": [
+        "The enum records verification of the quoted controls-page text only. Gameplay frame observations, scope, exceptions and their separate method are in the linked review document.",
+        "Launch-era scope only; no direct local input test or verification of all items, DLC, modes or current installation."
+      ]
+    }
+  ]
+}

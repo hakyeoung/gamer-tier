@@ -1,0 +1,112 @@
+{
+  "schema_version": "catalog-release/1",
+  "id": "reviewed-thirteen-v1",
+  "legacy_without_release": false,
+  "holdout_overlap": "not_checked",
+  "contract": {
+    "session": "pilot-web/1",
+    "response": "response-profile/1",
+    "activity": "fine",
+    "question_schema": "experience-questions/2",
+    "question_limit": 12
+  },
+  "base": {
+    "catalog": {
+      "document": "recommender-mvp/development-catalog/catalog.json",
+      "sha256": "046f7a558f624bf8c08b9a3e74496398e27e340b3d65f6a3fcf23fa2d11985f0"
+    },
+    "bank": {
+      "document": "questions/roguelike_question_bank_v03.json",
+      "sha256": "30acbedc905f50cac89a0f23591cf12cc00535d006303dceac6a3ab916652253"
+    },
+    "reviewed_features": {
+      "document": "recommender-mvp/reviewed-features/v2.json",
+      "sha256": "7a1c30ff845e367b8f5f58bb2dee3a51b33364fe61435864fab2ce180cd56121"
+    },
+    "reviewed_version": 2
+  },
+  "question_inputs": [
+    {
+      "document": "recommender-mvp/experience-questions-v1.json",
+      "sha256": "82f4bd9b0f7237a795ccd137f772a4e0755c7d3b3ff31244573f333161c7f8cd"
+    },
+    {
+      "document": "recommender-mvp/experience-questions-v2.json",
+      "sha256": "e6850025382c2042f7828850258ba8168a4f88b3e2935a15c8c9ee1825db2774"
+    },
+    {
+      "document": "recommender-mvp/information-experiences.json",
+      "sha256": "243f8d7f1b7ff200e3f657786fc64992f201dddf42a98a328fbc7c0e92e04b26"
+    }
+  ],
+  "groups": {
+    "document": "recommender-mvp/experiments/isolated-13-fine-2026-11-23/inputs/activity-registry.json",
+    "sha256": "27f657712eef5a0e22d65f209c9e45edf0f2cd4f3fb5e6dee9cb28a5e261fa37"
+  },
+  "expansion": {
+    "id": "isolated-13-fine-2026-11-23",
+    "authorization_reference": "user-request:2026-11-23:isolated-13-game-comparison",
+    "control_questions": {
+      "document": "recommender-mvp/experiments/isolated-13-fine-2026-11-23/question-registry.json",
+      "sha256": "99199cecc025b6682ec5144a495f68d464cd62b723c70c9f277e9bab77f75b3b"
+    },
+    "additions": [
+      {
+        "appid": 588650,
+        "features": {
+          "document": "recommender-mvp/experiments/isolated-13-fine-2026-11-23/inputs/588650.features.json",
+          "sha256": "e221fd1cc0e171a7c86adf1c68588afae8389db87eb283c6997017864165af87"
+        },
+        "mapping": {
+          "document": "recommender-mvp/experiments/isolated-13-fine-2026-11-23/inputs/588650.mapping.json",
+          "sha256": "483b0ca8bac15ef02662b79be1f141d18e51a496e50497e0c4778acd643ae65e"
+        }
+      },
+      {
+        "appid": 692890,
+        "features": {
+          "document": "recommender-mvp/experiments/isolated-13-fine-2026-11-23/inputs/692890.features.json",
+          "sha256": "3bda38ed5928206978a307c1e532023b5bfdaf671676214278591aec7fd5f243"
+        },
+        "mapping": {
+          "document": "recommender-mvp/experiments/isolated-13-fine-2026-11-23/inputs/692890.mapping.json",
+          "sha256": "93be6961caa9884eb6da9259b77dd55a2d07758c1676dbe2ebb004e8b07b2c15"
+        }
+      },
+      {
+        "appid": 1102190,
+        "features": {
+          "document": "recommender-mvp/experiments/isolated-13-fine-2026-11-23/inputs/1102190.features.json",
+          "sha256": "45c2447e7bd01225fd2118076abd56055be355354ac53bf93f03c57de6da4341"
+        },
+        "mapping": {
+          "document": "recommender-mvp/experiments/isolated-13-fine-2026-11-23/inputs/1102190.mapping.json",
+          "sha256": "7173d863add21ed0fd3a1c20693335f3b5a3e130064e1a6e05df695e976c8436"
+        }
+      }
+    ]
+  },
+  "appids": [
+    250900,
+    1942280,
+    881100,
+    247080,
+    2379780,
+    646570,
+    590380,
+    262060,
+    266510,
+    1868140,
+    588650,
+    692890,
+    1102190
+  ],
+  "fingerprints": {
+    "catalog": "5cdefd7a2e019af637c999aeff2eae222bbee949d51bb838c41f4e53d3bf0abd",
+    "features": "76c8f5d5c5ee4613768cae0c0ff47ee1313f3886a76d3424deece343b66ee5e2",
+    "groups": "a4370aa75e023067f6d59ec71f7f8d4b63d21433fdea204badec85249a058daa",
+    "group_schema": "activity-groups/isolated/1",
+    "question_registry": "55afdfe76b08b3b2334205b5ad075fa35b38c29d82aac3924f32eb9aede354c2",
+    "web_input": "54367418ddc8a7ce62378b4699e5ed0a5e30ab7f3cfd2138279dce96f690c6bf"
+  }
+}

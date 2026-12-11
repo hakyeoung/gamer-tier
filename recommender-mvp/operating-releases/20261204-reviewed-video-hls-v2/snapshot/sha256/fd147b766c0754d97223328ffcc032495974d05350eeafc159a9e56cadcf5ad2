@@ -1,0 +1,35 @@
+{
+  "document_type": "development_question_mapping_review",
+  "schema_version": "development-mapping-review/1",
+  "appid": 2074480,
+  "feature_sha256": "71672e7632b51520ce5d10b97c8bf7843c4777f924673f9b42a09b62b0246fe8",
+  "bank_sha256": "30acbedc905f50cac89a0f23591cf12cc00535d006303dceac6a3ab916652253",
+  "reviews": [
+    {
+      "id": "noncombat_time_unexpressed",
+      "target": {
+        "kind": "unexpressed_experience",
+        "experience_id": "study.noncombat_trade_turn/1"
+      },
+      "disposition": "not_expressible",
+      "semantic_text": "비전투 목적지·교역 선택을 턴 단위로 계획하는 활동",
+      "scope": "기본 PC 단독 / 목적지·선원·화물의 비전투 교역 선택",
+      "reason": "비전투 교역 턴은 현재 E_TURN의 전투 턴과 다른 의미다. 새로운 공유 계약을 만들지 않고 catalog_mapping_D2를 남긴다.",
+      "reviewer": {
+        "id": "codex",
+        "reference": "user-request:2026-12-01:development-thirty-stage-two"
+      },
+      "meaning_match": "different",
+      "scope_match": "different",
+      "basis": "documented_mechanic",
+      "claims": [
+        {
+          "dimension": "D2",
+          "evidence_ref": "stage2_2074480_D2",
+          "excerpt": "목적지·선원 선택이 이어지는 비전투 턴 진행이며 매 5턴마다 요구 금액을 충족해야 한다. 턴 수의 경제적 기한과 실제 초 단위 제한은 구분한다.",
+          "scope": "기본 PC 단독 / 목적지·선원·화물의 비전투 교역 선택"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "operating_release": "20261204-reviewed-video-hls-v2",
+  "private_input_format": "private-root/<runtime-relative-path>",
+  "public_source_only_identical_build": false,
+  "assets": [
+    {
+      "output": "recommender-mvp/web/dist/help/steam-profile-address-copy-redacted.png",
+      "origin": "recommender-mvp/web/public/help/steam-profile-address-copy-redacted.png",
+      "sha256": "0f351245faa150abc1c147dc29e4ef61acc2c221055af93fc282caf0c26f195d",
+      "bytes": 1560111,
+      "classification": "user-created-redacted-derivative-public-review",
+      "public_approval": false,
+      "required_for_identical_runtime": true
+    },
+    {
+      "output": "recommender-mvp/web/dist/game-images/250900.jpg",
+      "origin": "recommender-mvp/web/public/game-images/250900.jpg",
+      "sha256": "30b38b6ba017287cb6e7f5a3e92932876a766d77ac6b7bd4c797d5816bd94221",
+      "bytes": 57183,
+      "classification": "third-party-redistribution-unconfirmed",
+      "public_approval": false,
+      "required_for_identical_runtime": true
+    },
+    {
+      "output": "recommender-mvp/web/dist/game-images/1942280.jpg",
+      "origin": "recommender-mvp/web/public/game-images/1942280.jpg",
+      "sha256": "8a9ad1e241481b608ce4cc6aa6f078bd5e4eb2cab4103c4dc7375014618f6a5b",
+      "bytes": 36427,
+      "classification": "third-party-redistribution-unconfirmed",
+      "public_approval": false,
+      "required_for_identical_runtime": true
+    },
+    {
+      "output": "recommender-mvp/web/dist/game-images/881100.jpg",
+      "origin": "recommender-mvp/web/public/game-images/881100.jpg",
+      "sha256": "87dd4c08aa3273769ca28aedd2bba1823e8dd8d576595b6a1590a300ddd9c4c0",
+      "bytes": 39184,
+      "classification": "third-party-redistribution-unconfirmed",
+      "public_approval": false,
+      "required_for_identical_runtime": true
+    },
+    {
+      "output": "recommender-mvp/web/dist/game-images/247080.jpg",
+      "origin": "recommender-mvp/web/public/game-images/247080.jpg",
+      "sha256": "ef699e3e7ab38875613564b0be2a6e7e58b82107dfffc57a198f2045467c2965",
+      "bytes": 67812,
+      "classification": "third-party-redistribution-unconfirmed",
+      "public_approval": false,
+      "required_for_identical_runtime": true
+    },
+    {
+      "output": "recommender-mvp/web/dist/game-images/2379780.jpg",
+      "origin": "recommender-mvp/web/public/game-images/2379780.jpg",
+      "sha256": "4c099ffabeed7c44697f225ee3d3a695eafb9f52b27fe4b4e6397c81c9f03e8b",
+      "bytes": 70733,
+      "classification": "third-party-redistribution-unconfirmed",
+      "public_approval": false,
+      "required_for_identical_runtime": true
+    },
+    {
+      "output": "recommender-mvp/web/dist/game-images/646570.jpg",
+      "origin": "recommender-mvp/web/public/game-images/646570.jpg",
+      "sha256": "ff50d553cfa131fa387e3bcc525a1f638d6c425152b7b981bee13b4ea988207e",
+      "bytes": 63098,
+      "classification": "third-party-redistribution-unconfirmed",
+      "public_approval": false,
+      "required_for_identical_runtime": true
+    },
+    {
+      "output": "recommender-mvp/web/dist/game-images/590380.jpg",
+      "origin": "recommender-mvp/web/public/game-images/590380.jpg",
+      "sha256": "0177be0a7b192b08c01898f07849576e7acf20dd6cc5eec9bbedf9ad0347382a",
+      "bytes": 43041,
+      "classification": "third-party-redistribution-unconfirmed",
+      "public_approval": false,
+      "required_for_identical_runtime": true
+    },
+    {
+      "output": "recommender-mvp/web/dist/game-images/262060.jpg",
+      "origin": "recommender-mvp/web/public/game-images/262060.jpg",
+      "sha256": "527d1d0894b24dc832a5b504013effb9fa24389d065b96b15feb18c7f05d4eaa",
+      "bytes": 61418,
+      "classification": "third-party-redistribution-unconfirmed",
+      "public_approval": false,
+      "required_for_identical_runtime": true
+    },
+    {
+      "output": "recommender-mvp/web/dist/game-images/266510.jpg",
+      "origin": "recommender-mvp/web/public/game-images/266510.jpg",
+      "sha256": "ac31989f0f6f05009a64d64d98581083a56200abec42ca5844d74a61398cd30e",
+      "bytes": 47743,
+      "classification": "third-party-redistribution-unconfirmed",
+      "public_approval": false,
+      "required_for_identical_runtime": true
+    },
+    {
+      "output": "recommender-mvp/web/dist/game-images/1868140.jpg",
+      "origin": "recommender-mvp/web/public/game-images/1868140.jpg",
+      "sha256": "b512beb7232e4e6336e15cf4c7ff0cd7fb2e5da8a618c77877b5026f116aba28",
+      "bytes": 35494,
+      "classification": "third-party-redistribution-unconfirmed",
+      "public_approval": false,
+      "required_for_identical_runtime": true
+    },
+    {
+      "output": "recommender-mvp/web/dist/game-images/588650.jpg",
+      "origin": "recommender-mvp/web/public/game-images/588650.jpg",
+      "sha256": "8dca95e824178d0bce39a36a8bf2aa5b69a38190d953e410142a9655ed403903",
+      "bytes": 57139,
+      "classification": "third-party-redistribution-unconfirmed",
+      "public_approval": false,
+      "required_for_identical_runtime": true
+    },
+    {
+      "output": "recommender-mvp/web/dist/game-images/692890.jpg",
+      "origin": "recommender-mvp/web/public/game-images/692890.jpg",
+      "sha256": "c48f2f1dab7ef2fe32a6082b237173cc2b9bd4fbf78a7f22ff1218928fe8714a",
+      "bytes": 90899,
+      "classification": "third-party-redistribution-unconfirmed",
+      "public_approval": false,
+      "required_for_identical_runtime": true
+    },
+    {
+      "output": "recommender-mvp/web/dist/game-images/1102190.jpg",
+      "origin": "recommender-mvp/web/public/game-images/1102190.jpg",
+      "sha256": "b0b25cbbfc7608af4871a010fbf884ce3029b446f980a7843ac55c9e38609973",
+      "bytes": 74951,
+      "classification": "third-party-redistribution-unconfirmed",
+      "public_approval": false,
+      "required_for_identical_runtime": true
+    }
+  ]
+}

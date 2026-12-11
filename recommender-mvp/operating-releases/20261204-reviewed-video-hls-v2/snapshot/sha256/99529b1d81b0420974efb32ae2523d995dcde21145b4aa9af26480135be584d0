@@ -1,0 +1,526 @@
+{
+  "document_type": "internal_game_features",
+  "schema_version": "0.10",
+  "dataset_role": "development_only",
+  "validation_games_accessed": false,
+  "games": [
+    {
+      "appid": 646570,
+      "name": "Slay the Spire",
+      "edition_scope": "기본 게임; 확장팩/모드별 변경은 별도 확인",
+      "dimensions": {
+        "D1": {
+          "description": "캐릭터를 실시간으로 조종하기보다 카드·경로·유물 선택을 통해 행동과 전략을 결정함.",
+          "status": "confirmed",
+          "scope": "전투/경로 선택",
+          "note": "—",
+          "evidence_ref": "v09_646570_D1"
+        },
+        "D2": {
+          "description": "원작 기본 전투는 플레이어가 자신의 턴에 카드로 행동을 선택하고 턴 종료 입력으로 적의 행동 처리 단계에 넘기는 턴제 구조다. 전투 사이에는 경로·보상·상점 등의 선택 국면으로 진행한다.",
+          "status": "confirmed",
+          "scope": "원작 PC 단독 기본 전투의 플레이어/적 턴, 경로·보상 선택",
+          "note": "End Turn의 입력 기록과 PC 플레이 서술을 대조. 기록용 런 타이머를 턴 제한시간으로 해석하지 않음. 모든 모드의 시간 제한 부재·특수 강제 턴 종료·후속작은 확인 범위 밖.",
+          "evidence_ref": "pilot_v2_646570_D2_20261116"
+        },
+        "D3": {
+          "description": "탑의 경로를 선택해 전투·사건·휴식·상점 등을 통과하며 카드 덱과 유물을 구성하고, 전투에서는 카드로 공격·방어 등 다음 행동을 결정한다. 일부 적에서는 공격으로 체력 조건을 충족하면 현재 행동 의도가 바뀔 수 있으며, Slime의 Split 임계 조건과 공격에 따른 의도 변경은 개발자 패치 기록으로 확인된다.",
+          "status": "confirmed",
+          "scope": "원작 PC 기본 런의 경로·덱/유물·턴 전투 / 의도 변경은 명시된 일부 적 사례에 한정",
+          "note": "기존 partial의 기본 루프와 일부 적 조건을 각각 대조했다. 특정 피해량·효과 순서·모든 적의 행동 전환·플레이어의 실제 성공/만족으로 확장하지 않음. 기존 D6A/B와 Q13의 제한된 partial 매핑은 그대로 유지.",
+          "evidence_ref": "pilot_v2_646570_D3_20261116"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "매 런 카드 덱을 만들고 유물을 획득하며 카드-유물 효과를 조합함. 구체적인 중첩/교체 규칙은 미확인.",
+            "status": "confirmed",
+            "scope": "런 내 덱 구성",
+            "note": "—",
+            "evidence_ref": "v09_646570_D4"
+          },
+          "growth_operations": [
+            {
+              "id": "646570_growth_cards_relics",
+              "targets": [
+                "card",
+                "relic"
+              ],
+              "action": "acquire",
+              "phases": [
+                "in_run"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "카드 덱과 카드·유물 효과의 구성을 늘리거나 바꿈.",
+                  "evidence_refs": [
+                    "v09_646570_D4"
+                  ],
+                  "limits": []
+                }
+              ],
+              "status": "confirmed",
+              "value": "런 중 카드와 유물을 획득하여 덱·빌드를 구성함.",
+              "evidence_refs": [
+                "v09_646570_D4"
+              ],
+              "limits": [
+                "획득을 항상 선택하는지, 최적 구성·주된 행위 빈도는 판단하지 않음."
+              ]
+            },
+            {
+              "id": "646570_growth_smith",
+              "targets": [
+                "card"
+              ],
+              "action": "upgrade",
+              "phases": [
+                "rest_site"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "available_actions_change",
+                  "status": "unknown",
+                  "value": null,
+                  "evidence_refs": [
+                    "sts1_map_locations"
+                  ],
+                  "limits": [
+                    "카드별 강화 결과가 수치·비용·효과 중 무엇을 바꾸는지 이 기록에서는 전수 확인하지 않음."
+                  ]
+                }
+              ],
+              "status": "confirmed",
+              "value": "휴식 지점에서 Smith를 선택하여 보유 카드를 강화할 수 있음.",
+              "evidence_refs": [
+                "sts1_map_locations"
+              ],
+              "limits": []
+            },
+            {
+              "id": "646570_growth_removal",
+              "targets": [
+                "card"
+              ],
+              "action": "remove_refine",
+              "phases": [
+                "shop"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "선택한 카드를 덱에서 제거함.",
+                  "evidence_refs": [
+                    "sts1_merchant"
+                  ],
+                  "limits": []
+                }
+              ],
+              "status": "confirmed",
+              "value": "상점에서 카드 제거 서비스를 이용할 수 있음.",
+              "evidence_refs": [
+                "sts1_merchant"
+              ],
+              "limits": [
+                "모든 에너지 최적화·정제 행위와 동치가 아님. 카드 미선택이나 전투 중 소멸을 뜻하지 않음."
+              ]
+            }
+          ],
+          "unresolved_actions": [
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_646570_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            }
+          ],
+          "configuration_context": []
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "런마다 덱·유물·경로를 새로 구성한다. 런 사이에는 **플레이어 캐릭터, 카드·유물의 출현 풀, Ascension 난이도 단계** 등의 해금이 유지될 수 있으나, 지난 런의 능력치·덱이 그대로 영구 누적되는 구조와 구별해야 함.",
+            "status": "partial",
+            "scope": "런 ↔ 콘텐츠·난이도 해금",
+            "note": "출처: [Slay the Spire 원작 Ascension](https://slaythespire.wiki.gg/wiki/Ascension), [캐릭터·카드·유물 해금](https://slaythespire.info/en/how-to-unlock-characters-cards-and-relics-spoiler-warning/).",
+            "evidence_ref": "v09_646570_D5"
+          },
+          "challenge_units": [
+            {
+              "id": "run",
+              "kind": "run",
+              "parent_unit_id": null,
+              "status": "partial",
+              "value": "덱·유물·경로를 새로 구성하는 도전.",
+              "evidence_refs": [
+                "v09_646570_D5"
+              ],
+              "limits": [
+                "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+              ]
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "646570_reset_new_attempt",
+              "trigger": "new_attempt",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "partial",
+                "value": "이전 런의 덱·유물·경로를 같은 상태로 이어받지 않고 새로 구성함.",
+                "evidence_refs": [
+                  "v09_646570_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              },
+              "retained_state": {
+                "status": "partial",
+                "value": "해금한 캐릭터·카드/유물 출현 풀·Ascension 단계의 접근.",
+                "evidence_refs": [
+                  "v09_646570_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              }
+            },
+            {
+              "id": "646570_reset_failure",
+              "trigger": "failure",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_646570_D5"
+                ],
+                "limits": [
+                  "일반 실패 사건의 소실 상태는 별도 확인 필요. 다른 사건의 손실을 복사하지 않음."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_646570_D5"
+                ],
+                "limits": [
+                  "일반 실패 사건의 유지 상태는 별도 확인 필요. 일반적인 다음 도전 접근 기록과 구별."
+                ]
+              }
+            },
+            {
+              "id": "646570_reset_abandonment",
+              "trigger": "abandonment",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_646570_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 소실 상태는 별도 확인 필요. 다른 사건의 손실을 복사하지 않음."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_646570_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 유지 상태는 별도 확인 필요. 일반적인 다음 도전 접근 기록과 구별."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [
+            {
+              "id": "646570_persistent_unlocks",
+              "kind": "content_access",
+              "from_unit_id": "run",
+              "to_unit_id": "run",
+              "state": {
+                "status": "partial",
+                "value": "이미 해금한 캐릭터·카드/유물 풀·난이도 단계 접근.",
+                "evidence_refs": [
+                  "v09_646570_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              },
+              "condition": {
+                "status": "partial",
+                "value": "각 해금 조건을 충족한 진행 상태.",
+                "evidence_refs": [
+                  "v09_646570_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              }
+            }
+          ],
+          "progression": [
+            {
+              "id": "646570_progression_pool",
+              "kind": "content_unlock",
+              "unit_id": "run",
+              "targets": [
+                "card",
+                "relic"
+              ],
+              "condition": {
+                "status": "confirmed",
+                "value": "캐릭터별 누적 점수로 해금 단계를 진행함.",
+                "evidence_refs": [
+                  "sts1_progression"
+                ],
+                "limits": []
+              },
+              "effect": {
+                "status": "confirmed",
+                "value": "해당 단계의 카드·유물 출현 풀에 접근함.",
+                "evidence_refs": [
+                  "sts1_progression"
+                ],
+                "limits": []
+              }
+            },
+            {
+              "id": "646570_progression_characters",
+              "kind": "content_unlock",
+              "unit_id": "run",
+              "targets": [
+                "character"
+              ],
+              "condition": {
+                "status": "partial",
+                "value": "런 종료 또는 특정 캐릭터 해금·승리 등 캐릭터별 조건.",
+                "evidence_refs": [
+                  "sts1_progression"
+                ],
+                "limits": [
+                  "캐릭터별 세부 조건·실제 사용자 진행도는 전수 코딩하지 않음."
+                ]
+              },
+              "effect": {
+                "status": "partial",
+                "value": "추가 플레이어 캐릭터에 접근함.",
+                "evidence_refs": [
+                  "v09_646570_D5",
+                  "sts1_progression"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              }
+            },
+            {
+              "id": "646570_progression_ascension",
+              "kind": "difficulty_unlock",
+              "unit_id": "run",
+              "targets": [
+                "difficulty"
+              ],
+              "condition": {
+                "status": "partial",
+                "value": "캐릭터별 승리·해당 최고 단계 진행 조건.",
+                "evidence_refs": [
+                  "sts1_progression"
+                ],
+                "limits": [
+                  "표준/시드/커스텀 런의 모든 예외는 미코딩."
+                ]
+              },
+              "effect": {
+                "status": "partial",
+                "value": "Ascension 난이도 단계에 접근함. 카드·유물 풀 해금과 구별.",
+                "evidence_refs": [
+                  "v09_646570_D5",
+                  "sts1_progression"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              }
+            }
+          ],
+          "unresolved": []
+        },
+        "D6A": {
+          "description": "경로·카드·유물 선택 정보를 활용하며, 전투 중 **적의 현재 행동 의도**가 표시됨(사용자 플레이 관찰). 다만 **일부 적의 의도는 특정 조건을 충족하면 턴 중 바뀔 수 있어**, 표시를 무조건 확정된 결과로 취급하면 안 됨. **덱에 남은 카드 구성**도 열람 가능. 향후 드로우 순서의 공개는 별도 미확인.",
+          "status": "partial",
+          "scope": "턴 전투/드로우 더미 열람/경로",
+          "note": "사용자 관찰과 외부 대조 사례를 구분. 현재 의도 표시, 조건에 따른 변화, 남은 덱 구성은 서로 다른 정보임.",
+          "evidence_ref": "v09_646570_D6A"
+        },
+        "D6B": {
+          "description": "일부 적은 **피해 누적·체력 임계값 등 특정 조건**을 만족하면 현재 예고된 행동을 바꾼다. 플레이어는 조건과 변화를 관찰하며 행동을 유도·회피하는 방법을 학습할 수 있음(사용자 플레이 관찰, 일부 적 사례 외부 대조). 카드·유물 상호작용의 학습 방식 전체는 별도 미확인.",
+          "status": "partial",
+          "scope": "일부 적과의 턴 전투/빌드",
+          "note": "적 행동 예고가 있다는 사실과 그것이 바뀌는 조건을 알아내는 것은 별개. 일부 조건은 인게임 상태 정보로 보일 수 있으므로 전부 비공개라고 단정하지 않음.",
+          "evidence_ref": "v09_646570_D6B"
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "v09_646570_D1",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 646570 / D1",
+      "excerpt": "| **D1 조작·자동화** | 캐릭터를 실시간으로 조종하기보다 카드·경로·유물 선택을 통해 행동과 전략을 결정함. | 확인 | 전투/경로 선택 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_646570_D4",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 646570 / D4",
+      "excerpt": "| **D4 빌드 구성·능력 변화** | 매 런 카드 덱을 만들고 유물을 획득하며 카드-유물 효과를 조합함. 구체적인 중첩/교체 규칙은 미확인. | 확인 | 런 내 덱 구성 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_646570_D5",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 646570 / D5",
+      "excerpt": "| **D5 도전 초기화·지속** | 런마다 덱·유물·경로를 새로 구성한다. 런 사이에는 **플레이어 캐릭터, 카드·유물의 출현 풀, Ascension 난이도 단계** 등의 해금이 유지될 수 있으나, 지난 런의 능력치·덱이 그대로 영구 누적되는 구조와 구별해야 함. | 부분 확인 | 런 ↔ 콘텐츠·난이도 해금 | 출처: [Slay the Spire 원작 Ascension](https://slaythespire.wiki.gg/wiki/Ascension), [캐릭터·카드·유물 해금](https://slaythespire.info/en/how-to-unlock-characters-cards-and-relics-spoiler-warning/). |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_646570_D6A",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 646570 / D6A",
+      "excerpt": "| **D6A 기본 제공 정보** | 경로·카드·유물 선택 정보를 활용하며, 전투 중 **적의 현재 행동 의도**가 표시됨(사용자 플레이 관찰). 다만 **일부 적의 의도는 특정 조건을 충족하면 턴 중 바뀔 수 있어**, 표시를 무조건 확정된 결과로 취급하면 안 됨. **덱에 남은 카드 구성**도 열람 가능. 향후 드로우 순서의 공개는 별도 미확인. | 부분 확인 | 턴 전투/드로우 더미 열람/경로 | 사용자 관찰과 외부 대조 사례를 구분. 현재 의도 표시, 조건에 따른 변화, 남은 덱 구성은 서로 다른 정보임. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_646570_D6B",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 646570 / D6B",
+      "excerpt": "| **D6B 정보 발견** | 일부 적은 **피해 누적·체력 임계값 등 특정 조건**을 만족하면 현재 예고된 행동을 바꾼다. 플레이어는 조건과 변화를 관찰하며 행동을 유도·회피하는 방법을 학습할 수 있음(사용자 플레이 관찰, 일부 적 사례 외부 대조). 카드·유물 상호작용의 학습 방식 전체는 별도 미확인. | 부분 확인 | 일부 적과의 턴 전투/빌드 | 적 행동 예고가 있다는 사실과 그것이 바뀌는 조건을 알아내는 것은 별개. 일부 조건은 인게임 상태 정보로 보일 수 있으므로 전부 비공개라고 단정하지 않음. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "sts1_merchant",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Slay the Spire 1 / Card Removal Service",
+      "excerpt": "상점에서 카드를 제거하는 서비스를 구매할 수 있음.",
+      "url": "https://slaythespire.wiki.gg/wiki/The_Merchant",
+      "accessed_on": "2026-11-12",
+      "verification": "web_search_page_content",
+      "limits": [
+        "문서의 해당 규칙만 대조. 사용자 판본·세이브·실제 플레이는 미검증."
+      ]
+    },
+    {
+      "id": "sts1_map_locations",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Slay the Spire 1 / Rest Sites",
+      "excerpt": "휴식 지점의 Smith는 카드 강화 선택지이며, 같은 지점에서 휴식 등 다른 선택과 구별됨.",
+      "url": "https://slaythespire.wiki.gg/wiki/Map_Locations",
+      "accessed_on": "2026-11-12",
+      "verification": "web_search_page_content",
+      "limits": [
+        "문서의 해당 규칙만 대조. 사용자 판본·세이브·실제 플레이는 미검증."
+      ]
+    },
+    {
+      "id": "sts1_progression",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Slay the Spire 1 / Characters, Unlock rules, character unlock levels, Ascension",
+      "excerpt": "캐릭터별 누적 점수에 따른 카드·유물 풀 해금, 캐릭터 접근 조건, 승리에 따른 Ascension 단계 접근이 서로 구분됨.",
+      "url": "https://slayspiredb.com/sts1/progression",
+      "accessed_on": "2026-11-12",
+      "verification": "web_search_page_content",
+      "limits": [
+        "문서의 해당 규칙만 대조. 사용자 판본·세이브·실제 플레이는 미검증.",
+        "제3자 자료. 정확한 필수 반복 횟수와 사용자에게 남은 해금 내용은 기록하지 않음."
+      ]
+    },
+    {
+      "id": "pilot_v2_646570_D2_20261116",
+      "kind": "external_mechanic",
+      "document": "recommender-mvp/reviewed-features/pilot-v2/646570.review.json",
+      "document_sha256": "0a43bc7b35253d292401d71ce2de4df9690b4ce0f39ff94e4432f65e62079062",
+      "locator": "/facts/D2",
+      "excerpt": "원작 기본 전투는 플레이어가 자신의 턴에 카드로 행동을 선택하고 턴 종료 입력으로 적의 행동 처리 단계에 넘기는 턴제 구조다. 전투 사이에는 경로·보상·상점 등의 선택 국면으로 진행한다.",
+      "url": "https://www.pcgamer.com/slay-the-spire-review/",
+      "accessed_on": "2026-11-16",
+      "verification": "web_search_page_content",
+      "limits": [
+        "End Turn의 입력 기록과 PC 플레이 서술을 대조. 기록용 런 타이머를 턴 제한시간으로 해석하지 않음. 모든 모드의 시간 제한 부재·특수 강제 턴 종료·후속작은 확인 범위 밖.",
+        "원문과 검수 기록의 명시된 범위. 직접 플레이·영상 실측이 아님."
+      ]
+    },
+    {
+      "id": "pilot_v2_646570_D3_20261116",
+      "kind": "external_mechanic",
+      "document": "recommender-mvp/reviewed-features/pilot-v2/646570.review.json",
+      "document_sha256": "0a43bc7b35253d292401d71ce2de4df9690b4ce0f39ff94e4432f65e62079062",
+      "locator": "/facts/D3",
+      "excerpt": "탑의 경로를 선택해 전투·사건·휴식·상점 등을 통과하며 카드 덱과 유물을 구성하고, 전투에서는 카드로 공격·방어 등 다음 행동을 결정한다. 일부 적에서는 공격으로 체력 조건을 충족하면 현재 행동 의도가 바뀔 수 있으며, Slime의 Split 임계 조건과 공격에 따른 의도 변경은 개발자 패치 기록으로 확인된다.",
+      "url": "https://store.steampowered.com/app/646570/Slay_the_Spire/?l=english",
+      "accessed_on": "2026-11-16",
+      "verification": "web_search_page_content",
+      "limits": [
+        "기존 partial의 기본 루프와 일부 적 조건을 각각 대조했다. 특정 피해량·효과 순서·모든 적의 행동 전환·플레이어의 실제 성공/만족으로 확장하지 않음. 기존 D6A/B와 Q13의 제한된 partial 매핑은 그대로 유지.",
+        "원문과 검수 기록의 명시된 범위. 직접 플레이·영상 실측이 아님."
+      ]
+    }
+  ]
+}

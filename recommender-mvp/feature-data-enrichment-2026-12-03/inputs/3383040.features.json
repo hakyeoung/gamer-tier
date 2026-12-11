@@ -1,0 +1,378 @@
+{
+  "document_type": "development_feature_packet",
+  "schema_version": "development-feature-packet/1",
+  "feature_definition_version": "0.10",
+  "dataset_role": "development_only",
+  "games": [
+    {
+      "appid": 3383040,
+      "name": "Beatdown City Survivors",
+      "edition_scope": "도시 생존 전투",
+      "dimensions": {
+        "D1": {
+          "description": "가스에 불을 붙이고 웅덩이를 감전시켜 적을 상대한다. 격투 콤보는 자동이다.",
+          "status": "confirmed",
+          "scope": "도시 생존 전투",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_3383040_D1"
+        },
+        "D2": {
+          "description": "시간 생존 전투와 자동 콤보가 진행된다.",
+          "status": "confirmed",
+          "scope": "도시 생존 전투",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_3383040_D2"
+        },
+        "D3": {
+          "description": "함정을 설치하고 환경과 무기 조합으로 적을 제거한다.",
+          "status": "confirmed",
+          "scope": "도시 생존 전투",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_3383040_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "도시에서 무기를 찾고 조합한다. 파이프·폭죽 바주카는 구성 사례다. 조합 비용·모든 강화 및 제거 규칙은 미확인.",
+            "status": "partial",
+            "scope": "도시 생존 전투",
+            "note": "확인된 원자만 추가. 나머지 성장 조작·모든 중첩/소비 규칙은 미확인.",
+            "evidence_ref": "enrich_3383040_beatdown_store"
+          },
+          "growth_operations": [
+            {
+              "id": "enrich_3383040_acquire_0",
+              "action": "acquire",
+              "targets": [
+                "weapon"
+              ],
+              "phases": [
+                "in_run"
+              ],
+              "unit_id": "run",
+              "status": "confirmed",
+              "value": "도시 생존 중 무기를 찾는다.",
+              "evidence_refs": [
+                "enrich_3383040_beatdown_store"
+              ],
+              "limits": [
+                "보유·선택 변화이며 모든 장착·적용·효과 중첩을 확정하지 않음."
+              ],
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "보유 무기 구성이 달라진다.",
+                  "evidence_refs": [
+                    "enrich_3383040_beatdown_store"
+                  ],
+                  "limits": []
+                }
+              ]
+            }
+          ],
+          "unresolved_actions": [
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 행위의 적용·비용·결과를 독립적으로 확인하지 않음. 부재 주장이 아님."
+              ]
+            },
+            {
+              "action": "upgrade",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 행위의 적용·비용·결과를 독립적으로 확인하지 않음. 부재 주장이 아님."
+              ]
+            },
+            {
+              "action": "remove_refine",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 행위의 적용·비용·결과를 독립적으로 확인하지 않음. 부재 주장이 아님."
+              ]
+            }
+          ],
+          "configuration_context": [
+            {
+              "status": "confirmed",
+              "value": "파이프와 폭죽을 조합해 바주카를 만드는 사례.",
+              "evidence_refs": [
+                "enrich_3383040_beatdown_store"
+              ],
+              "limits": []
+            }
+          ]
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "새 생존자 접근·강화의 존재를 확인했다. 개별 조건과 사망·재시작 뒤 보존 범위는 미확인.",
+            "status": "partial",
+            "scope": "도시 생존 전투",
+            "note": "도전 단위, 진행과 보존을 분리. 조건별 손실표와 전체 영구 계승은 별도 미확인.",
+            "evidence_ref": "enrich_3383040_beatdown_store"
+          },
+          "challenge_units": [
+            {
+              "id": "run",
+              "kind": "run",
+              "parent_unit_id": null,
+              "status": "confirmed",
+              "value": "도시에서 무리의 적을 상대하는 한 번의 생존 도전.",
+              "evidence_refs": [
+                "enrich_3383040_beatdown_store"
+              ],
+              "limits": [
+                "한 도전의 식별이며 모든 종료/저장/계승 규칙의 확인이 아님."
+              ]
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "enrich_3383040_failure",
+              "trigger": "failure",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 소지품·재화·예외 전체는 미검수."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 소지품·재화·예외 전체는 미검수."
+                ]
+              }
+            },
+            {
+              "id": "enrich_3383040_new_attempt",
+              "trigger": "new_attempt",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 소지품·재화·예외 전체는 미검수."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 소지품·재화·예외 전체는 미검수."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [],
+          "progression": [
+            {
+              "id": "enrich_3383040_progress_0",
+              "kind": "content_unlock",
+              "unit_id": "run",
+              "targets": [
+                "character"
+              ],
+              "condition": {
+                "status": "partial",
+                "value": "생존자별 모집·해금 조건을 충족함",
+                "evidence_refs": [
+                  "enrich_3383040_beatdown_store"
+                ],
+                "limits": [
+                  "구체적 해금 조건별 목록 미확인."
+                ]
+              },
+              "effect": {
+                "status": "confirmed",
+                "value": "서로 다른 공격과 특수기를 가진 생존자에 접근",
+                "evidence_refs": [
+                  "enrich_3383040_beatdown_store"
+                ],
+                "limits": []
+              }
+            },
+            {
+              "id": "enrich_3383040_progress_1",
+              "kind": "power_development",
+              "unit_id": "run",
+              "targets": [
+                "character"
+              ],
+              "condition": {
+                "status": "partial",
+                "value": "캐릭터 강화 조건을 충족함",
+                "evidence_refs": [
+                  "enrich_3383040_beatdown_store"
+                ],
+                "limits": [
+                  "구체적 해금 조건별 목록 미확인."
+                ]
+              },
+              "effect": {
+                "status": "confirmed",
+                "value": "생존자 강화의 존재",
+                "evidence_refs": [
+                  "enrich_3383040_beatdown_store"
+                ],
+                "limits": []
+              }
+            }
+          ],
+          "unresolved": [
+            {
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "종료 원인별 소지품·재화·예외 전체는 미검수."
+              ]
+            }
+          ]
+        },
+        "D6A": {
+          "description": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+          "status": "unknown",
+          "scope": "도시 생존 전투",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_3383040_D6A"
+        },
+        "D6B": {
+          "description": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+          "status": "unknown",
+          "scope": "도시 생존 전투",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_3383040_D6B"
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "stage3_3383040_D1",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/3383040/",
+      "locator": "About This Game; approved game 3383040 play_description",
+      "excerpt": "가스에 불을 붙이고 웅덩이를 감전시켜 적을 상대한다. 격투 콤보는 자동이다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_3383040_D2",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/3383040/",
+      "locator": "About This Game; approved game 3383040 play_description",
+      "excerpt": "시간 생존 전투와 자동 콤보가 진행된다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_3383040_D3",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/3383040/",
+      "locator": "About This Game; approved game 3383040 play_description",
+      "excerpt": "함정을 설치하고 환경과 무기 조합으로 적을 제거한다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_3383040_D4",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/3383040/",
+      "locator": "About This Game; approved game 3383040 play_description",
+      "excerpt": "파이프와 폭죽을 조합해 바주카를 만든다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_3383040_D5",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/3383040/",
+      "locator": "About This Game; approved game 3383040 play_description",
+      "excerpt": "런 중 현금을 얻고 강화를 산다. 실패 후 유지 조건은 미확인이다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_3383040_D6A",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/3383040/",
+      "locator": "About This Game; approved game 3383040 play_description",
+      "excerpt": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_3383040_D6B",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/3383040/",
+      "locator": "About This Game; approved game 3383040 play_description",
+      "excerpt": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "enrich_3383040_beatdown_store",
+      "kind": "external_mechanic",
+      "document": "recommender-mvp/feature-data-enrichment-2026-12-03/evidence-ledger.json",
+      "document_sha256": "26ce1c0661135afad247c47ebc4b7509f345fd97302d48fc6a70157ad08cbfad",
+      "url": "https://store.steampowered.com/app/3383040/",
+      "locator": "About This Game / found weapons, recipe combinations, survivor recruitment",
+      "excerpt": "무기 발견·조합과 생존자 캐릭터 접근은 별도 요소.",
+      "accessed_on": "2026-12-03",
+      "verification": "web_search_page_content",
+      "limits": [
+        "한국어 의역. 문서를 읽었으며 직접 플레이·영상 프레임 관찰·사용자 선호가 아니다.",
+        "기본 PC 단독 범위. 개별 장치/옵션/모든 실패·포기 손실표와 실제 만족은 별도 미확인."
+      ]
+    }
+  ]
+}

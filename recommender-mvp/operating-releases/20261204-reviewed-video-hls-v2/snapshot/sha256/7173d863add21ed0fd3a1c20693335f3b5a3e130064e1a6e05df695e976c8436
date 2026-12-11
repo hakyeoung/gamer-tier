@@ -1,0 +1,36 @@
+{
+  "document_type": "development_question_mapping_review",
+  "schema_version": "development-mapping-review/1",
+  "appid": 1102190,
+  "feature_sha256": "45c2447e7bd01225fd2118076abd56055be355354ac53bf93f03c57de6da4341",
+  "bank_sha256": "30acbedc905f50cac89a0f23591cf12cc00535d006303dceac6a3ab916652253",
+  "reviews": [
+    {
+      "id": "reuse_Q02_b",
+      "target": {
+        "kind": "bank_facet",
+        "question_id": "Q02",
+        "facet_id": "Q02_b"
+      },
+      "disposition": "reuse_same_scope",
+      "semantic_text": "시간을 두고 다음 수를 계산하는 턴제 플레이",
+      "scope": "기본 PC 솔로 표준 런 / 전투의 선택과 해결",
+      "reason": "검수 초안 D2가 직접 확인한 활성 시간 구조를 같은 의미의 질문에 연결한다.",
+      "reviewer": {
+        "id": "codex",
+        "reference": "user-request:2026-11-23:isolated-13-game-comparison"
+      },
+      "meaning_match": "same",
+      "scope_match": "same",
+      "basis": "documented_mechanic",
+      "claims": [
+        {
+          "dimension": "D2",
+          "evidence_ref": "mt_D2",
+          "excerpt": "전투는 턴제로, 플레이어가 손의 카드로 배치·주문을 선택한 뒤 턴 종료를 누르면 양쪽 유닛들의 교전이 처리된다. 살아남은 일반 적은 위층으로 이동하고 다음 선택 국면이 온다.",
+          "scope": "기본 PC 솔로 표준 런 / 전투의 선택과 해결"
+        }
+      ]
+    }
+  ]
+}

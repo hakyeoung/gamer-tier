@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RareRun - Steam Achievement Analyzer</title>
+  <style>
+    :root {
+      --bg: #07111c;
+      --panel: #101b27;
+      --panel-2: #162536;
+      --line: rgba(148, 175, 203, 0.18);
+      --text: #eef5fb;
+      --muted: #93a9bd;
+      --blue: #66c0f4;
+      --blue-2: #1b6ea8;
+      --green: #8bc53f;
+      --gold: #f6c660;
+      --red: #ff7777;
+      --shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, "Noto Sans KR", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 20% 0%, rgba(102, 192, 244, 0.18), transparent 32rem),
+        linear-gradient(135deg, #07111c 0%, #0e1b29 48%, #10161f 100%);
+    }
+
+    button {
+      font: inherit;
+    }
+
+    .app {
+      width: min(1180px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 28px 0 56px;
+    }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 34px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      letter-spacing: 0;
+    }
+
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 8px;
+      color: #06101a;
+      background: linear-gradient(135deg, var(--blue), #b9e9ff);
+      box-shadow: 0 10px 28px rgba(102, 192, 244, 0.22);
+    }
+
+    .topbar-meta {
+      color: var(--muted);
+      font-size: 14px;
+      text-align: right;
+    }
+
+    .screen {
+      display: none;
+    }
+
+    .screen.active {
+      display: block;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(340px, 0.95fr);
+      gap: 28px;
+      align-items: center;
+      min-height: 660px;
+    }
+
+    .hero-copy {
+      padding: 42px 0;
+    }
+
+    .eyebrow {
+      color: var(--blue);
+      font-weight: 700;
+      font-size: 14px;
+      margin-bottom: 18px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 760px;
+      font-size: clamp(44px, 6vw, 82px);
+      line-height: 1.02;
+      letter-spacing: 0;
+    }
+
+    .hero-copy p {
+      max-width: 640px;
+      margin: 22px 0 0;
+      color: #c4d4e2;
+      font-size: 19px;
+      line-height: 1.65;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 34px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 48px;
+      padding: 0 18px;
+      border: 1px solid transparent;
+      border-radius: 8px;
+      cursor: pointer;
+      color: var(--text);
+      background: var(--panel-2);
+      transition: transform 0.16s ease, border-color 0.16s ease, background 0.16s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      border-color: rgba(102, 192, 244, 0.48);
+    }
+
+    .btn.primary {
+      color: #04101a;
+      background: linear-gradient(135deg, var(--blue), #9ee2ff);
+      font-weight: 800;
+    }
+
+    .btn.steam {
+      background: #171a21;
+      border-color: rgba(102, 192, 244, 0.28);
+      font-weight: 700;
+    }
+
+    .preview {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(16, 27, 39, 0.76);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .preview-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px;
+      background: rgba(255, 255, 255, 0.03);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .preview-title {
+      font-weight: 800;
+    }
+
+    .status {
+      color: var(--green);
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .preview-body {
+      padding: 18px;
+    }
+
+    .mini-profile {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .avatar {
+      display: grid;
+      place-items: center;
+      flex: 0 0 auto;
+      width: 56px;
+      height: 56px;
+      border-radius: 8px;
+      color: #06101a;
+      background: linear-gradient(135deg, #8bc53f, #66c0f4);
+      font-size: 24px;
+      font-weight: 900;
+    }
+
+    .muted {
+      color: var(--muted);
+    }
+
+    .mini-tier {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .metric {
+      padding: 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(7, 17, 28, 0.52);
+    }
+
+    .metric strong {
+      display: block;
+      margin-top: 8px;
+      font-size: 26px;
+    }
+
+    .preview-list {
+      margin-top: 14px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .preview-row,
+    .game-row,
+    .stat-card,
+    .achievement-card,
+    .recommend-card {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.035);
+    }
+
+    .preview-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 14px;
+      color: #d8e6f1;
+    }
+
+    .result-grid {
+      display: grid;
+      grid-template-columns: 330px minmax(0, 1fr);
+      gap: 20px;
+      align-items: start;
+    }
+
+    .sidebar,
+    .main-panel {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: rgba(16, 27, 39, 0.82);
+      box-shadow: var(--shadow);
+    }
+
+    .sidebar {
+      position: sticky;
+      top: 20px;
+      padding: 20px;
+    }
+
+    .profile {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .profile h2 {
+      margin: 0 0 5px;
+      font-size: 21px;
+    }
+
+    .small {
+      font-size: 13px;
+    }
+
+    .tier-card {
+      margin-top: 18px;
+      padding: 22px;
+      border-radius: 8px;
+      color: #08111a;
+      background: linear-gradient(135deg, #f6c660, #7bd7ff);
+    }
+
+    .tier-label {
+      font-size: 13px;
+      font-weight: 800;
+      opacity: 0.74;
+      text-transform: uppercase;
+    }
+
+    .tier-name {
+      margin-top: 8px;
+      font-size: 44px;
+      line-height: 1;
+      font-weight: 900;
+    }
+
+    .tier-score {
+      margin-top: 12px;
+      font-weight: 800;
+    }
+
+    .profile-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .profile-stats .metric {
+      padding: 13px;
+    }
+
+    .profile-stats strong {
+      font-size: 22px;
+    }
+
+    .main-panel {
+      padding: 22px;
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 14px;
+    }
+
+    .section-title h2 {
+      margin: 0;
+      font-size: 22px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      min-height: 28px;
+      padding: 0 10px;
+      border: 1px solid rgba(102, 192, 244, 0.32);
+      border-radius: 999px;
+      color: #caeafa;
+      background: rgba(102, 192, 244, 0.1);
+      font-size: 13px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .hero-result {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .achievement-card {
+      padding: 20px;
+      background:
+        linear-gradient(135deg, rgba(246, 198, 96, 0.16), rgba(102, 192, 244, 0.08)),
+        rgba(255, 255, 255, 0.035);
+    }
+
+    .achievement-title {
+      margin: 8px 0;
+      font-size: 28px;
+      font-weight: 900;
+    }
+
+    .achievement-meta {
+      color: #c4d4e2;
+      line-height: 1.55;
+    }
+
+    .rare-rate {
+      display: grid;
+      place-items: center;
+      min-height: 180px;
+      border: 1px solid rgba(246, 198, 96, 0.24);
+      border-radius: 8px;
+      background: rgba(246, 198, 96, 0.08);
+      text-align: center;
+    }
+
+    .rare-rate strong {
+      display: block;
+      margin-top: 8px;
+      color: var(--gold);
+      font-size: 52px;
+      line-height: 1;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .stat-card {
+      padding: 16px;
+    }
+
+    .stat-card strong {
+      display: block;
+      margin-top: 8px;
+      font-size: 30px;
+    }
+
+    .game-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    .game-row {
+      display: grid;
+      grid-template-columns: minmax(160px, 1fr) 120px minmax(180px, 0.95fr) 90px;
+      gap: 16px;
+      align-items: center;
+      padding: 14px;
+    }
+
+    .game-name {
+      font-weight: 800;
+    }
+
+    .game-sub {
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .progress {
+      height: 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      overflow: hidden;
+    }
+
+    .progress span {
+      display: block;
+      height: 100%;
+      border-radius: inherit;
+      background: linear-gradient(90deg, var(--blue), var(--green));
+    }
+
+    .percent {
+      text-align: right;
+      font-weight: 800;
+    }
+
+    .recommend-card {
+      margin-top: 24px;
+      padding: 20px;
+      background: linear-gradient(135deg, rgba(139, 197, 63, 0.1), rgba(102, 192, 244, 0.07));
+    }
+
+    .recommend-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 10px;
+    }
+
+    .recommend-head h2 {
+      margin: 0;
+      font-size: 22px;
+    }
+
+    .recommend-card p {
+      max-width: 780px;
+      margin: 0;
+      color: #c4d4e2;
+      line-height: 1.6;
+    }
+
+    .recommend-games {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .locked-game {
+      min-height: 88px;
+      padding: 14px;
+      border: 1px dashed rgba(148, 175, 203, 0.28);
+      border-radius: 8px;
+      color: var(--muted);
+      background: rgba(7, 17, 28, 0.38);
+    }
+
+    .hidden-mobile {
+      display: inline;
+    }
+
+    @media (max-width: 900px) {
+      .hero,
+      .result-grid,
+      .hero-result {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        min-height: auto;
+      }
+
+      .sidebar {
+        position: static;
+      }
+
+      .game-row {
+        grid-template-columns: 1fr;
+      }
+
+      .percent {
+        text-align: left;
+      }
+
+      .recommend-games,
+      .stats-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .app {
+        width: min(100% - 20px, 1180px);
+        padding-top: 18px;
+      }
+
+      .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .topbar-meta {
+        text-align: left;
+      }
+
+      h1 {
+        font-size: 42px;
+      }
+
+      .hero-copy p {
+        font-size: 16px;
+      }
+
+      .actions,
+      .mini-tier,
+      .profile-stats {
+        grid-template-columns: 1fr;
+        display: grid;
+      }
+
+      .btn {
+        width: 100%;
+      }
+
+      .section-title,
+      .recommend-head {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .achievement-title {
+        font-size: 24px;
+      }
+
+      .rare-rate strong {
+        font-size: 44px;
+      }
+
+      .hidden-mobile {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">R</div>
+        <div>
+          <div>RareRun</div>
+          <div class="muted small">Steam Achievement Analyzer</div>
+        </div>
+      </div>
+      <div class="topbar-meta">Sprint 1 Prototype · Dummy Data</div>
+    </header>
+
+    <main id="landing" class="screen active">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow">Achievement rarity scanner</div>
+          <h1>숨은 명작을 끝까지 해낸 성취를 숫자로 보여줍니다.</h1>
+          <p>
+            Steam 업적과 플레이 기록을 분석해 내 클리어 기록, 희귀 업적, 전체 게이머 기준 추정 상위 퍼센트를 한 화면에 정리합니다.
+          </p>
+          <div class="actions">
+            <button class="btn primary" type="button" data-screen="result">내 Steam 성취도 확인하기</button>
+            <button class="btn steam" type="button" data-screen="result">Steam 계정 연동</button>
+          </div>
+        </div>
+
+        <aside class="preview" aria-label="분석 결과 미리보기">
+          <div class="preview-head">
+            <div class="preview-title">샘플 분석 결과</div>
+            <div class="status">READY</div>
+          </div>
+          <div class="preview-body">
+            <div class="mini-profile">
+              <div class="avatar">S</div>
+              <div>
+                <strong>solo_clearer_91</strong>
+                <div class="muted small">최근 2주 플레이 18.4시간</div>
+              </div>
+            </div>
+            <div class="mini-tier">
+              <div class="metric">
+                <span class="muted small">Gamer Tier</span>
+                <strong>S</strong>
+              </div>
+              <div class="metric">
+                <span class="muted small">Estimated Top</span>
+                <strong>3.8%</strong>
+              </div>
+            </div>
+            <div class="preview-list">
+              <div class="preview-row">
+                <span>가장 희귀한 업적</span>
+                <strong>0.7%</strong>
+              </div>
+              <div class="preview-row">
+                <span>클리어 게임</span>
+                <strong>42개</strong>
+              </div>
+              <div class="preview-row">
+                <span>희귀 업적</span>
+                <strong>118개</strong>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <main id="result" class="screen">
+      <section class="result-grid">
+        <aside class="sidebar">
+          <div class="profile">
+            <div class="avatar">S</div>
+            <div>
+              <h2>solo_clearer_91</h2>
+              <div class="muted small">Steam 연동됨 · 공개 프로필</div>
+            </div>
+          </div>
+
+          <div class="tier-card">
+            <div class="tier-label">Gamer Tier</div>
+            <div class="tier-name">S Tier</div>
+            <div class="tier-score">Rarity Score 8,742</div>
+          </div>
+
+          <div class="profile-stats">
+            <div class="metric">
+              <span class="muted small">Estimated Top</span>
+              <strong>3.8%</strong>
+            </div>
+            <div class="metric">
+              <span class="muted small">총 플레이</span>
+              <strong>1,286h</strong>
+            </div>
+            <div class="metric">
+              <span class="muted small">클리어 게임</span>
+              <strong>42</strong>
+            </div>
+            <div class="metric">
+              <span class="muted small">희귀 업적</span>
+              <strong>118</strong>
+            </div>
+          </div>
+        </aside>
+
+        <section class="main-panel">
+          <div class="section-title">
+            <h2>분석 결과</h2>
+            <button class="btn" type="button" data-screen="landing">처음 화면</button>
+          </div>
+
+          <div class="hero-result">
+            <article class="achievement-card">
+              <span class="badge">Most Brag-worthy Achievement</span>
+              <div class="achievement-title">One Last Signal</div>
+              <div class="achievement-meta">
+                Outer Wilds · DLC 포함 100% 탐험 완료 후 해금<br />
+                잘 알려진 대작보다 작은 싱글플레이 게임에서 끝까지 파고든 기록에 높은 가중치를 부여했습니다.
+              </div>
+            </article>
+            <div class="rare-rate">
+              <div>
+                <div class="muted">글로벌 달성률</div>
+                <strong>0.7%</strong>
+                <div class="muted small">가장 희귀한 업적 기준</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span class="muted small">클리어한 게임 수</span>
+              <strong>42개</strong>
+            </div>
+            <div class="stat-card">
+              <span class="muted small">희귀 업적 수</span>
+              <strong>118개</strong>
+            </div>
+            <div class="stat-card">
+              <span class="muted small">최저 달성률</span>
+              <strong>0.7%</strong>
+            </div>
+          </div>
+
+          <div class="section-title">
+            <h2>게임별 성취도</h2>
+            <span class="badge">Steam Achievement Snapshot</span>
+          </div>
+
+          <div class="game-list">
+            <div class="game-row">
+              <div>
+                <div class="game-name">Outer Wilds</div>
+                <div class="game-sub">모든 엔딩 확인 · 희귀 업적 11개</div>
+              </div>
+              <strong>S</strong>
+              <div class="progress" aria-label="Outer Wilds 성취도 100%">
+                <span style="width: 100%"></span>
+              </div>
+              <div class="percent">100%</div>
+            </div>
+            <div class="game-row">
+              <div>
+                <div class="game-name">Return of the Obra Dinn</div>
+                <div class="game-sub">완전 추리 완료 · 희귀 업적 7개</div>
+              </div>
+              <strong>A+</strong>
+              <div class="progress" aria-label="Return of the Obra Dinn 성취도 92%">
+                <span style="width: 92%"></span>
+              </div>
+              <div class="percent">92%</div>
+            </div>
+            <div class="game-row">
+              <div>
+                <div class="game-name">Tunic</div>
+                <div class="game-sub">비밀 수집 중심 플레이 · 희귀 업적 9개</div>
+              </div>
+              <strong>A</strong>
+              <div class="progress" aria-label="Tunic 성취도 88%">
+                <span style="width: 88%"></span>
+              </div>
+              <div class="percent">88%</div>
+            </div>
+            <div class="game-row">
+              <div>
+                <div class="game-name">Signalis</div>
+                <div class="game-sub">하드 난이도 클리어 · 희귀 업적 5개</div>
+              </div>
+              <strong>B+</strong>
+              <div class="progress" aria-label="Signalis 성취도 76%">
+                <span style="width: 76%"></span>
+              </div>
+              <div class="percent">76%</div>
+            </div>
+          </div>
+
+          <section class="recommend-card">
+            <div class="recommend-head">
+              <h2>Sprint 2 · 게임 추천 예고</h2>
+              <span class="badge">Coming Soon</span>
+            </div>
+            <p>
+              보유 게임과 플레이 기록을 바탕으로 성향이 비슷한 사용자들이 많이 플레이한 게임을 추천할 예정입니다.
+              <span class="hidden-mobile">지금은 분석 결과 화면의 다음 단계가 어디로 확장되는지 보여주는 자리만 마련했습니다.</span>
+            </p>
+            <div class="recommend-games" aria-label="추천 게임 예고">
+              <div class="locked-game">
+                <strong>Recommendation Slot 01</strong>
+                <div class="small">탐험형 싱글플레이 취향 기반</div>
+              </div>
+              <div class="locked-game">
+                <strong>Recommendation Slot 02</strong>
+                <div class="small">희귀 업적 도전 성향 기반</div>
+              </div>
+              <div class="locked-game">
+                <strong>Recommendation Slot 03</strong>
+                <div class="small">클리어율 패턴 기반</div>
+              </div>
+            </div>
+          </section>
+        </section>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const screens = document.querySelectorAll(".screen");
+    const buttons = document.querySelectorAll("[data-screen]");
+
+    buttons.forEach((button) => {
+      button.addEventListener("click", () => {
+        const targetId = button.dataset.screen;
+        screens.forEach((screen) => {
+          screen.classList.toggle("active", screen.id === targetId);
+        });
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+  </script>
+</body>
+</html>

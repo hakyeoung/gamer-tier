@@ -1,0 +1,337 @@
+{
+  "document_type": "development_feature_packet",
+  "schema_version": "development-feature-packet/1",
+  "feature_definition_version": "0.10",
+  "dataset_role": "development_only",
+  "games": [
+    {
+      "appid": 3103780,
+      "name": "DRAPLINE",
+      "edition_scope": "원작 PC 단독 기본 육성 / 한 해의 먹이·활동 선택과 턴 전투. 기본 육성·일반 턴 전투만 검수. 특수 시나리오·난도·자동 진행과 명령 무시의 확률/조건·전체 계승표는 미검수.",
+      "dimensions": {
+        "D1": {
+          "description": "메뉴에서 먹이·육성 활동·장착 스킬을 고르고 전투 차례에 사용할 명령을 선택한다. 선택 후 행동 연출·효과 처리는 직접 이동이나 공격 타이밍 조작과 다르다.",
+          "status": "confirmed",
+          "scope": "원작 PC 단독 기본 육성 / 한 해의 먹이·활동 선택과 턴 전투",
+          "note": "기본 육성·일반 턴 전투만 검수. 특수 시나리오·난도·자동 진행과 명령 무시의 확률/조건·전체 계승표는 미검수. 확인된 핵심과 선택적 미검수 예외를 분리함.",
+          "evidence_ref": "stage2_3103780_D1"
+        },
+        "D2": {
+          "description": "먹이와 활동 선택으로 한 해의 육성을 진행하며, 전투 국면은 차례별 행동 선택으로 이루어진다. 비전투 달력과 전투 턴을 구분하고 전투의 일반 턴 선호만 연결한다.",
+          "status": "confirmed",
+          "scope": "원작 PC 단독 기본 육성 / 한 해의 먹이·활동 선택과 턴 전투",
+          "note": "기본 육성·일반 턴 전투만 검수. 특수 시나리오·난도·자동 진행과 명령 무시의 확률/조건·전체 계승표는 미검수. 확인된 핵심과 선택적 미검수 예외를 분리함.",
+          "evidence_ref": "stage2_3103780_D2"
+        },
+        "D3": {
+          "description": "한 해 동안 먹이와 활동을 선택해 신룡의 능력·성격을 성장시키고, 습득한 스킬 구성을 전투에 사용해 재앙에 맞선다. 선택한 육성과 교류가 전투 수단 및 이야기의 결말에 영향을 준다.",
+          "status": "confirmed",
+          "scope": "원작 PC 단독 기본 육성 / 한 해의 먹이·활동 선택과 턴 전투",
+          "note": "기본 육성·일반 턴 전투만 검수. 특수 시나리오·난도·자동 진행과 명령 무시의 확률/조건·전체 계승표는 미검수. 확인된 핵심과 선택적 미검수 예외를 분리함.",
+          "evidence_ref": "stage2_3103780_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "먹이를 선택해 신룡의 능력을 성장시키고 습득·장착한 공격·방어·회복·상태 효과 스킬을 조합한다. 보유한 모든 스킬이 항상 동시에 적용되거나 명령한 행동이 항상 실행된다고 확정하지 않는다.",
+            "status": "confirmed",
+            "scope": "원작 PC 단독 기본 육성 / 한 해의 먹이·활동 선택과 턴 전투",
+            "note": "기본 육성·일반 턴 전투만 검수. 특수 시나리오·난도·자동 진행과 명령 무시의 확률/조건·전체 계승표는 미검수. 확인된 핵심과 선택적 미검수 예외를 분리함.",
+            "evidence_ref": "stage2_3103780_D4"
+          },
+          "growth_operations": [
+            {
+              "id": "3103780_acquire",
+              "action": "acquire",
+              "targets": [
+                "skill"
+              ],
+              "phases": [
+                "in_run"
+              ],
+              "unit_id": "run",
+              "status": "confirmed",
+              "value": "먹이를 선택해 신룡의 능력을 성장시키고 습득·장착한 공격·방어·회복·상태 효과 스킬을 조합한다. 보유한 모든 스킬이 항상 동시에 적용되거나 명령한 행동이 항상 실행된다고 확정하지 않는다.",
+              "evidence_refs": [
+                "stage2_3103780_D4"
+              ],
+              "limits": [],
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "확인한 획득·선택으로 이후 사용 가능한 구성이 달라진다.",
+                  "evidence_refs": [
+                    "stage2_3103780_D4"
+                  ],
+                  "limits": []
+                }
+              ]
+            },
+            {
+              "id": "3103780_feed",
+              "action": "upgrade",
+              "targets": [
+                "character"
+              ],
+              "phases": [
+                "in_run"
+              ],
+              "unit_id": "run",
+              "status": "confirmed",
+              "value": "먹이를 선택해 신룡의 능력을 성장시킨다.",
+              "evidence_refs": [
+                "stage2_3103780_D4"
+              ],
+              "limits": [],
+              "results": [
+                {
+                  "type": "stat_change",
+                  "status": "confirmed",
+                  "value": "선택한 육성이 신룡의 능력 발전에 반영된다.",
+                  "evidence_refs": [
+                    "stage2_3103780_D4"
+                  ],
+                  "limits": [
+                    "각 먹이의 능력치·성격 변화 수치와 모든 분기는 미검수."
+                  ]
+                }
+              ]
+            }
+          ],
+          "unresolved_actions": [
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 성장 조작의 항목·적용·결과를 원자 단위로 확인하지 않음."
+              ]
+            },
+            {
+              "action": "remove_refine",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 성장 조작의 항목·적용·결과를 원자 단위로 확인하지 않음."
+              ]
+            }
+          ],
+          "configuration_context": [
+            {
+              "status": "confirmed",
+              "value": "먹이를 선택해 신룡의 능력을 성장시키고 습득·장착한 공격·방어·회복·상태 효과 스킬을 조합한다. 보유한 모든 스킬이 항상 동시에 적용되거나 명령한 행동이 항상 실행된다고 확정하지 않는다.",
+              "evidence_refs": [
+                "stage2_3103780_D4"
+              ],
+              "limits": []
+            }
+          ]
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "한 해의 육성을 반복해 다른 진행과 결말을 탐색한다. 시나리오·서사 해금과 능력치의 영구 계승은 다른 사실이며 모든 초기화·재시도 항목은 미검수.",
+            "status": "partial",
+            "scope": "원작 PC 단독 기본 육성 / 한 해의 먹이·활동 선택과 턴 전투",
+            "note": "기본 육성·일반 턴 전투만 검수. 특수 시나리오·난도·자동 진행과 명령 무시의 확률/조건·전체 계승표는 미검수. 확인된 핵심과 선택적 미검수 예외를 분리함.",
+            "evidence_ref": "stage2_3103780_D5"
+          },
+          "challenge_units": [
+            {
+              "id": "run",
+              "kind": "run",
+              "parent_unit_id": null,
+              "status": "confirmed",
+              "value": "한 해의 육성 선택과 전투를 진행하는 기본 도전.",
+              "evidence_refs": [
+                "stage2_3103780_D5"
+              ],
+              "limits": []
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "3103780_failure",
+              "trigger": "failure",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "이 종료 원인의 항목별 손실표는 미검수."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "이 종료 원인의 항목별 보존표는 미검수."
+                ]
+              }
+            },
+            {
+              "id": "3103780_new_attempt",
+              "trigger": "new_attempt",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "이 종료 원인의 항목별 손실표는 미검수."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "이 종료 원인의 항목별 보존표는 미검수."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [],
+          "progression": [],
+          "unresolved": [
+            {
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "모든 실패·포기·저장·특수 모드의 초기화와 계승은 확인하지 않음."
+              ]
+            }
+          ]
+        },
+        "D6A": {
+          "description": "이번 핵심 검수에서는 위험 정보 공개·패턴 학습·행동 유도의 원자 범위를 확정하지 않았다.",
+          "status": "unknown",
+          "scope": "원작 PC 단독 기본 육성 / 한 해의 먹이·활동 선택과 턴 전투",
+          "note": "기본 육성·일반 턴 전투만 검수. 특수 시나리오·난도·자동 진행과 명령 무시의 확률/조건·전체 계승표는 미검수. 미확인은 기능 부재를 뜻하지 않음.",
+          "evidence_ref": "stage2_3103780_D6A"
+        },
+        "D6B": {
+          "description": "이번 핵심 검수에서는 위험 정보 공개·패턴 학습·행동 유도의 원자 범위를 확정하지 않았다.",
+          "status": "unknown",
+          "scope": "원작 PC 단독 기본 육성 / 한 해의 먹이·활동 선택과 턴 전투",
+          "note": "기본 육성·일반 턴 전투만 검수. 특수 시나리오·난도·자동 진행과 명령 무시의 확률/조건·전체 계승표는 미검수. 미확인은 기능 부재를 뜻하지 않음.",
+          "evidence_ref": "stage2_3103780_D6B"
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "stage2_3103780_D1",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://www.gamescreed.com/reviews/drapline-review",
+      "locator": "menu-heavy raising; turn-based combat built around preparation",
+      "excerpt": "메뉴에서 먹이·육성 활동·장착 스킬을 고르고 전투 차례에 사용할 명령을 선택한다. 선택 후 행동 연출·효과 처리는 직접 이동이나 공격 타이밍 조작과 다르다.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "기본 육성·일반 턴 전투만 검수. 특수 시나리오·난도·자동 진행과 명령 무시의 확률/조건·전체 계승표는 미검수.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    },
+    {
+      "id": "stage2_3103780_D2",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://www.gamescreed.com/reviews/drapline-review",
+      "locator": "menu-heavy raising; turn-based combat built around preparation",
+      "excerpt": "먹이와 활동 선택으로 한 해의 육성을 진행하며, 전투 국면은 차례별 행동 선택으로 이루어진다. 비전투 달력과 전투 턴을 구분하고 전투의 일반 턴 선호만 연결한다.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "기본 육성·일반 턴 전투만 검수. 특수 시나리오·난도·자동 진행과 명령 무시의 확률/조건·전체 계승표는 미검수.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님.",
+        "대조 출처: https://store.steampowered.com/news/posts/?appids=3103780&enddate=1782736626&feed=steam_community_announcements ; Update Ver.0.9.2: turn counter starting at Turn 2"
+      ]
+    },
+    {
+      "id": "stage2_3103780_D3",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/3103780/DRAPLINE/",
+      "locator": "About This Game: raising, eating, skills, year and endings",
+      "excerpt": "한 해 동안 먹이와 활동을 선택해 신룡의 능력·성격을 성장시키고, 습득한 스킬 구성을 전투에 사용해 재앙에 맞선다. 선택한 육성과 교류가 전투 수단 및 이야기의 결말에 영향을 준다.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "기본 육성·일반 턴 전투만 검수. 특수 시나리오·난도·자동 진행과 명령 무시의 확률/조건·전체 계승표는 미검수.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    },
+    {
+      "id": "stage2_3103780_D4",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/3103780/DRAPLINE/",
+      "locator": "About This Game: raising, eating, skills, year and endings",
+      "excerpt": "먹이를 선택해 신룡의 능력을 성장시키고 습득·장착한 공격·방어·회복·상태 효과 스킬을 조합한다. 보유한 모든 스킬이 항상 동시에 적용되거나 명령한 행동이 항상 실행된다고 확정하지 않는다.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "기본 육성·일반 턴 전투만 검수. 특수 시나리오·난도·자동 진행과 명령 무시의 확률/조건·전체 계승표는 미검수.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님.",
+        "대조 출처: https://steamcommunity.com/app/3103780/allnews/?l=english ; Ver.1.0.0 and Ver.1.0.4: skill cooldowns, surrender, scenario unlocks"
+      ]
+    },
+    {
+      "id": "stage2_3103780_D5",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/3103780/DRAPLINE/",
+      "locator": "About This Game: raising, eating, skills, year and endings",
+      "excerpt": "한 해의 육성을 반복해 다른 진행과 결말을 탐색한다. 시나리오·서사 해금과 능력치의 영구 계승은 다른 사실이며 모든 초기화·재시도 항목은 미검수.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "기본 육성·일반 턴 전투만 검수. 특수 시나리오·난도·자동 진행과 명령 무시의 확률/조건·전체 계승표는 미검수.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님.",
+        "대조 출처: https://steamcommunity.com/app/3103780/allnews/?l=english ; Ver.1.0.0 and Ver.1.0.4: skill cooldowns, surrender, scenario unlocks"
+      ]
+    },
+    {
+      "id": "stage2_3103780_D6A",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/3103780/DRAPLINE/",
+      "locator": "About This Game: raising, eating, skills, year and endings",
+      "excerpt": "해당 원자 주장과 실제 정보 제공 범위는 이번 검수 대상에서 확정하지 않음.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "기본 육성·일반 턴 전투만 검수. 특수 시나리오·난도·자동 진행과 명령 무시의 확률/조건·전체 계승표는 미검수.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    },
+    {
+      "id": "stage2_3103780_D6B",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "url": "https://store.steampowered.com/app/3103780/DRAPLINE/",
+      "locator": "About This Game: raising, eating, skills, year and endings",
+      "excerpt": "해당 원자 주장과 실제 정보 제공 범위는 이번 검수 대상에서 확정하지 않음.",
+      "accessed_on": "2026-12-01",
+      "verification": "web_search_page_content",
+      "limits": [
+        "기본 육성·일반 턴 전투만 검수. 특수 시나리오·난도·자동 진행과 명령 무시의 확률/조건·전체 계승표는 미검수.",
+        "문서 읽기·의역이며 직접 플레이/영상 관찰/사용자 만족이 아님."
+      ]
+    }
+  ]
+}

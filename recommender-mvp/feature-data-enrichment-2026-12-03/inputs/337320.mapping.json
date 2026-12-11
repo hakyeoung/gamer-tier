@@ -1,0 +1,36 @@
+{
+  "document_type": "development_question_mapping_review",
+  "schema_version": "development-mapping-review/1",
+  "appid": 337320,
+  "feature_sha256": "adbbdf8647be69e20291a63f9463b48e9341cc8376a1a36b645292928c49e36a",
+  "bank_sha256": "30acbedc905f50cac89a0f23591cf12cc00535d006303dceac6a3ab916652253",
+  "reviews": [
+    {
+      "id": "reuse_Q02_a",
+      "target": {
+        "kind": "bank_facet",
+        "question_id": "Q02",
+        "facet_id": "Q02_a"
+      },
+      "disposition": "reuse_same_scope",
+      "semantic_text": "실시간으로 판단하고 반응하는 플레이",
+      "scope": "Beneath 지하 전투",
+      "reason": "기본 활성 전투·탐색에서 실시간 반응 범위만 연결. 조준·박자·전체 core·메뉴 정지로 확대하지 않음.",
+      "reviewer": {
+        "id": "codex",
+        "reference": "user-request:2026-12-03:D2-and-comparable-feature-enrichment"
+      },
+      "meaning_match": "same",
+      "scope_match": "same",
+      "basis": "documented_mechanic",
+      "claims": [
+        {
+          "dimension": "D2",
+          "evidence_ref": "enrich_337320_beneath_dev",
+          "scope": "Beneath 지하 전투",
+          "excerpt": "Beneath의 기본 PC 단독 전투·탐색은 경과 시간 속에서 이동·타격·회피로 대응한다. 한 층에 오래 머물면 Pursuer가 등장한다. Scenario 전용 시간 변형 옵션은 포함하지 않는다."
+        }
+      ]
+    }
+  ]
+}

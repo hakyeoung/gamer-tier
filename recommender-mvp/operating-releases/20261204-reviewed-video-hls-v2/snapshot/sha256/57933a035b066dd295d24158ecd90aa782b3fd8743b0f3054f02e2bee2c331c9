@@ -1,0 +1,122 @@
+{
+  "schema_version": "scoped-existing-game-feature-review/1",
+  "reviewed_on": "2026-11-16",
+  "appid": 1868140,
+  "name": "DAVE THE DIVER",
+  "dataset_role": "existing_development_game_review",
+  "default_feature_file_modified": false,
+  "holdout_overlap": "not_checked",
+  "scope": "DAVE THE DIVER 기본 PC 단독 출시기 일반 잠수·초밥집 메뉴 준비와 영업 서비스. 2023 PC 플레이 서술 및 공식 기본 제품 설명. 모든 메뉴·스토리 미니게임·후기 DLC 제외.",
+  "method": "기존 confirmed/partial 원문을 재사용하고 부족한 주장에 한해 공식 설명·개발자 패치 기록과 출처가 명확한 PC 플레이 서술을 문서 대조. 직접 실행·영상 프레임 관찰·최신 설치판 시험을 수행했다고 주장하지 않음.",
+  "sources": [
+    {
+      "id": "dave_store",
+      "kind": "official_product_description",
+      "url": "https://store.steampowered.com/app/1868140/DAVE_THE_DIVER/?l=english",
+      "accessed_on": "2026-11-16",
+      "locator": "About This Game: exploration/restaurant; weapons; equipment; oxygen loss",
+      "supports": [
+        "D2의 기본 잠수/영업 국면 정체성",
+        "기존 D1·D3·D4·D5의 한정 사실 대조"
+      ],
+      "limits": "소개만으로 식당 서비스 시간이나 모든 실패 손실을 확정하지 않음. DLC/미니게임은 본 리뷰 범위에 가져오지 않음."
+    },
+    {
+      "id": "dave_pc_play",
+      "kind": "firsthand_pc_play_description",
+      "url": "https://www.pcgamer.com/dave-the-diver-review/",
+      "accessed_on": "2026-11-16",
+      "locator": "12 July 2023 PC review / morning and afternoon dives / oxygen and escaping sharks / evening menu and Diner Dash-style service",
+      "supports": [
+        "D2 잠수의 실시간 반응",
+        "D2 준비와 영업 서비스 구별",
+        "기존 D3 활동 루프 대조"
+      ],
+      "limits": "문서에 명시한 기본 PC 서비스 루프만 사용. 모든 메뉴의 배경 정지·정확한 마감 시간·직원 자동화 비중·미니게임의 시간 규칙은 미확인."
+    }
+  ],
+  "facts": {
+    "D2": {
+      "description": "기본 잠수에서는 물고기·위험에 맞춰 직접 이동·포획·탈출하는 실시간 반응을 수행한다. 저녁에는 메뉴를 준비한 뒤 손님에게 음식을 전달하는 시간 대응형 영업 서비스를 진행한다. 낮/밤의 일정 구분과 실제 잠수·영업 중 반응 시간 구조는 서로 다른 개념이다.",
+      "status": "confirmed",
+      "scope": "기본 PC 단독 일반 잠수의 이동·어획·위험 대응 / 초밥집 메뉴 준비와 영업 서비스의 단계 구분",
+      "note": "출시기 PC 플레이 서술에서 잠수와 영업 서비스의 시간 대응을 확인. 메뉴를 연 동안 배경이 정지하는지·정확한 영업 길이·모든 미니게임/DLC 시간 규칙은 미확인. 낮 잠수의 일반 선호 매핑을 식당 서비스 선호로 자동 확장하지 않음.",
+      "evidence_ref": "pilot_v2_1868140_D2_20261116"
+    }
+  },
+  "evidence_support": {
+    "D2": {
+      "source_ids": [
+        "dave_store",
+        "dave_pc_play"
+      ],
+      "method": "document_read",
+      "decision": "기존 핵심 안에 섞인 낮/밤 주기와 잠수/영업 반응을 구분. 식당 서비스 국면은 확인하고 메뉴 내부 정지 규칙은 별도 미확인으로 보존."
+    }
+  },
+  "unknowns": [
+    "D4의 장비 업그레이드/제작은 기존 partial과 원자 레코드 상태 유지. 장기 업그레이드를 런별 조합 빌드·성장 노가다 필수로 해석하지 않음.",
+    "D5의 개별 잠수/캠페인을 분리하고 산소 실패·포기 손실 레코드를 합치거나 추정하지 않음.",
+    "D6A HUD와 D6B 탐험 발견의 기존 partial 유지. 미발견 정보 공개/적 행동 예고를 새로 생성하지 않음."
+  ],
+  "decision": {
+    "reviewer": "Codex",
+    "state": "accepted_for_existing_base_pilot_scope",
+    "authority": "User request: minimum ten recommendable games; existing objective-review workflow",
+    "new_catalog_admission": false,
+    "external_isolation_clearance_issued": false
+  },
+  "previous_facts": {
+    "D2": {
+      "description": "낮 탐사·채집과 밤 식당 운영이 주기적으로 교대함. 잠수의 실시간 반응 요소는 있지만 메뉴·식당 운영의 시간 규칙은 현재 소개로 확정 불가.",
+      "status": "partial",
+      "scope": "낮/밤 루프",
+      "note": "—",
+      "evidence_ref": "v09_1868140_D2"
+    }
+  },
+  "dimension_audit": {
+    "D1": {
+      "disposition": "reuse_original_without_state_change",
+      "previous_status": "confirmed",
+      "current_status": "confirmed",
+      "record_details_modified": false
+    },
+    "D2": {
+      "disposition": "reviewed_core_claim",
+      "previous_status": "partial",
+      "current_status": "confirmed",
+      "record_details_modified": false
+    },
+    "D3": {
+      "disposition": "reuse_original_without_state_change",
+      "previous_status": "confirmed",
+      "current_status": "confirmed",
+      "record_details_modified": false
+    },
+    "D4": {
+      "disposition": "reuse_original_without_state_change",
+      "previous_status": "partial",
+      "current_status": "partial",
+      "record_details_modified": false
+    },
+    "D5": {
+      "disposition": "reuse_original_without_state_change",
+      "previous_status": "partial",
+      "current_status": "partial",
+      "record_details_modified": false
+    },
+    "D6A": {
+      "disposition": "reuse_original_without_state_change",
+      "previous_status": "partial",
+      "current_status": "partial",
+      "record_details_modified": false
+    },
+    "D6B": {
+      "disposition": "reuse_original_without_state_change",
+      "previous_status": "partial",
+      "current_status": "partial",
+      "record_details_modified": false
+    }
+  }
+}

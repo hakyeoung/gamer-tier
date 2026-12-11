@@ -1,0 +1,36 @@
+{
+  "document_type": "development_question_mapping_review",
+  "schema_version": "development-mapping-review/1",
+  "appid": 2607060,
+  "feature_sha256": "9f4e90989071349576d1ef29ad0cdf72f2015a09cc6e66730735b5b00697daad",
+  "bank_sha256": "30acbedc905f50cac89a0f23591cf12cc00535d006303dceac6a3ab916652253",
+  "reviews": [
+    {
+      "id": "reuse_Q02_a",
+      "target": {
+        "kind": "bank_facet",
+        "question_id": "Q02",
+        "facet_id": "Q02_a"
+      },
+      "disposition": "reuse_same_scope",
+      "semantic_text": "실시간으로 판단하고 반응하는 플레이",
+      "scope": "기본 PC 솔로 Survival / 인간 식민지의 활성 운영·방어",
+      "reason": "검수한 같은 국면의 조작/시간 의미만 현재 질문과 연결한다. 게임 전체 호감·세부 경험 만족을 추론하지 않는다.",
+      "reviewer": {
+        "id": "codex",
+        "reference": "user-request:2026-12-01:development-thirty-stage-one"
+      },
+      "meaning_match": "same",
+      "scope_match": "same",
+      "basis": "documented_mechanic",
+      "claims": [
+        {
+          "dimension": "D2",
+          "evidence_ref": "stage1_2607060_D2",
+          "excerpt": "활성 운영과 전투는 실시간으로 진행되어 접근하는 적 무리와 식민지 상태에 대응한다. 일시정지 기능과 실시간 활성 진행을 구분하며 정지 중 모든 명령의 예약 가능성은 미검수.",
+          "scope": "기본 PC 솔로 Survival / 인간 식민지의 활성 운영·방어"
+        }
+      ]
+    }
+  ]
+}

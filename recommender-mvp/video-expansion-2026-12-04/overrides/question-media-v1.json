@@ -1,0 +1,2633 @@
+{
+  "schema_version": "question-media-registry/1",
+  "version": "steam-reviewed-seventeen-local-2026-12-04/1",
+  "approval": "user-request:2026-12-04:local-review-only",
+  "holdout_overlap": "not_checked",
+  "videos": [
+    {
+      "id": "steam:1942280:580841",
+      "appid": 1942280,
+      "legacy_movie_id": 256954513,
+      "title": "Brotato · 공식 Steam 영상",
+      "title_status": "descriptive_display_title",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://store.steampowered.com/app/1942280/?l=english&cc=us",
+      "source_url": "https://store.steampowered.com/app/1942280/?l=english&cc=us",
+      "fallback_url": "https://store.steampowered.com/app/1942280/?l=english&cc=us",
+      "playback_url": "https://cdn.akamai.steamstatic.com/steam/apps/256954513/movie480.mp4",
+      "poster_url": "https://cdn.akamai.steamstatic.com/steam/apps/256954513/movie.293x165.jpg",
+      "duration": 59.983333,
+      "edition": "기본판의 플레이 예시 · 세부 판본과 입력 설정은 영상 한계 참조",
+      "reviewed_on": "2026-11-30",
+      "registration": {
+        "url": "https://store.steampowered.com/app/1942280/?l=english&cc=us",
+        "streaming_id": "580841",
+        "document": "video-review-2026-11-30/sources/1942280-carousel.json"
+      },
+      "limitation": "영상에는 이동과 전투가 보이지만 자동 발사 설정이나 웨이브 사이 상점은 충분히 보이지 않아요."
+    },
+    {
+      "id": "steam:881100:318644",
+      "appid": 881100,
+      "legacy_movie_id": 256804553,
+      "title": "Noita · 1.0 Launch Trailer",
+      "title_status": "existing_display_title",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://www.youtube.com/watch?v=0cDkmQ0F0Jw",
+      "source_url": "https://noitagame.com/press/",
+      "fallback_url": "https://store.steampowered.com/app/881100/?l=english&cc=us",
+      "playback_url": "https://cdn.akamai.steamstatic.com/steam/apps/256804553/movie480.mp4",
+      "poster_url": "https://cdn.akamai.steamstatic.com/steam/apps/256804553/movie.293x165.jpg",
+      "duration": 110,
+      "edition": "Noita 1.0 출시기 PC 기본 플레이 · 현행판/모드 전체 검증 아님",
+      "reviewed_on": "2026-11-30",
+      "registration": {
+        "url": "https://store.steampowered.com/app/881100/?l=english&cc=us",
+        "streaming_id": "318644",
+        "document": "video-review-2026-11-30/sources/881100-carousel.json"
+      },
+      "limitation": "다른 환경의 짧은 장면들입니다. 메뉴의 시간 규칙이나 모든 주문의 효과를 보여 주지는 않아요."
+    },
+    {
+      "id": "steam:247080:50166",
+      "appid": 247080,
+      "legacy_movie_id": 256659755,
+      "title": "Crypt of the NecroDancer · 공식 Steam 영상",
+      "title_status": "descriptive_display_title",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://store.steampowered.com/app/247080/?l=english&cc=us",
+      "source_url": "https://store.steampowered.com/app/247080/?l=english&cc=us",
+      "fallback_url": "https://store.steampowered.com/app/247080/?l=english&cc=us",
+      "playback_url": "https://cdn.akamai.steamstatic.com/steam/apps/256659755/movie480.mp4",
+      "poster_url": "https://cdn.akamai.steamstatic.com/steam/apps/256659755/movie.293x165.jpg",
+      "duration": 71.196125,
+      "edition": "기본판의 플레이 예시 · 세부 판본과 입력 설정은 영상 한계 참조",
+      "reviewed_on": "2026-11-30",
+      "registration": {
+        "url": "https://store.steampowered.com/app/247080/?l=english&cc=us",
+        "streaming_id": "50166",
+        "document": "video-review-2026-11-30/sources/247080-carousel.json"
+      },
+      "limitation": "박자 표시와 이동을 보여 주는 짧은 예시예요. 음악과 실제 입력의 정확한 동기, 개인별 조작 부담까지 확인한 영상은 아니에요."
+    },
+    {
+      "id": "steam:247080:34811",
+      "appid": 247080,
+      "legacy_movie_id": 2038794,
+      "title": "Crypt of the NecroDancer · 공식 Steam 영상",
+      "title_status": "descriptive_display_title",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://store.steampowered.com/app/247080/?l=english&cc=us",
+      "source_url": "https://store.steampowered.com/app/247080/?l=english&cc=us",
+      "fallback_url": "https://store.steampowered.com/app/247080/?l=english&cc=us",
+      "playback_url": "https://cdn.akamai.steamstatic.com/steam/apps/2038794/movie480.mp4",
+      "poster_url": "https://cdn.akamai.steamstatic.com/steam/apps/2038794/movie.293x165.jpg",
+      "duration": 462.378583,
+      "edition": "공식 제작 다큐 · 전체에는 인터뷰와 제작 자료도 포함돼요.",
+      "reviewed_on": "2026-11-30",
+      "registration": {
+        "url": "https://store.steampowered.com/app/247080/?l=english&cc=us",
+        "streaming_id": "34811",
+        "document": "video-review-2026-11-30/sources/247080-carousel.json"
+      },
+      "limitation": "박자 표시와 이동을 보여 주는 짧은 예시예요. 음악과 실제 입력의 정확한 동기, 개인별 조작 부담까지 확인한 영상은 아니에요."
+    },
+    {
+      "id": "steam:2379780:581550014",
+      "appid": 2379780,
+      "legacy_movie_id": 257198110,
+      "title": "Balatro · 공식 Steam 영상",
+      "title_status": "descriptive_display_title",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://store.steampowered.com/app/2379780/?l=english&cc=us",
+      "source_url": "https://store.steampowered.com/app/2379780/?l=english&cc=us",
+      "fallback_url": "https://store.steampowered.com/app/2379780/?l=english&cc=us",
+      "playback_url": "https://cdn.akamai.steamstatic.com/steam/apps/257198110/movie480.mp4",
+      "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257198110/8a0ee295b28d9650b4176336600ef70c204209a0/movie_600x337.jpg?t=1759138871",
+      "duration": 38.666667,
+      "edition": "기본판의 플레이 예시 · 세부 판본과 입력 설정은 영상 한계 참조",
+      "reviewed_on": "2026-11-30",
+      "registration": {
+        "url": "https://store.steampowered.com/app/2379780/?l=english&cc=us",
+        "streaming_id": "581550014",
+        "document": "video-review-2026-11-30/sources/2379780-carousel.json"
+      },
+      "limitation": "점수 처리와 카드 효과의 예시예요. 낼 카드·버릴 카드와 조커를 고르는 전체 과정은 질문 설명을 함께 읽어 주세요."
+    },
+    {
+      "id": "steam:646570:205320",
+      "appid": 646570,
+      "legacy_movie_id": 256740869,
+      "title": "Slay the Spire · 공식 Steam 영상",
+      "title_status": "descriptive_display_title",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://store.steampowered.com/app/646570/?l=english&cc=us",
+      "source_url": "https://store.steampowered.com/app/646570/?l=english&cc=us",
+      "fallback_url": "https://store.steampowered.com/app/646570/?l=english&cc=us",
+      "playback_url": "https://cdn.akamai.steamstatic.com/steam/apps/256740869/movie480.mp4",
+      "poster_url": "https://cdn.akamai.steamstatic.com/steam/apps/256740869/movie.293x165.jpg",
+      "duration": 96,
+      "edition": "기본판의 플레이 예시 · 세부 판본과 입력 설정은 영상 한계 참조",
+      "reviewed_on": "2026-11-30",
+      "registration": {
+        "url": "https://store.steampowered.com/app/646570/?l=english&cc=us",
+        "streaming_id": "205320",
+        "document": "video-review-2026-11-30/sources/646570-carousel.json"
+      },
+      "limitation": "경로와 카드 전투를 따로 보여 주는 표본이에요. 한 번의 도전이 끊김 없이 이어지는 영상은 아니에요."
+    },
+    {
+      "id": "steam:590380:89558",
+      "appid": 590380,
+      "legacy_movie_id": 256679224,
+      "title": "Into the Breach · 공식 Steam 영상",
+      "title_status": "descriptive_display_title",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://store.steampowered.com/app/590380/?l=english&cc=us",
+      "source_url": "https://store.steampowered.com/app/590380/?l=english&cc=us",
+      "fallback_url": "https://store.steampowered.com/app/590380/?l=english&cc=us",
+      "playback_url": "https://cdn.akamai.steamstatic.com/steam/apps/256679224/movie480.mp4",
+      "poster_url": "https://cdn.akamai.steamstatic.com/steam/apps/256679224/movie.293x165.jpg",
+      "duration": 70.537133,
+      "edition": "기본판의 플레이 예시 · 세부 판본과 입력 설정은 영상 한계 참조",
+      "reviewed_on": "2026-11-30",
+      "registration": {
+        "url": "https://store.steampowered.com/app/590380/?l=english&cc=us",
+        "streaming_id": "89558",
+        "document": "video-review-2026-11-30/sources/590380-carousel.json"
+      },
+      "limitation": "특정 전장의 위치 선택과 밀기 예시예요. 모든 섬과 임무의 환경을 보여 주지는 않아요."
+    },
+    {
+      "id": "steam:262060:50503",
+      "appid": 262060,
+      "legacy_movie_id": 256659907,
+      "title": "Darkest Dungeon® · 공식 Steam 영상",
+      "title_status": "descriptive_display_title",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://store.steampowered.com/app/262060/?l=english&cc=us",
+      "source_url": "https://store.steampowered.com/app/262060/?l=english&cc=us",
+      "fallback_url": "https://store.steampowered.com/app/262060/?l=english&cc=us",
+      "playback_url": "https://cdn.akamai.steamstatic.com/steam/apps/256659907/movie480.mp4",
+      "poster_url": "https://cdn.akamai.steamstatic.com/steam/apps/256659907/movie.293x165.jpg",
+      "duration": 72.138733,
+      "edition": "기본판의 플레이 예시 · 세부 판본과 입력 설정은 영상 한계 참조",
+      "reviewed_on": "2026-11-30",
+      "registration": {
+        "url": "https://store.steampowered.com/app/262060/?l=english&cc=us",
+        "streaming_id": "50503",
+        "document": "video-review-2026-11-30/sources/262060-carousel.json"
+      },
+      "limitation": "파티 기술과 마을 치료의 일부 모습이에요. 모집·훈련·보급과 스트레스 관리 전체는 질문 설명을 함께 읽어 주세요."
+    },
+    {
+      "id": "steam:266510:31507",
+      "appid": 266510,
+      "legacy_movie_id": 2037285,
+      "title": "Hand of Fate · 1.0 Release Trailer",
+      "title_status": "existing_display_title",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://cdn.akamai.steamstatic.com/steam/apps/2037285/movie480.mp4",
+      "source_url": "https://www.defiantdev.com/hof1.html",
+      "fallback_url": "https://store.steampowered.com/app/266510/?l=english&cc=us",
+      "playback_url": "https://cdn.akamai.steamstatic.com/steam/apps/2037285/movie480.mp4",
+      "poster_url": "https://cdn.akamai.steamstatic.com/steam/apps/2037285/movie.293x165.jpg",
+      "duration": 58.425033,
+      "edition": "Hand of Fate 원작 1.0 출시 영상 · 기본 카드 모험/액션 전투",
+      "reviewed_on": "2026-11-30",
+      "registration": {
+        "url": "https://store.steampowered.com/app/266510/?l=english&cc=us",
+        "streaming_id": "31507",
+        "document": "video-review-2026-11-30/sources/266510-carousel.json"
+      },
+      "limitation": "카드 화면과 3D 교전을 편집한 예고편이에요. 한 만남의 연속 전환이나 직접 반격·회피 입력을 모두 보여 주지는 않아요."
+    },
+    {
+      "id": "steam:1868140:582632",
+      "appid": 1868140,
+      "legacy_movie_id": 256955530,
+      "title": "DAVE THE DIVER · 공식 Steam 영상",
+      "title_status": "descriptive_display_title",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://store.steampowered.com/app/1868140/?l=english&cc=us",
+      "source_url": "https://store.steampowered.com/app/1868140/?l=english&cc=us",
+      "fallback_url": "https://store.steampowered.com/app/1868140/?l=english&cc=us",
+      "playback_url": "https://cdn.akamai.steamstatic.com/steam/apps/256955530/movie480.mp4",
+      "poster_url": "https://cdn.akamai.steamstatic.com/steam/apps/256955530/movie.293x165.jpg",
+      "duration": 62.4,
+      "edition": "기본판의 플레이 예시 · 세부 판본과 입력 설정은 영상 한계 참조",
+      "reviewed_on": "2026-11-30",
+      "registration": {
+        "url": "https://store.steampowered.com/app/1868140/?l=english&cc=us",
+        "streaming_id": "582632",
+        "document": "video-review-2026-11-30/sources/1868140-carousel.json"
+      },
+      "limitation": "포획·위험 대응과 식당 음료 서비스의 예시예요. 음식 서빙 전체와 어획·수익·장비 강화의 연결은 질문 설명을 함께 읽어 주세요."
+    },
+    {
+      "id": "steam:588650:231061",
+      "appid": 588650,
+      "legacy_movie_id": 256755089,
+      "title": "Dead Cells · 공식 Steam 영상",
+      "title_status": "descriptive_display_title",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://store.steampowered.com/app/588650/?l=english&cc=us",
+      "source_url": "https://store.steampowered.com/app/588650/?l=english&cc=us",
+      "fallback_url": "https://store.steampowered.com/app/588650/?l=english&cc=us",
+      "playback_url": "https://cdn.akamai.steamstatic.com/steam/apps/256755089/movie480.mp4",
+      "poster_url": "https://cdn.akamai.steamstatic.com/steam/apps/256755089/movie.293x165.jpg",
+      "duration": 56.166667,
+      "edition": "기본판의 플레이 예시 · 세부 판본과 입력 설정은 영상 한계 참조",
+      "reviewed_on": "2026-11-30",
+      "registration": {
+        "url": "https://store.steampowered.com/app/588650/?l=english&cc=us",
+        "streaming_id": "231061",
+        "document": "video-review-2026-11-30/sources/588650-carousel.json"
+      },
+      "limitation": "횡스크롤 이동과 교전 예시예요. 정확한 구르기 입력·무적 판정과 지역 분기를 모두 보여 주지는 않아요."
+    },
+    {
+      "id": "steam:692890:625583",
+      "appid": 692890,
+      "legacy_movie_id": 256979928,
+      "title": "Roboquest · 공식 Steam 영상",
+      "title_status": "descriptive_display_title",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://store.steampowered.com/app/692890/?l=english&cc=us",
+      "source_url": "https://store.steampowered.com/app/692890/?l=english&cc=us",
+      "fallback_url": "https://store.steampowered.com/app/692890/?l=english&cc=us",
+      "playback_url": "https://cdn.akamai.steamstatic.com/steam/apps/256979928/movie480.mp4",
+      "poster_url": "https://cdn.akamai.steamstatic.com/steam/apps/256979928/movie.293x165.jpg",
+      "duration": 81.833333,
+      "edition": "기본판의 플레이 예시 · 세부 판본과 입력 설정은 영상 한계 참조",
+      "reviewed_on": "2026-11-30",
+      "registration": {
+        "url": "https://store.steampowered.com/app/692890/?l=english&cc=us",
+        "streaming_id": "625583",
+        "document": "video-review-2026-11-30/sources/692890-carousel.json"
+      },
+      "limitation": "직접 조준·사격·이동의 예시예요. 짧은 컷만으로 점프와 파워슬라이드의 입력을 정확히 구분하기는 어려워요."
+    },
+    {
+      "id": "steam:1102190:283371",
+      "appid": 1102190,
+      "legacy_movie_id": 256784313,
+      "title": "Monster Train · 공식 Steam 영상",
+      "title_status": "descriptive_display_title",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://store.steampowered.com/app/1102190/?l=english&cc=us",
+      "source_url": "https://store.steampowered.com/app/1102190/?l=english&cc=us",
+      "fallback_url": "https://store.steampowered.com/app/1102190/?l=english&cc=us",
+      "playback_url": "https://cdn.akamai.steamstatic.com/steam/apps/256784313/movie480.mp4",
+      "poster_url": "https://cdn.akamai.steamstatic.com/steam/apps/256784313/movie.293x165.jpg",
+      "duration": 61.377983,
+      "edition": "기본판의 플레이 예시 · 세부 판본과 입력 설정은 영상 한계 참조",
+      "reviewed_on": "2026-11-30",
+      "registration": {
+        "url": "https://store.steampowered.com/app/1102190/?l=english&cc=us",
+        "streaming_id": "283371",
+        "document": "video-review-2026-11-30/sources/1102190-carousel.json"
+      },
+      "limitation": "한 층의 위치 선택·소환과 다층 교전의 예시예요. 모든 층 선택과 앞뒤 배치에 따른 피격 결과를 비교하는 영상은 아니에요."
+    },
+    {
+      "id": "steam:2726450:666147",
+      "appid": 2726450,
+      "legacy_movie_id": 257003111,
+      "title": "Windowkill · windowkill 3.0 trailer",
+      "title_status": "store-provided",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://store.steampowered.com/app/2726450/?l=english&cc=us",
+      "source_url": "https://store.steampowered.com/app/2726450/?l=english&cc=us",
+      "fallback_url": "https://store.steampowered.com/app/2726450/?l=english&cc=us",
+      "playback_url": "https://cdn.akamai.steamstatic.com/steam/apps/257003111/movie480.mp4",
+      "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257003111/movie.293x165.jpg?t=1708729522",
+      "duration": 73.383333,
+      "edition": "기본 PC 솔로 / 활성 기본 캐릭터 전투",
+      "reviewed_on": "2026-12-04",
+      "registration": {
+        "url": "https://store.steampowered.com/app/2726450/?l=english&cc=us",
+        "streaming_id": "666147",
+        "document": "video-expansion-2026-12-04/sources/2726450-carousel.json"
+      },
+      "limitation": "3.0 공식 영상의 짧은 예시예요. 실제 클릭 입력과 모든 캐릭터의 조작 설정을 녹화한 것은 아니에요. 별도 적 창은 멀티플레이의 증거로 사용하지 않아요."
+    },
+    {
+      "id": "steam:2062430:1468607397",
+      "appid": 2062430,
+      "legacy_movie_id": 257214473,
+      "title": "BALL x PIT · Launch Trailer",
+      "title_status": "store-provided",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://store.steampowered.com/app/2062430/?l=english&cc=us",
+      "source_url": "https://store.steampowered.com/app/2062430/?l=english&cc=us",
+      "fallback_url": "https://store.steampowered.com/app/2062430/?l=english&cc=us",
+      "playback_url": "https://video.fastly.steamstatic.com/store_trailers/2062430/1468607397/3585842f9abc41bbf0614701445cbee64394480b/1759954499/hls_264_master.m3u8?t=1760647671",
+      "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257214473/159a88e0d706d0158f20895804a0046e730fb463/movie_600x337.jpg?t=1760647671",
+      "duration": 103.266667,
+      "edition": "원작 PC 솔로 / 기본 실시간 사냥꾼 전투·New Ballbylon",
+      "reviewed_on": "2026-12-04",
+      "registration": {
+        "url": "https://store.steampowered.com/app/2062430/?l=english&cc=us",
+        "streaming_id": "1468607397",
+        "document": "video-expansion-2026-12-04/sources/2062430-carousel.json"
+      },
+      "limitation": "기본 출시 영상의 짧은 전투·배치 예시예요. 모든 공의 발사 설정과 자원 생산 전 과정을 보여 주지는 않아요."
+    },
+    {
+      "id": "steam:4314560:1550106659",
+      "appid": 4314560,
+      "legacy_movie_id": 257274739,
+      "title": "Cartapli : Fold Quest · Official Gameplay Trailer",
+      "title_status": "store-provided",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://store.steampowered.com/app/4314560/?l=english&cc=us",
+      "source_url": "https://store.steampowered.com/app/4314560/?l=english&cc=us",
+      "fallback_url": "https://store.steampowered.com/app/4314560/?l=english&cc=us",
+      "playback_url": "https://video.fastly.steamstatic.com/store_trailers/4314560/1550106659/19954342251ec9a7f1c711902b7e7feeeacb5587/1769617604/hls_264_master.m3u8?t=1769618286",
+      "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257274739/246bc4b56af77350800894d5b66dbc7616e359af/movie_600x337.jpg?t=1769618286",
+      "duration": 50,
+      "edition": "기본 PC 솔로 / 종이접기 턴 전투",
+      "reviewed_on": "2026-12-04",
+      "registration": {
+        "url": "https://store.steampowered.com/app/4314560/?l=english&cc=us",
+        "streaming_id": "1550106659",
+        "document": "video-expansion-2026-12-04/sources/4314560-carousel.json"
+      },
+      "limitation": "접기 전후 화면의 예시예요. 모든 턴 규칙·제한시간과 보상 조합은 영상만으로 확정하지 않아요."
+    },
+    {
+      "id": "steam:2607060:530819077",
+      "appid": 2607060,
+      "legacy_movie_id": 257429817,
+      "title": "From Glory To Goo · Early Access Gameplay Trailer",
+      "title_status": "store-provided",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://store.steampowered.com/app/2607060/?l=english&cc=us",
+      "source_url": "https://store.steampowered.com/app/2607060/?l=english&cc=us",
+      "fallback_url": "https://store.steampowered.com/app/2607060/?l=english&cc=us",
+      "playback_url": "https://video.fastly.steamstatic.com/store_trailers/2607060/530819077/ccb5eefdc869250dd4708f40abf13b531e17b599/1790252554/hls_264_master.m3u8?t=1790253399",
+      "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257429817/3f0780f085f9aee9e84844a28ebbf1e37103baae/movie_600x337.jpg?t=1790253399",
+      "duration": 59.95,
+      "edition": "기본 PC 솔로 Survival / 인간 식민지의 활성 운영·방어",
+      "reviewed_on": "2026-12-04",
+      "registration": {
+        "url": "https://store.steampowered.com/app/2607060/?l=english&cc=us",
+        "streaming_id": "530819077",
+        "document": "video-expansion-2026-12-04/sources/2607060-carousel.json"
+      },
+      "limitation": "Early Access 공식 영상의 기본 식민지 예시예요. 모든 연구·모집 입력과 일시정지 규칙은 확인한 범위가 아니에요."
+    },
+    {
+      "id": "steam:4957110:1383698964",
+      "appid": 4957110,
+      "legacy_movie_id": 257375275,
+      "title": "群侠传：幸存者 · 试玩招募宣传片",
+      "title_status": "store-provided",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://store.steampowered.com/app/4957110/?l=english&cc=us",
+      "source_url": "https://store.steampowered.com/app/4957110/?l=english&cc=us",
+      "fallback_url": "https://store.steampowered.com/app/4957110/?l=english&cc=us",
+      "playback_url": "https://video.fastly.steamstatic.com/store_trailers/4957110/1383698964/51d5540fe34085b1755b4a04900042592b05e76b/1786088745/hls_264_master.m3u8?t=1786428602",
+      "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257375275/fea0684a1bf826c2057625751c76478fcecc569f/movie_600x337.jpg?t=1786428602",
+      "duration": 46.6466,
+      "edition": "기본 PC 솔로 / 20 웨이브와 웨이브 사이 구성",
+      "reviewed_on": "2026-12-04",
+      "registration": {
+        "url": "https://store.steampowered.com/app/4957110/?l=english&cc=us",
+        "streaming_id": "1383698964",
+        "document": "video-expansion-2026-12-04/sources/4957110-carousel.json"
+      },
+      "limitation": "전투와 구성 화면의 예시예요. 20웨이브 전체·자동 발동 순서와 직접 대시 입력까지 확인한 영상은 아니에요."
+    },
+    {
+      "id": "steam:3444020:31202219",
+      "appid": 3444020,
+      "legacy_movie_id": 257164736,
+      "title": "Demonic Mahjong · PV",
+      "title_status": "store-provided",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://store.steampowered.com/app/3444020/?l=english&cc=us",
+      "source_url": "https://store.steampowered.com/app/3444020/?l=english&cc=us",
+      "fallback_url": "https://store.steampowered.com/app/3444020/?l=english&cc=us",
+      "playback_url": "https://cdn.akamai.steamstatic.com/steam/apps/257164736/movie480.mp4",
+      "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257164736/c3d2a3384c9b6aadd460f3dcf5a104448e0ba238/movie_600x337.jpg?t=1751522167",
+      "duration": 91.533333,
+      "edition": "기본 PC 단독 / 수동 마작 보스전·경로",
+      "reviewed_on": "2026-12-04",
+      "registration": {
+        "url": "https://store.steampowered.com/app/3444020/?l=english&cc=us",
+        "streaming_id": "31202219",
+        "document": "video-expansion-2026-12-04/sources/3444020-carousel.json"
+      },
+      "limitation": "패와 점수 처리의 예시예요. 실제 버림패 입력·모든 스킬과 일반 대전 마작 규칙 전체를 입증하지는 않아요."
+    },
+    {
+      "id": "steam:3103780:585729298",
+      "appid": 3103780,
+      "legacy_movie_id": 257433362,
+      "title": "DRAPLINE · Steam 공식 영상 #1 (제목 미제공)",
+      "title_status": "descriptive_display_title",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://store.steampowered.com/app/3103780/?l=english&cc=us",
+      "source_url": "https://store.steampowered.com/app/3103780/?l=english&cc=us",
+      "fallback_url": "https://store.steampowered.com/app/3103780/?l=english&cc=us",
+      "playback_url": "https://video.fastly.steamstatic.com/store_trailers/3103780/585729298/9cf9b2bd04ce6712e3c6fcaa206d64f8d4d826ec/1790743189/hls_264_master.m3u8?t=1790743651",
+      "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257433362/6ed04c418af11d3092b530e468ca5930acbb5d1f/movie_600x337.jpg?t=1790743651",
+      "duration": 85.051633,
+      "edition": "원작 PC 단독 기본 육성 / 한 해의 먹이·활동 선택과 턴 전투",
+      "reviewed_on": "2026-12-04",
+      "registration": {
+        "url": "https://store.steampowered.com/app/3103780/?l=english&cc=us",
+        "streaming_id": "585729298",
+        "document": "video-expansion-2026-12-04/sources/3103780-carousel.json"
+      },
+      "limitation": "육성과 전투의 예시예요. 전투 명령을 고르는 순간과 한 해 전체·결말 분기는 이 구간에서 확인하지 않았어요."
+    },
+    {
+      "id": "steam:2074480:511374",
+      "appid": 2074480,
+      "legacy_movie_id": 256914811,
+      "title": "Sunset Routes · Steam 공식 영상 #1 (제목 미제공)",
+      "title_status": "descriptive_display_title",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://store.steampowered.com/app/2074480/?l=english&cc=us",
+      "source_url": "https://store.steampowered.com/app/2074480/?l=english&cc=us",
+      "fallback_url": "https://store.steampowered.com/app/2074480/?l=english&cc=us",
+      "playback_url": "https://cdn.akamai.steamstatic.com/steam/apps/256914811/movie480.mp4",
+      "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/256914811/movie.293x165.jpg?t=1668506283",
+      "duration": 35,
+      "edition": "기본 PC 단독 / 목적지·선원·화물의 비전투 교역 선택",
+      "reviewed_on": "2026-12-04",
+      "registration": {
+        "url": "https://store.steampowered.com/app/2074480/?l=english&cc=us",
+        "streaming_id": "511374",
+        "document": "video-expansion-2026-12-04/sources/2074480-carousel.json"
+      },
+      "limitation": "선원과 목적지 메뉴의 예시예요. 비전투 시간 구조 계약 공백을 해소하거나 자동 core 질문을 여는 자료는 아니에요."
+    },
+    {
+      "id": "steam:3832490:903665414",
+      "appid": 3832490,
+      "legacy_movie_id": 257259791,
+      "title": "Antivirus Survivors 2003 Professional · Gameplay Trailer",
+      "title_status": "store-provided",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://store.steampowered.com/app/3832490/?l=english&cc=us",
+      "source_url": "https://store.steampowered.com/app/3832490/?l=english&cc=us",
+      "fallback_url": "https://store.steampowered.com/app/3832490/?l=english&cc=us",
+      "playback_url": "https://video.fastly.steamstatic.com/store_trailers/3832490/903665414/ce6b08ec6f6ca1837eeb9e5ac709c13577e4c4ba/1767617072/hls_264_master.m3u8?t=1767621684",
+      "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257259791/d6f9f19567a579c5fd5dc9a5c0be58380cf7101e/movie_600x337.jpg?t=1767621684",
+      "duration": 98.166667,
+      "edition": "기본 PC 단독 런 / 키·스틱으로 이동하는 커서와 폴더·파일 상호작용",
+      "reviewed_on": "2026-12-04",
+      "registration": {
+        "url": "https://store.steampowered.com/app/3832490/?l=english&cc=us",
+        "streaming_id": "903665414",
+        "document": "video-expansion-2026-12-04/sources/3832490-carousel.json"
+      },
+      "limitation": "가상 폴더 전투의 예시예요. 커서 아바타의 키보드·스틱 이동과 실제 마우스 포인터를 화면만으로 구분하지는 못해요."
+    },
+    {
+      "id": "steam:337320:389494",
+      "appid": 337320,
+      "legacy_movie_id": 256845079,
+      "title": "Paint the Town Red · Steam 공식 영상 #1 (제목 미제공)",
+      "title_status": "descriptive_display_title",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://store.steampowered.com/app/337320/?l=english&cc=us",
+      "source_url": "https://store.steampowered.com/app/337320/?l=english&cc=us",
+      "fallback_url": "https://store.steampowered.com/app/337320/?l=english&cc=us",
+      "playback_url": "https://cdn.akamai.steamstatic.com/steam/apps/256845079/movie480.mp4",
+      "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/256845079/movie.293x165.jpg?t=1627884140",
+      "duration": 102.483333,
+      "edition": "Beneath 지하 전투",
+      "reviewed_on": "2026-12-04",
+      "registration": {
+        "url": "https://store.steampowered.com/app/337320/?l=english&cc=us",
+        "streaming_id": "389494",
+        "document": "video-expansion-2026-12-04/sources/337320-carousel.json"
+      },
+      "limitation": "BENEATH라고 표시된 장면만 질문에 연결했어요. 이후에는 Scenario·Arena 등 질문 범위 밖 모드도 나와요. 모든 발차기 입력을 보여 주지는 않아요."
+    },
+    {
+      "id": "steam:1970030:193295194",
+      "appid": 1970030,
+      "legacy_movie_id": 257329910,
+      "title": "Touhou Blooming Soul · default_en",
+      "title_status": "store-provided",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://store.steampowered.com/app/1970030/?l=english&cc=us",
+      "source_url": "https://store.steampowered.com/app/1970030/?l=english&cc=us",
+      "fallback_url": "https://store.steampowered.com/app/1970030/?l=english&cc=us",
+      "playback_url": "https://video.fastly.steamstatic.com/store_trailers/1970030/193295194/d0742e127f79608f0f2154010c6f441f9bb4f331/1777661729/hls_264_master.m3u8?t=1777663656",
+      "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257329910/3e0610da3b116894ad0ce93473878bd629477441/movie_600x337.jpg?t=1777663656",
+      "duration": 192.666667,
+      "edition": "코코로 기본 전투",
+      "reviewed_on": "2026-12-04",
+      "registration": {
+        "url": "https://store.steampowered.com/app/1970030/?l=english&cc=us",
+        "streaming_id": "193295194",
+        "document": "video-expansion-2026-12-04/sources/1970030-carousel.json"
+      },
+      "limitation": "감정별 능력의 시각적 예시예요. 전환 버튼의 입력 순간이나 모든 감정·아이템 조합까지 검증한 것은 아니에요."
+    },
+    {
+      "id": "steam:2097230:648943",
+      "appid": 2097230,
+      "legacy_movie_id": 256993432,
+      "title": "Turnip Boy Robs a Bank · Available Now!",
+      "title_status": "store-provided",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://store.steampowered.com/app/2097230/?l=english&cc=us",
+      "source_url": "https://store.steampowered.com/app/2097230/?l=english&cc=us",
+      "fallback_url": "https://store.steampowered.com/app/2097230/?l=english&cc=us",
+      "playback_url": "https://cdn.akamai.steamstatic.com/steam/apps/256993432/movie480.mp4",
+      "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/256993432/movie.293x165.jpg?t=1705590244",
+      "duration": 62.5,
+      "edition": "기본 은행 강도",
+      "reviewed_on": "2026-12-04",
+      "registration": {
+        "url": "https://store.steampowered.com/app/2097230/?l=english&cc=us",
+        "streaming_id": "648943",
+        "document": "video-expansion-2026-12-04/sources/2097230-carousel.json"
+      },
+      "limitation": "기본 은행 강도의 짧은 예시예요. 도전 타이머 만료 후 압박 규칙과 모든 입력을 보여 주지는 않아요."
+    },
+    {
+      "id": "steam:4914600:1066094340",
+      "appid": 4914600,
+      "legacy_movie_id": 257369906,
+      "title": "Pot's On! · Pot's On!",
+      "title_status": "store-provided",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://store.steampowered.com/app/4914600/?l=english&cc=us",
+      "source_url": "https://store.steampowered.com/app/4914600/?l=english&cc=us",
+      "fallback_url": "https://store.steampowered.com/app/4914600/?l=english&cc=us",
+      "playback_url": "https://video.fastly.steamstatic.com/store_trailers/4914600/1066094340/52180eefa38ee273b845437ee7902d22de7d13e6/1785167635/hls_264_master.m3u8?t=1785218321",
+      "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/257369906/2cd4431c0bd96e410f2d61eb899558abb2dbd3dc/movie_600x337.jpg?t=1785218321",
+      "duration": 67.2,
+      "edition": "냄비 내부 배치",
+      "reviewed_on": "2026-12-04",
+      "registration": {
+        "url": "https://store.steampowered.com/app/4914600/?l=english&cc=us",
+        "streaming_id": "1066094340",
+        "document": "video-expansion-2026-12-04/sources/4914600-carousel.json"
+      },
+      "limitation": "배치와 아이템 정보의 예시예요. 시간 구조의 계약 공백을 해소하거나 자동 core 질문을 추가하지 않아요."
+    },
+    {
+      "id": "steam:1125240:364074",
+      "appid": 1125240,
+      "legacy_movie_id": 256831778,
+      "title": "Ancient Dungeon · Steam 공식 영상 #2 (제목 미제공)",
+      "title_status": "descriptive_display_title",
+      "source": "Steam 공식 상점 등록 영상",
+      "url": "https://store.steampowered.com/app/1125240/?l=english&cc=us",
+      "source_url": "https://store.steampowered.com/app/1125240/?l=english&cc=us",
+      "fallback_url": "https://store.steampowered.com/app/1125240/?l=english&cc=us",
+      "playback_url": "https://cdn.akamai.steamstatic.com/steam/apps/256831778/movie480.mp4",
+      "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/256831778/movie.293x165.jpg?t=1619114590",
+      "duration": 70.833333,
+      "edition": "VR 던전 전투",
+      "reviewed_on": "2026-12-04",
+      "registration": {
+        "url": "https://store.steampowered.com/app/1125240/?l=english&cc=us",
+        "streaming_id": "364074",
+        "document": "video-expansion-2026-12-04/sources/1125240-carousel.json"
+      },
+      "limitation": "VR 시점의 검격 예시예요. 실제 신체 수행·이동 편안함과 막기·던지기 전부를 보여 주지는 않아요. 자동 core 차단은 유지해요."
+    }
+  ],
+  "links": [
+    {
+      "question_id": "E_X13_DC_PLATFORM@1",
+      "target_id": "X13_DC_PLATFORM_a",
+      "appid": 588650,
+      "kind": "experience",
+      "core_evidence_ref": null,
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "dc_D1"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "점프와 구르기를 직접 조절한다는 문장을 유지하며 무적 시간·난도를 새 조건으로 추가하지 않는다.",
+      "limitation": "횡스크롤 이동과 교전 예시예요. 정확한 구르기 입력·무적 판정과 지역 분기를 모두 보여 주지는 않아요.",
+      "scenes": [
+        {
+          "id": "dc-platform",
+          "video_id": "steam:588650:231061",
+          "label": "벽에서 내려와 뛰고 피하기",
+          "evidence_range": {
+            "start": 13.5,
+            "end": 15.5
+          },
+          "start": 13.5,
+          "end": 16.75,
+          "description": "벽 옆 캐릭터가 아래 발판으로 내려와 뛰고 적과 교전한다. 후반에 낮은 자세로 적 옆을 통과하는 짧은 이동이 보인다.",
+          "limitations": [
+            "구르기 입력·무적 판정을 영상만으로 확정하지 않음",
+            "룬 잠금 해제와 지역 분기",
+            "같은 입력의 난도·편안함"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/588650-platform.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "E_X13_RQ_AIM@1",
+      "target_id": "X13_RQ_AIM_a",
+      "appid": 692890,
+      "kind": "experience",
+      "core_evidence_ref": null,
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "rq_D1"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "1인칭 직접 조준·사격과 이동·점프·파워슬라이드를 모두 명시한다. 실제 장치 입력·멀미 적합성은 추정하지 않는다.",
+      "limitation": "직접 조준·사격·이동의 예시예요. 짧은 컷만으로 점프와 파워슬라이드의 입력을 정확히 구분하기는 어려워요.",
+      "scenes": [
+        {
+          "id": "rq-aim",
+          "video_id": "steam:692890:625583",
+          "label": "움직이며 직접 조준·사격하기",
+          "evidence_range": {
+            "start": 8.25,
+            "end": 10.5
+          },
+          "start": 8.25,
+          "end": 10.5,
+          "description": "같은 협곡 컷의 1인칭 무기·조준점이 적을 따라 움직이고 사격 효과와 적 반응이 발생한다. 카메라가 전진·회전·상하 이동한다.",
+          "limitations": [
+            "입력 장치·조준 보조 설정·정확한 이동 속도",
+            "파워슬라이드의 명시적인 입력",
+            "표시를 숨긴 영상이므로 솔로 설정 자체의 입증은 아님"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/692890-aim.jpg"
+        },
+        {
+          "id": "rq-dodge",
+          "video_id": "steam:692890:625583",
+          "label": "탄막 사이로 이동하기",
+          "evidence_range": {
+            "start": 51.25,
+            "end": 52.25
+          },
+          "start": 51.25,
+          "end": 52.25,
+          "description": "같은 보라색 통로 컷에서 원형 탄막과 수평 레이저가 진행하며 1인칭 카메라 위치·높이가 달라진다.",
+          "limitations": [
+            "높이 변화가 점프·슬라이드 중 무엇인지 모든 순간을 식별하지 못함",
+            "여러 편집 컷의 속도를 실제 조작 속도로 환산하지 않음"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/692890-dodge.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "E_X13_MT_PLACEMENT@1",
+      "target_id": "X13_MT_PLACEMENT_a",
+      "appid": 1102190,
+      "kind": "experience",
+      "core_evidence_ref": null,
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "mt_D1"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "유닛을 낼 층과 그 층의 앞뒤 위치를 선택한다는 문장을 유지. 카드 사용만으로 위치 전술 설명을 끝내지 않는다.",
+      "limitation": "한 층의 위치 선택·소환과 다층 교전의 예시예요. 모든 층 선택과 앞뒤 배치에 따른 피격 결과를 비교하는 영상은 아니에요.",
+      "scenes": [
+        {
+          "id": "mt-place",
+          "video_id": "steam:1102190:283371",
+          "label": "층 안의 위치를 골라 소환하기",
+          "evidence_range": {
+            "start": 26.25,
+            "end": 27.75
+          },
+          "start": 26.25,
+          "end": 27.75,
+          "description": "확대된 한 층에서 손의 Thorned Hollow 카드와 초록 배치 위치 점·화살표가 보이고, 해당 위치에 유닛과 Summon 표기가 나타난다.",
+          "limitations": [
+            "세 층 사이 선택을 실제로 바꾸는 입력",
+            "앞뒤 두 배치의 피격 결과 비교",
+            "층 용량과 기본 전투 전체"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/1102190-placement.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "core:1942280:v09_1942280_D3",
+      "target_id": null,
+      "appid": 1942280,
+      "kind": "core_experience",
+      "core_evidence_ref": "v09_1942280_D3",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "v09_1942280_D1"
+        },
+        {
+          "dimension": "D2",
+          "evidence_ref": "v09_1942280_D2"
+        },
+        {
+          "dimension": "D3",
+          "evidence_ref": "v09_1942280_D3"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "무기는 기본 자동 발사, 이동은 직접 조작하며 재료로 다음 웨이브를 준비한다는 기존 설명 유지.",
+      "limitation": "영상에는 이동과 전투가 보이지만 자동 발사 설정이나 웨이브 사이 상점은 충분히 보이지 않아요.",
+      "scenes": [
+        {
+          "id": "br-wave",
+          "video_id": "steam:1942280:580841",
+          "label": "이동하며 웨이브 버티기",
+          "evidence_range": {
+            "start": 40.5,
+            "end": 43.5
+          },
+          "start": 40.5,
+          "end": 44,
+          "description": "같은 전투 컷에서 캐릭터가 이동하고 주변 무기·탄·적·초록 재료가 계속 움직인다. 여러 방향으로 반복 발사와 타격 수치가 나타난다.",
+          "limitations": [
+            "자동 발사의 입력 부재는 영상만으로 입증하지 못함",
+            "상점과 다음 웨이브 준비 과정",
+            "수동 조준 옵션의 선택 상태"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/1942280-wave.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "core:881100:v09_881100_D3",
+      "target_id": null,
+      "appid": 881100,
+      "kind": "core_experience",
+      "core_evidence_ref": "v09_881100_D3",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "noita_20261114_base_D1"
+        },
+        {
+          "dimension": "D2",
+          "evidence_ref": "noita_20261114_base_D2"
+        },
+        {
+          "dimension": "D3",
+          "evidence_ref": "v09_881100_D3"
+        }
+      ],
+      "assessment": "A",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "이동·부유·조준·발사는 직접 입력하며 지역별 위험에 대응한다는 조건 유지. 생성 방식·메뉴 시간·주문 구성 전체를 영상에서 추론하지 않는다.",
+      "limitation": "다른 환경의 짧은 장면들입니다. 메뉴의 시간 규칙이나 모든 주문의 효과를 보여 주지는 않아요.",
+      "scenes": [
+        {
+          "id": "noita-cave",
+          "video_id": "steam:881100:318644",
+          "label": "동굴에서 마법과 환경 살피기",
+          "evidence_range": {
+            "start": 61.5,
+            "end": 63
+          },
+          "start": 61.5,
+          "end": 64.75,
+          "description": "버섯 모양 지형이 있는 동굴에서 녹색 마법 궤적·분홍 입자와 캐릭터가 함께 변한다.",
+          "limitations": [
+            "모든 지역의 대표성",
+            "주문 조합 전체와 생물군계별 위험의 완전한 비교"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/881100-cave.jpg"
+        },
+        {
+          "id": "noita-flight",
+          "video_id": "steam:881100:318644",
+          "label": "공중 이동과 마법 발사",
+          "evidence_range": {
+            "start": 35,
+            "end": 36.25
+          },
+          "start": 35,
+          "end": 36.25,
+          "description": "보라색 복장의 캐릭터가 공중에서 위치와 지팡이 방향을 바꾸고 밝은 마법 궤적이 동굴 안에서 진행한다.",
+          "limitations": [
+            "실제 키·마우스 입력 및 버튼 배치",
+            "동굴 생성 방식과 지역별 위험의 반복 빈도"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/881100-flight.jpg"
+        },
+        {
+          "id": "noita-fire",
+          "video_id": "steam:881100:318644",
+          "label": "불과 물질을 피해 움직이기",
+          "evidence_range": {
+            "start": 1,
+            "end": 1.75
+          },
+          "start": 1,
+          "end": 2.25,
+          "description": "위쪽의 캐릭터 이동과 아래쪽의 밝은 불·입자 흐름이 같은 컷에서 함께 진행한다.",
+          "limitations": [
+            "특정 주문이 이 반응의 유일한 원인이라는 인과관계",
+            "메뉴를 연 동안의 시간 규칙"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/881100-fire.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "core:247080:v09_247080_D3",
+      "target_id": null,
+      "appid": 247080,
+      "kind": "core_experience",
+      "core_evidence_ref": "v09_247080_D3",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "v09_247080_D1"
+        },
+        {
+          "dimension": "D2",
+          "evidence_ref": "v09_247080_D2"
+        },
+        {
+          "dimension": "D3",
+          "evidence_ref": "v09_247080_D3"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "박자에 맞춘 이동·공격이 필수라는 기존 문장 유지. 소리·조작 부담은 사용자가 직접 확인. 다큐 전체는 길어 기본 영상으로 권하지 않는다.",
+      "limitation": "박자 표시와 이동을 보여 주는 짧은 예시예요. 음악과 실제 입력의 정확한 동기, 개인별 조작 부담까지 확인한 영상은 아니에요.",
+      "scenes": [
+        {
+          "id": "necro-hud",
+          "video_id": "steam:247080:34811",
+          "label": "박자 표시와 이동 살펴보기",
+          "evidence_range": {
+            "start": 287.5,
+            "end": 289.75
+          },
+          "start": 287.5,
+          "end": 291,
+          "description": "제작 다큐 안의 게임 화면에 하단 박자 막대, 이동하는 캐릭터·적, BEAT SKIPPED 표시가 보인다. 왼쪽은 조작 안내이며 실제 키 입력 로그는 아니다.",
+          "limitations": [
+            "소리와 입력의 정밀 동기",
+            "사용자의 조작 편안함",
+            "얼음 지형 컷의 동작을 모든 지형의 보통 이동으로 일반화하지 않음"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/247080-hud.jpg"
+        },
+        {
+          "id": "necro-step",
+          "video_id": "steam:247080:50166",
+          "label": "칸을 옮기며 적 상대하기",
+          "evidence_range": {
+            "start": 8,
+            "end": 9
+          },
+          "start": 7.25,
+          "end": 9,
+          "description": "같은 격자 공간에서 캐릭터와 적들이 단계적으로 위치를 바꾼다. 이 컷에는 박자 HUD가 보이지 않는다.",
+          "limitations": [
+            "음악과 입력의 정확한 동기",
+            "박자 입력이 필수라는 규칙",
+            "입력 장치"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/247080-steps.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "core:2379780:v09_2379780_D3",
+      "target_id": null,
+      "appid": 2379780,
+      "kind": "core_experience",
+      "core_evidence_ref": "v09_2379780_D3",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "v09_2379780_D1"
+        },
+        {
+          "dimension": "D2",
+          "evidence_ref": "pilot_v2_2379780_D2_20261116"
+        },
+        {
+          "dimension": "D3",
+          "evidence_ref": "v09_2379780_D3"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "손에서 낼 카드·버릴 카드와 조커를 직접 고르고, 시스템이 족보 점수를 계산한다는 기존 문장 유지.",
+      "limitation": "점수 처리와 카드 효과의 예시예요. 낼 카드·버릴 카드와 조커를 고르는 전체 과정은 질문 설명을 함께 읽어 주세요.",
+      "scenes": [
+        {
+          "id": "ba-score",
+          "video_id": "steam:2379780:581550014",
+          "label": "족보의 점수 계산 보기",
+          "evidence_range": {
+            "start": 28,
+            "end": 31.75
+          },
+          "start": 27.5,
+          "end": 32,
+          "description": "제출된 카드와 조커를 처리하며 칩·배율 수치가 연속으로 변한다. 자동 점수 처리 화면이다.",
+          "limitations": [
+            "그 전에 어떤 카드를 골라 내거나 버렸는지",
+            "이 고점·조커 조합이 일반 플레이의 평균이라는 주장",
+            "손패 선택에 시간 제한이 없다는 규칙"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/2379780-score.jpg"
+        },
+        {
+          "id": "ba-tarot",
+          "video_id": "steam:2379780:581550014",
+          "label": "선택한 카드에 효과 적용하기",
+          "evidence_range": {
+            "start": 20,
+            "end": 22
+          },
+          "start": 20,
+          "end": 22,
+          "description": "손패에서 일부 카드가 올라가고 Sun 카드의 효과 뒤 하트 무늬 카드로 바뀐다. 족보 제출이나 버리기 장면으로 세지 않는다.",
+          "limitations": [
+            "족보를 제출·버리는 직접 입력 전 과정",
+            "특정 효과의 모든 규칙"
+          ],
+          "playback_observation": "video-review-2026-11-30/evidence/2379780-hand-shop.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "core:646570:pilot_v2_646570_D3_20261116",
+      "target_id": null,
+      "appid": 646570,
+      "kind": "core_experience",
+      "core_evidence_ref": "pilot_v2_646570_D3_20261116",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "v09_646570_D1"
+        },
+        {
+          "dimension": "D2",
+          "evidence_ref": "pilot_v2_646570_D2_20261116"
+        },
+        {
+          "dimension": "D3",
+          "evidence_ref": "pilot_v2_646570_D3_20261116"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "자신의 턴에 카드를 고르고 턴 종료 후 적이 행동하며, 전투 사이 경로·덱·유물을 구성한다는 기존 조건 유지. 일부 적 의도 변경은 별도 조건.",
+      "limitation": "경로와 카드 전투를 따로 보여 주는 표본이에요. 한 번의 도전이 끊김 없이 이어지는 영상은 아니에요.",
+      "scenes": [
+        {
+          "id": "sts-route",
+          "video_id": "steam:646570:205320",
+          "label": "탑의 경로 살펴보기",
+          "evidence_range": {
+            "start": 14.5,
+            "end": 15.5
+          },
+          "start": 14.5,
+          "end": 15.5,
+          "description": "지도에 연결된 여러 경로와 사건·전투 아이콘이 보인다. 이 범위는 지도 표본이며 경로 클릭 완료를 확인하지 못했다.",
+          "limitations": [
+            "경로 선택부터 다음 전투까지 하나의 끊김 없는 진행",
+            "모든 노드와 보상 규칙"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/646570-cards-route.jpg"
+        },
+        {
+          "id": "sts-card",
+          "video_id": "steam:646570:205320",
+          "label": "카드 선택 뒤 전투 진행",
+          "evidence_range": {
+            "start": 17.5,
+            "end": 18.875
+          },
+          "start": 17,
+          "end": 19,
+          "description": "선택된 카드가 손패에서 올라오고 효과가 처리된 뒤 적의 공격 연출이 이어진다. 캐릭터 직접 이동 입력 장면은 아니다.",
+          "limitations": [
+            "턴 종료 버튼의 실제 클릭",
+            "이 짧은 컷에서 모든 선택·처리 사이의 편집 여부",
+            "일부 적의 조건부 의도 변경"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/646570-cards-route.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "core:590380:v09_590380_D3",
+      "target_id": null,
+      "appid": 590380,
+      "kind": "core_experience",
+      "core_evidence_ref": "v09_590380_D3",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "v09_590380_D1"
+        },
+        {
+          "dimension": "D2",
+          "evidence_ref": "v09_590380_D2"
+        },
+        {
+          "dimension": "D3",
+          "evidence_ref": "v09_590380_D3"
+        }
+      ],
+      "assessment": "A",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "목적은 민간 건물 방어이며 섬·임무의 환경에 따라 대응한다는 조건 유지. 적 기술 자체를 새로 고르게 하는 것으로 설명하지 않는다.",
+      "limitation": "특정 전장의 위치 선택과 밀기 예시예요. 모든 섬과 임무의 환경을 보여 주지는 않아요.",
+      "scenes": [
+        {
+          "id": "itb-move",
+          "video_id": "steam:590380:89558",
+          "label": "메카 위치와 공격 고르기",
+          "evidence_range": {
+            "start": 15.5,
+            "end": 17
+          },
+          "start": 15.5,
+          "end": 17,
+          "description": "격자에서 선택 가능한 칸과 공격 미리보기를 표시하고 메카 위치·적 상태가 바뀐다. End Turn과 공격 순서 UI가 보인다.",
+          "limitations": [
+            "모든 임무·섬의 환경 효과",
+            "선택을 얼마나 오래 기다릴 수 있는지"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/590380-grid.jpg"
+        },
+        {
+          "id": "itb-push",
+          "video_id": "steam:590380:89558",
+          "label": "밀어서 공격 위치 바꾸기",
+          "evidence_range": {
+            "start": 17.5,
+            "end": 19
+          },
+          "start": 17.5,
+          "end": 19,
+          "description": "지상 메카의 공격 미리보기와 노란 밀기 방향 표시 뒤 적이 다른 칸으로 옮겨지고 +2XP가 나타난다. 건물과 공격 방향을 함께 볼 수 있다.",
+          "limitations": [
+            "이 한 사례가 모든 적 기술의 재선택을 뜻하지 않음",
+            "모든 차단·무력화 수단과 섬 선택"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/590380-grid.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "core:262060:v09_262060_D3",
+      "target_id": null,
+      "appid": 262060,
+      "kind": "core_experience",
+      "core_evidence_ref": "v09_262060_D3",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "v09_262060_D1"
+        },
+        {
+          "dimension": "D2",
+          "evidence_ref": "v09_262060_D2"
+        },
+        {
+          "dimension": "D3",
+          "evidence_ref": "v09_262060_D3"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "원정 전 지역 위험에 맞춰 파티·보급품을 준비하고 턴제 전투·스트레스·회복·영지를 관리한다는 설명 유지.",
+      "limitation": "파티 기술과 마을 치료의 일부 모습이에요. 모집·훈련·보급과 스트레스 관리 전체는 질문 설명을 함께 읽어 주세요.",
+      "scenes": [
+        {
+          "id": "dd-battle",
+          "video_id": "steam:262060:50503",
+          "label": "파티의 기술로 전투하기",
+          "evidence_range": {
+            "start": 13.5,
+            "end": 15
+          },
+          "start": 13.5,
+          "end": 15,
+          "description": "영웅·적의 앞뒤 배열과 아래 기술 UI가 있는 화면에서 효과 처리·대형 변화가 보인다.",
+          "limitations": [
+            "적을 옮겨 기술을 제한하는 직접 인과 사례",
+            "전체 턴 순서와 전투 준비 과정"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/262060-battle.jpg"
+        },
+        {
+          "id": "dd-recover",
+          "video_id": "steam:262060:50503",
+          "label": "마을에서 영웅 상태 관리하기",
+          "evidence_range": {
+            "start": 22,
+            "end": 24.5
+          },
+          "start": 22,
+          "end": 26,
+          "description": "마을 건물에서 Sanitarium·영웅·치료 선택 화면과 설명창을 보여 준다.",
+          "limitations": [
+            "모집·훈련·보급품 구매 전체",
+            "스트레스 회복 전체와 동일한 활동이라는 주장",
+            "이후 원정과의 연속 자원 흐름"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/262060-town.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "core:266510:v09_266510_D3",
+      "target_id": null,
+      "appid": 266510,
+      "kind": "core_experience",
+      "core_evidence_ref": "v09_266510_D3",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "v09_266510_D1"
+        },
+        {
+          "dimension": "D2",
+          "evidence_ref": "pilot_v2_266510_D2_20261116"
+        },
+        {
+          "dimension": "D3",
+          "evidence_ref": "v09_266510_D3"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "직접 만든 덱으로 모험을 진행하고 전투 때 직접 공격·반격·회피한 뒤 카드 모험으로 돌아오는 기존 설명 유지.",
+      "limitation": "카드 화면과 3D 교전을 편집한 예고편이에요. 한 만남의 연속 전환이나 직접 반격·회피 입력을 모두 보여 주지는 않아요.",
+      "scenes": [
+        {
+          "id": "hof-table",
+          "video_id": "steam:266510:31507",
+          "label": "카드 테이블 살펴보기",
+          "evidence_range": {
+            "start": 6,
+            "end": 6.5
+          },
+          "start": 5.75,
+          "end": 6.5,
+          "description": "딜러 앞 테이블에 펼쳐진 카드와 손이 보인다.",
+          "limitations": [
+            "플레이어의 실제 선택 입력",
+            "덱을 구성하는 전체 과정"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/266510-table.jpg"
+        },
+        {
+          "id": "hof-cards",
+          "video_id": "steam:266510:31507",
+          "label": "장비 카드 화면 보기",
+          "evidence_range": {
+            "start": 11.5,
+            "end": 12.5
+          },
+          "start": 11.25,
+          "end": 12.5,
+          "description": "나열된 카드에서 장비 카드가 밝게 강조되고 전면에 나타난다.",
+          "limitations": [
+            "덱 편집 입력과 카드 모험 경로 선택의 구별",
+            "해당 카드가 바로 다음 컷의 전투 원인이라는 주장"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/266510-cards.jpg"
+        },
+        {
+          "id": "hof-fight",
+          "video_id": "steam:266510:31507",
+          "label": "3D 공간의 교전 보기",
+          "evidence_range": {
+            "start": 26,
+            "end": 26.5
+          },
+          "start": 25.75,
+          "end": 26.75,
+          "description": "캐릭터와 여러 적이 있는 3D 공간에서 공격 동작과 이동이 보인다. HUD와 실제 입력은 드러나지 않는다.",
+          "limitations": [
+            "플레이어가 반격·회피를 누르는 시점",
+            "홍보 카메라 이동과 실제 조작 시점의 구별",
+            "카드 선택→해당 교전의 연속 전환"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/266510-battle.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "core:1868140:v09_1868140_D3",
+      "target_id": null,
+      "appid": 1868140,
+      "kind": "core_experience",
+      "core_evidence_ref": "v09_1868140_D3",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "v09_1868140_D1"
+        },
+        {
+          "dimension": "D2",
+          "evidence_ref": "pilot_v2_1868140_D2_20261116"
+        },
+        {
+          "dimension": "D3",
+          "evidence_ref": "v09_1868140_D3"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "잠수·포획·위험 대응과 메뉴 준비·음식 서빙·수익을 통한 장비 강화가 결합된 질문임을 유지. 음료 미니게임으로 운영 전체를 대체하지 않는다.",
+      "limitation": "포획·위험 대응과 식당 음료 서비스의 예시예요. 음식 서빙 전체와 어획·수익·장비 강화의 연결은 질문 설명을 함께 읽어 주세요.",
+      "scenes": [
+        {
+          "id": "dave-fish",
+          "video_id": "steam:1868140:582632",
+          "label": "작살로 물고기 포획하기",
+          "evidence_range": {
+            "start": 19.5,
+            "end": 20.5
+          },
+          "start": 19.5,
+          "end": 20.5,
+          "description": "잠수 캐릭터와 물고기가 작살 줄로 연결되고 곡선 게이지가 변한다.",
+          "limitations": [
+            "이 어획물이 식당 메뉴로 이어지는 연속 추적",
+            "작살의 정확한 입력 장치"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/1868140-dive-serve.jpg"
+        },
+        {
+          "id": "dave-risk",
+          "video_id": "steam:1868140:582632",
+          "label": "잠수 중 위험에 대응하기",
+          "evidence_range": {
+            "start": 21,
+            "end": 22
+          },
+          "start": 21,
+          "end": 22,
+          "description": "다른 잠수 컷에서 상어와 캐릭터가 함께 이동하며 반짝이는 효과가 나타난다.",
+          "limitations": [
+            "원래 작살 장면과 같은 잠수 회차라는 주장",
+            "정확한 탈출 규칙"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/1868140-dive-serve.jpg"
+        },
+        {
+          "id": "dave-serve",
+          "video_id": "steam:1868140:582632",
+          "label": "식당의 음료 따르기",
+          "evidence_range": {
+            "start": 22.5,
+            "end": 24
+          },
+          "start": 22.5,
+          "end": 24,
+          "description": "손님들이 있는 영업 화면 위에서 음료 잔 채우기 게이지가 변하고 PERFECT가 표시된다.",
+          "limitations": [
+            "이 음료 동작만으로 메뉴 준비·음식 서빙·식당 운영 전체가 설명되지 않음",
+            "어획·매출·장비 강화의 자원 연결"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/1868140-dive-serve.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "core:588650:dc_D3",
+      "target_id": null,
+      "appid": 588650,
+      "kind": "core_experience",
+      "core_evidence_ref": "dc_D3",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "dc_D1"
+        },
+        {
+          "dimension": "D2",
+          "evidence_ref": "dc_D2"
+        },
+        {
+          "dimension": "D3",
+          "evidence_ref": "dc_D3"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "이동·점프·무기 공격·구르기를 직접 입력하고 출구·다음 지역·보스로 전진한다는 기존 조건 유지.",
+      "limitation": "횡스크롤 이동과 교전 예시예요. 정확한 구르기 입력·무적 판정과 지역 분기를 모두 보여 주지는 않아요.",
+      "scenes": [
+        {
+          "id": "dc-fight",
+          "video_id": "steam:588650:231061",
+          "label": "횡스크롤에서 무기로 싸우기",
+          "evidence_range": {
+            "start": 11,
+            "end": 11.75
+          },
+          "start": 11,
+          "end": 11.75,
+          "description": "지면 위 캐릭터가 적과 근접 교전하고 공격 효과·적 반응이 함께 진행한다.",
+          "limitations": [
+            "정확한 공격 버튼과 스킬 자동 처리",
+            "출구·분기 선택과 보스까지의 전진"
+          ],
+          "playback_observation": "video-review-2026-11-30/evidence/588650-platform-fight.jpg"
+        },
+        {
+          "id": "dc-platform",
+          "video_id": "steam:588650:231061",
+          "label": "벽에서 내려와 뛰고 피하기",
+          "evidence_range": {
+            "start": 13.5,
+            "end": 15.5
+          },
+          "start": 13.5,
+          "end": 16.75,
+          "description": "벽 옆 캐릭터가 아래 발판으로 내려와 뛰고 적과 교전한다. 후반에 낮은 자세로 적 옆을 통과하는 짧은 이동이 보인다.",
+          "limitations": [
+            "구르기 입력·무적 판정을 영상만으로 확정하지 않음",
+            "룬 잠금 해제와 지역 분기",
+            "같은 입력의 난도·편안함"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/588650-platform.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "core:692890:rq_D3",
+      "target_id": null,
+      "appid": 692890,
+      "kind": "core_experience",
+      "core_evidence_ref": "rq_D3",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "rq_D1"
+        },
+        {
+          "dimension": "D2",
+          "evidence_ref": "rq_D2"
+        },
+        {
+          "dimension": "D3",
+          "evidence_ref": "rq_D3"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "직접 자유 조준·사격과 달리기·점프·파워슬라이드, 주운 무기·퍼크 선택을 기존 질문 범위대로 설명한다. 시네마틱 속도를 입력 속도로 제시하지 않는다.",
+      "limitation": "직접 조준·사격·이동의 예시예요. 짧은 컷만으로 점프와 파워슬라이드의 입력을 정확히 구분하기는 어려워요.",
+      "scenes": [
+        {
+          "id": "rq-aim",
+          "video_id": "steam:692890:625583",
+          "label": "움직이며 직접 조준·사격하기",
+          "evidence_range": {
+            "start": 8.25,
+            "end": 10.5
+          },
+          "start": 8.25,
+          "end": 10.5,
+          "description": "같은 협곡 컷의 1인칭 무기·조준점이 적을 따라 움직이고 사격 효과와 적 반응이 발생한다. 카메라가 전진·회전·상하 이동한다.",
+          "limitations": [
+            "입력 장치·조준 보조 설정·정확한 이동 속도",
+            "파워슬라이드의 명시적인 입력",
+            "표시를 숨긴 영상이므로 솔로 설정 자체의 입증은 아님"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/692890-aim.jpg"
+        },
+        {
+          "id": "rq-dodge",
+          "video_id": "steam:692890:625583",
+          "label": "탄막 사이로 이동하기",
+          "evidence_range": {
+            "start": 51.25,
+            "end": 52.25
+          },
+          "start": 51.25,
+          "end": 52.25,
+          "description": "같은 보라색 통로 컷에서 원형 탄막과 수평 레이저가 진행하며 1인칭 카메라 위치·높이가 달라진다.",
+          "limitations": [
+            "높이 변화가 점프·슬라이드 중 무엇인지 모든 순간을 식별하지 못함",
+            "여러 편집 컷의 속도를 실제 조작 속도로 환산하지 않음"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/692890-dodge.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "core:1102190:mt_D3",
+      "target_id": null,
+      "appid": 1102190,
+      "kind": "core_experience",
+      "core_evidence_ref": "mt_D3",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "mt_D1"
+        },
+        {
+          "dimension": "D2",
+          "evidence_ref": "mt_D2"
+        },
+        {
+          "dimension": "D3",
+          "evidence_ref": "mt_D3"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "세 층의 용량과 앞뒤 배치를 고르고 주문을 사용하며 턴 종료 뒤 공격을 자동 처리한다는 조건 유지. Dripfall의 이동·Dazed를 소환 장면에서 입증하지 않는다.",
+      "limitation": "한 층의 위치 선택·소환과 다층 교전의 예시예요. 모든 층 선택과 앞뒤 배치에 따른 피격 결과를 비교하는 영상은 아니에요.",
+      "scenes": [
+        {
+          "id": "mt-place",
+          "video_id": "steam:1102190:283371",
+          "label": "층 안의 위치를 골라 소환하기",
+          "evidence_range": {
+            "start": 26.25,
+            "end": 27.75
+          },
+          "start": 26.25,
+          "end": 27.75,
+          "description": "확대된 한 층에서 손의 Thorned Hollow 카드와 초록 배치 위치 점·화살표가 보이고, 해당 위치에 유닛과 Summon 표기가 나타난다.",
+          "limitations": [
+            "세 층 사이 선택을 실제로 바꾸는 입력",
+            "앞뒤 두 배치의 피격 결과 비교",
+            "층 용량과 기본 전투 전체"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/1102190-placement.jpg"
+        },
+        {
+          "id": "mt-resolve",
+          "video_id": "steam:1102190:283371",
+          "label": "배치된 층의 교전 처리 보기",
+          "evidence_range": {
+            "start": 0.5,
+            "end": 6
+          },
+          "start": 0.5,
+          "end": 6,
+          "description": "세 층과 배치된 유닛을 보여 주며 각 층 공격 효과·수치가 진행한다. 이후 손패·자원 표시가 다시 나타난다. End Turn UI가 있다.",
+          "limitations": [
+            "턴 종료 버튼의 클릭 순간",
+            "공격 순서 전체·일반 적의 위층 이동 전 과정",
+            "다른 배치와의 비교 실험"
+          ],
+          "playback_observation": "video-implementation-2026-11-30/evidence/1102190-resolution.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "core:2726450:stage1_2726450_D3",
+      "target_id": null,
+      "appid": 2726450,
+      "kind": "core_experience",
+      "core_evidence_ref": "stage1_2726450_D3",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "stage1_2726450_D1"
+        },
+        {
+          "dimension": "D2",
+          "evidence_ref": "stage1_2726450_D2"
+        },
+        {
+          "dimension": "D3",
+          "evidence_ref": "stage1_2726450_D3"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "기존 질문·항목 문구와 모든 필수 설명 유지. 영상 관찰은 특징 상태나 사용자 선호가 아님.",
+      "limitation": "3.0 공식 영상의 짧은 예시예요. 실제 클릭 입력과 모든 캐릭터의 조작 설정을 녹화한 것은 아니에요. 별도 적 창은 멀티플레이의 증거로 사용하지 않아요.",
+      "scenes": [
+        {
+          "id": "x17-2726450-core-1",
+          "video_id": "steam:2726450:666147",
+          "label": "변하는 창 안에서 사격과 생존 보기",
+          "start": 0.5,
+          "end": 7,
+          "evidence_range": {
+            "start": 0.5,
+            "end": 7
+          },
+          "description": "3.0 영상의 좁아지는 창과 이동·조준 방향, 경계를 향한 긴 사격과 창 경계 변화, 별도 적 창의 전투.",
+          "limitations": [
+            "3.0 공식 영상의 짧은 예시예요. 실제 클릭 입력과 모든 캐릭터의 조작 설정을 녹화한 것은 아니에요. 별도 적 창은 멀티플레이의 증거로 사용하지 않아요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/2726450-detail.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "E_X18_WINDOW_CONTROL@1",
+      "target_id": "X18_WINDOW_CONTROL_a",
+      "appid": 2726450,
+      "kind": "experience",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "stage1_2726450_D1"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "기존 질문·항목 문구와 모든 필수 설명 유지. 영상 관찰은 특징 상태나 사용자 선호가 아님.",
+      "limitation": "3.0 공식 영상의 짧은 예시예요. 실제 클릭 입력과 모든 캐릭터의 조작 설정을 녹화한 것은 아니에요. 별도 적 창은 멀티플레이의 증거로 사용하지 않아요.",
+      "scenes": [
+        {
+          "id": "x17-2726450-control-1",
+          "video_id": "steam:2726450:666147",
+          "label": "창 가장자리를 향한 사격 보기",
+          "start": 5,
+          "end": 7,
+          "evidence_range": {
+            "start": 5,
+            "end": 7
+          },
+          "description": "3.0 영상의 좁아지는 창과 이동·조준 방향, 경계를 향한 긴 사격과 창 경계 변화, 별도 적 창의 전투.",
+          "limitations": [
+            "3.0 공식 영상의 짧은 예시예요. 실제 클릭 입력과 모든 캐릭터의 조작 설정을 녹화한 것은 아니에요. 별도 적 창은 멀티플레이의 증거로 사용하지 않아요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/2726450-detail.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "core:2062430:stage1_2062430_D3",
+      "target_id": null,
+      "appid": 2062430,
+      "kind": "core_experience",
+      "core_evidence_ref": "stage1_2062430_D3",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "stage1_2062430_D1"
+        },
+        {
+          "dimension": "D2",
+          "evidence_ref": "stage1_2062430_D2"
+        },
+        {
+          "dimension": "D3",
+          "evidence_ref": "stage1_2062430_D3"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "기존 질문·항목 문구와 모든 필수 설명 유지. 영상 관찰은 특징 상태나 사용자 선호가 아님.",
+      "limitation": "기본 출시 영상의 짧은 전투·배치 예시예요. 모든 공의 발사 설정과 자원 생산 전 과정을 보여 주지는 않아요.",
+      "scenes": [
+        {
+          "id": "x17-2062430-core-1",
+          "video_id": "steam:2062430:1468607397",
+          "label": "반사되는 공으로 적 무리 상대하기",
+          "start": 3,
+          "end": 9,
+          "evidence_range": {
+            "start": 3,
+            "end": 9
+          },
+          "description": "캐릭터 앞 조준선·공 궤적과 반사, New Ballbylon 격자에서 건물의 초록 배치 미리보기.",
+          "limitations": [
+            "기본 출시 영상의 짧은 전투·배치 예시예요. 모든 공의 발사 설정과 자원 생산 전 과정을 보여 주지는 않아요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/2062430-detail.jpg"
+        },
+        {
+          "id": "x17-2062430-core-2",
+          "video_id": "steam:2062430:1468607397",
+          "label": "도전 밖 건설 칸 보기",
+          "start": 86,
+          "end": 87,
+          "evidence_range": {
+            "start": 86,
+            "end": 87
+          },
+          "description": "캐릭터 앞 조준선·공 궤적과 반사, New Ballbylon 격자에서 건물의 초록 배치 미리보기.",
+          "limitations": [
+            "기본 출시 영상의 짧은 전투·배치 예시예요. 모든 공의 발사 설정과 자원 생산 전 과정을 보여 주지는 않아요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/2062430-detail.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "E_X18_BALL_CONTROL@1",
+      "target_id": "X18_BALL_CONTROL_a",
+      "appid": 2062430,
+      "kind": "experience",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "stage1_2062430_D1"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "기존 질문·항목 문구와 모든 필수 설명 유지. 영상 관찰은 특징 상태나 사용자 선호가 아님.",
+      "limitation": "기본 출시 영상의 짧은 전투·배치 예시예요. 모든 공의 발사 설정과 자원 생산 전 과정을 보여 주지는 않아요.",
+      "scenes": [
+        {
+          "id": "x17-2062430-control-1",
+          "video_id": "steam:2062430:1468607397",
+          "label": "발사 방향과 튕기는 공 보기",
+          "start": 3,
+          "end": 6,
+          "evidence_range": {
+            "start": 3,
+            "end": 6
+          },
+          "description": "캐릭터 앞 조준선·공 궤적과 반사, New Ballbylon 격자에서 건물의 초록 배치 미리보기.",
+          "limitations": [
+            "기본 출시 영상의 짧은 전투·배치 예시예요. 모든 공의 발사 설정과 자원 생산 전 과정을 보여 주지는 않아요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/2062430-detail.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "core:4314560:stage1_4314560_D3",
+      "target_id": null,
+      "appid": 4314560,
+      "kind": "core_experience",
+      "core_evidence_ref": "stage1_4314560_D3",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "stage1_4314560_D1"
+        },
+        {
+          "dimension": "D2",
+          "evidence_ref": "stage1_4314560_D2"
+        },
+        {
+          "dimension": "D3",
+          "evidence_ref": "stage1_4314560_D3"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "기존 질문·항목 문구와 모든 필수 설명 유지. 영상 관찰은 특징 상태나 사용자 선호가 아님.",
+      "limitation": "접기 전후 화면의 예시예요. 모든 턴 규칙·제한시간과 보상 조합은 영상만으로 확정하지 않아요.",
+      "scenes": [
+        {
+          "id": "x17-4314560-core-1",
+          "video_id": "steam:4314560:1550106659",
+          "label": "종이를 접어 전장을 바꾸기",
+          "start": 2.08,
+          "end": 8.33,
+          "evidence_range": {
+            "start": 2.08,
+            "end": 8.33
+          },
+          "description": "전장이 대각선으로 접히고 적·위치 표시의 관계가 변한다. End of turn 표시와 이후 행동 UI가 보인다.",
+          "limitations": [
+            "접기 전후 화면의 예시예요. 모든 턴 규칙·제한시간과 보상 조합은 영상만으로 확정하지 않아요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/4314560-detail.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "E_X18_FOLD_CONTROL@1",
+      "target_id": "X18_FOLD_CONTROL_a",
+      "appid": 4314560,
+      "kind": "experience",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "stage1_4314560_D1"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "기존 질문·항목 문구와 모든 필수 설명 유지. 영상 관찰은 특징 상태나 사용자 선호가 아님.",
+      "limitation": "접기 전후 화면의 예시예요. 모든 턴 규칙·제한시간과 보상 조합은 영상만으로 확정하지 않아요.",
+      "scenes": [
+        {
+          "id": "x17-4314560-control-1",
+          "video_id": "steam:4314560:1550106659",
+          "label": "접힘 전후 위치 관계 보기",
+          "start": 4,
+          "end": 7.5,
+          "evidence_range": {
+            "start": 4,
+            "end": 7.5
+          },
+          "description": "전장이 대각선으로 접히고 적·위치 표시의 관계가 변한다. End of turn 표시와 이후 행동 UI가 보인다.",
+          "limitations": [
+            "접기 전후 화면의 예시예요. 모든 턴 규칙·제한시간과 보상 조합은 영상만으로 확정하지 않아요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/4314560-detail.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "core:2607060:stage1_2607060_D3",
+      "target_id": null,
+      "appid": 2607060,
+      "kind": "core_experience",
+      "core_evidence_ref": "stage1_2607060_D3",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "stage1_2607060_D1"
+        },
+        {
+          "dimension": "D2",
+          "evidence_ref": "stage1_2607060_D2"
+        },
+        {
+          "dimension": "D3",
+          "evidence_ref": "stage1_2607060_D3"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "기존 질문·항목 문구와 모든 필수 설명 유지. 영상 관찰은 특징 상태나 사용자 선호가 아님.",
+      "limitation": "Early Access 공식 영상의 기본 식민지 예시예요. 모든 연구·모집 입력과 일시정지 규칙은 확인한 범위가 아니에요.",
+      "scenes": [
+        {
+          "id": "x17-2607060-core-1",
+          "video_id": "steam:2607060:530819077",
+          "label": "식민지 건설과 확장 보기",
+          "start": 0.5,
+          "end": 6,
+          "evidence_range": {
+            "start": 0.5,
+            "end": 6
+          },
+          "description": "하단 건설 UI와 건물 추가, 선택된 유닛의 초록 표시, 적 무리와 성벽·방어 시설의 교전.",
+          "limitations": [
+            "Early Access 공식 영상의 기본 식민지 예시예요. 모든 연구·모집 입력과 일시정지 규칙은 확인한 범위가 아니에요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/2607060-detail.jpg"
+        },
+        {
+          "id": "x17-2607060-core-2",
+          "video_id": "steam:2607060:530819077",
+          "label": "방어선으로 적 무리 막기",
+          "start": 20,
+          "end": 22,
+          "evidence_range": {
+            "start": 20,
+            "end": 22
+          },
+          "description": "하단 건설 UI와 건물 추가, 선택된 유닛의 초록 표시, 적 무리와 성벽·방어 시설의 교전.",
+          "limitations": [
+            "Early Access 공식 영상의 기본 식민지 예시예요. 모든 연구·모집 입력과 일시정지 규칙은 확인한 범위가 아니에요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/2607060-detail.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "E_X18_GOO_CONTROL@1",
+      "target_id": "X18_GOO_CONTROL_a",
+      "appid": 2607060,
+      "kind": "experience",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "stage1_2607060_D1"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "기존 질문·항목 문구와 모든 필수 설명 유지. 영상 관찰은 특징 상태나 사용자 선호가 아님.",
+      "limitation": "Early Access 공식 영상의 기본 식민지 예시예요. 모든 연구·모집 입력과 일시정지 규칙은 확인한 범위가 아니에요.",
+      "scenes": [
+        {
+          "id": "x17-2607060-control-1",
+          "video_id": "steam:2607060:530819077",
+          "label": "건설 UI와 건물 배치 보기",
+          "start": 3,
+          "end": 5,
+          "evidence_range": {
+            "start": 3,
+            "end": 5
+          },
+          "description": "하단 건설 UI와 건물 추가, 선택된 유닛의 초록 표시, 적 무리와 성벽·방어 시설의 교전.",
+          "limitations": [
+            "Early Access 공식 영상의 기본 식민지 예시예요. 모든 연구·모집 입력과 일시정지 규칙은 확인한 범위가 아니에요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/2607060-detail.jpg"
+        },
+        {
+          "id": "x17-2607060-control-2",
+          "video_id": "steam:2607060:530819077",
+          "label": "유닛 선택과 지시 UI 보기",
+          "start": 10,
+          "end": 12,
+          "evidence_range": {
+            "start": 10,
+            "end": 12
+          },
+          "description": "하단 건설 UI와 건물 추가, 선택된 유닛의 초록 표시, 적 무리와 성벽·방어 시설의 교전.",
+          "limitations": [
+            "Early Access 공식 영상의 기본 식민지 예시예요. 모든 연구·모집 입력과 일시정지 규칙은 확인한 범위가 아니에요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/2607060-detail.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "core:4957110:stage1_4957110_D3",
+      "target_id": null,
+      "appid": 4957110,
+      "kind": "core_experience",
+      "core_evidence_ref": "stage1_4957110_D3",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "stage1_4957110_D1"
+        },
+        {
+          "dimension": "D2",
+          "evidence_ref": "stage1_4957110_D2"
+        },
+        {
+          "dimension": "D3",
+          "evidence_ref": "stage1_4957110_D3"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "기존 질문·항목 문구와 모든 필수 설명 유지. 영상 관찰은 특징 상태나 사용자 선호가 아님.",
+      "limitation": "전투와 구성 화면의 예시예요. 20웨이브 전체·자동 발동 순서와 직접 대시 입력까지 확인한 영상은 아니에요.",
+      "scenes": [
+        {
+          "id": "x17-4957110-core-1",
+          "video_id": "steam:4957110:1383698964",
+          "label": "적 무리 속에서 이동하며 싸우기",
+          "start": 0.5,
+          "end": 7,
+          "evidence_range": {
+            "start": 0.5,
+            "end": 7
+          },
+          "description": "군중 전투 중 캐릭터 위치·공격 효과가 바뀌며 훈련 수치와 구매 선택 화면이 나온다.",
+          "limitations": [
+            "전투와 구성 화면의 예시예요. 20웨이브 전체·자동 발동 순서와 직접 대시 입력까지 확인한 영상은 아니에요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/4957110-detail.jpg"
+        },
+        {
+          "id": "x17-4957110-core-2",
+          "video_id": "steam:4957110:1383698964",
+          "label": "웨이브 사이 구성 화면 보기",
+          "start": 36,
+          "end": 37,
+          "evidence_range": {
+            "start": 36,
+            "end": 37
+          },
+          "description": "군중 전투 중 캐릭터 위치·공격 효과가 바뀌며 훈련 수치와 구매 선택 화면이 나온다.",
+          "limitations": [
+            "전투와 구성 화면의 예시예요. 20웨이브 전체·자동 발동 순서와 직접 대시 입력까지 확인한 영상은 아니에요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/4957110-detail.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "core:3444020:stage2_3444020_D3",
+      "target_id": null,
+      "appid": 3444020,
+      "kind": "core_experience",
+      "core_evidence_ref": "stage2_3444020_D3",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "stage2_3444020_D1"
+        },
+        {
+          "dimension": "D2",
+          "evidence_ref": "stage2_3444020_D2"
+        },
+        {
+          "dimension": "D3",
+          "evidence_ref": "stage2_3444020_D3"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "기존 질문·항목 문구와 모든 필수 설명 유지. 영상 관찰은 특징 상태나 사용자 선호가 아님.",
+      "limitation": "패와 점수 처리의 예시예요. 실제 버림패 입력·모든 스킬과 일반 대전 마작 규칙 전체를 입증하지는 않아요.",
+      "scenes": [
+        {
+          "id": "x17-3444020-core-1",
+          "video_id": "steam:3444020:31202219",
+          "label": "패 조합과 점수 처리 보기",
+          "start": 37,
+          "end": 39,
+          "evidence_range": {
+            "start": 37,
+            "end": 39
+          },
+          "description": "손패·조합 강조·점수 수치 및 경로 노드, 이후 펼쳐진 패와 선택·점수 결과.",
+          "limitations": [
+            "패와 점수 처리의 예시예요. 실제 버림패 입력·모든 스킬과 일반 대전 마작 규칙 전체를 입증하지는 않아요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/3444020-detail.jpg"
+        },
+        {
+          "id": "x17-3444020-core-2",
+          "video_id": "steam:3444020:31202219",
+          "label": "보상 경로 보기",
+          "start": 40,
+          "end": 41,
+          "evidence_range": {
+            "start": 40,
+            "end": 41
+          },
+          "description": "손패·조합 강조·점수 수치 및 경로 노드, 이후 펼쳐진 패와 선택·점수 결과.",
+          "limitations": [
+            "패와 점수 처리의 예시예요. 실제 버림패 입력·모든 스킬과 일반 대전 마작 규칙 전체를 입증하지는 않아요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/3444020-detail.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "E_X23_MAHJONG_CONTROL@1",
+      "target_id": "X23_MAHJONG_CONTROL_a",
+      "appid": 3444020,
+      "kind": "experience",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "stage2_3444020_D1"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "기존 질문·항목 문구와 모든 필수 설명 유지. 영상 관찰은 특징 상태나 사용자 선호가 아님.",
+      "limitation": "패와 점수 처리의 예시예요. 실제 버림패 입력·모든 스킬과 일반 대전 마작 규칙 전체를 입증하지는 않아요.",
+      "scenes": [
+        {
+          "id": "x17-3444020-control-1",
+          "video_id": "steam:3444020:31202219",
+          "label": "패와 조합 선택 화면 보기",
+          "start": 68,
+          "end": 73,
+          "evidence_range": {
+            "start": 68,
+            "end": 73
+          },
+          "description": "손패·조합 강조·점수 수치 및 경로 노드, 이후 펼쳐진 패와 선택·점수 결과.",
+          "limitations": [
+            "패와 점수 처리의 예시예요. 실제 버림패 입력·모든 스킬과 일반 대전 마작 규칙 전체를 입증하지는 않아요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/3444020-detail.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "core:3103780:stage2_3103780_D3",
+      "target_id": null,
+      "appid": 3103780,
+      "kind": "core_experience",
+      "core_evidence_ref": "stage2_3103780_D3",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "stage2_3103780_D1"
+        },
+        {
+          "dimension": "D2",
+          "evidence_ref": "stage2_3103780_D2"
+        },
+        {
+          "dimension": "D3",
+          "evidence_ref": "stage2_3103780_D3"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "기존 질문·항목 문구와 모든 필수 설명 유지. 영상 관찰은 특징 상태나 사용자 선호가 아님.",
+      "limitation": "육성과 전투의 예시예요. 전투 명령을 고르는 순간과 한 해 전체·결말 분기는 이 구간에서 확인하지 않았어요.",
+      "scenes": [
+        {
+          "id": "x17-3103780-core-1",
+          "video_id": "steam:3103780:585729298",
+          "label": "먹이 메뉴로 육성하기",
+          "start": 6,
+          "end": 7,
+          "evidence_range": {
+            "start": 6,
+            "end": 7
+          },
+          "description": "먹이 품목과 확인창·능력 수치, 활동 선택 팝업, 전투와 효과·대화 컷.",
+          "limitations": [
+            "육성과 전투의 예시예요. 전투 명령을 고르는 순간과 한 해 전체·결말 분기는 이 구간에서 확인하지 않았어요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/3103780-detail.jpg"
+        },
+        {
+          "id": "x17-3103780-core-2",
+          "video_id": "steam:3103780:585729298",
+          "label": "활동 선택 화면 보기",
+          "start": 11,
+          "end": 11.8,
+          "evidence_range": {
+            "start": 11,
+            "end": 11.8
+          },
+          "description": "먹이 품목과 확인창·능력 수치, 활동 선택 팝업, 전투와 효과·대화 컷.",
+          "limitations": [
+            "육성과 전투의 예시예요. 전투 명령을 고르는 순간과 한 해 전체·결말 분기는 이 구간에서 확인하지 않았어요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/3103780-detail.jpg"
+        },
+        {
+          "id": "x17-3103780-core-3",
+          "video_id": "steam:3103780:585729298",
+          "label": "육성 뒤 전투 연출 보기",
+          "start": 24,
+          "end": 27,
+          "evidence_range": {
+            "start": 24,
+            "end": 27
+          },
+          "description": "먹이 품목과 확인창·능력 수치, 활동 선택 팝업, 전투와 효과·대화 컷.",
+          "limitations": [
+            "육성과 전투의 예시예요. 전투 명령을 고르는 순간과 한 해 전체·결말 분기는 이 구간에서 확인하지 않았어요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/3103780-detail.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "E_X23_SAIL_CONTROL@1",
+      "target_id": "X23_SAIL_CONTROL_a",
+      "appid": 2074480,
+      "kind": "experience",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "stage2_2074480_D1"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "기존 질문·항목 문구와 모든 필수 설명 유지. 영상 관찰은 특징 상태나 사용자 선호가 아님.",
+      "limitation": "선원과 목적지 메뉴의 예시예요. 비전투 시간 구조 계약 공백을 해소하거나 자동 core 질문을 여는 자료는 아니에요.",
+      "scenes": [
+        {
+          "id": "x17-2074480-control-1",
+          "video_id": "steam:2074480:511374",
+          "label": "선원 구성과 배치 보기",
+          "start": 9,
+          "end": 12,
+          "evidence_range": {
+            "start": 9,
+            "end": 12
+          },
+          "description": "격자의 선원 아이콘을 집어 위치를 바꾸고 목적지 목록의 체크 선택이 바뀐다.",
+          "limitations": [
+            "선원과 목적지 메뉴의 예시예요. 비전투 시간 구조 계약 공백을 해소하거나 자동 core 질문을 여는 자료는 아니에요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/2074480-detail.jpg"
+        },
+        {
+          "id": "x17-2074480-control-2",
+          "video_id": "steam:2074480:511374",
+          "label": "다음 목적지 선택 보기",
+          "start": 14,
+          "end": 17,
+          "evidence_range": {
+            "start": 14,
+            "end": 17
+          },
+          "description": "격자의 선원 아이콘을 집어 위치를 바꾸고 목적지 목록의 체크 선택이 바뀐다.",
+          "limitations": [
+            "선원과 목적지 메뉴의 예시예요. 비전투 시간 구조 계약 공백을 해소하거나 자동 core 질문을 여는 자료는 아니에요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/2074480-detail.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "core:3832490:stage2_3832490_D3",
+      "target_id": null,
+      "appid": 3832490,
+      "kind": "core_experience",
+      "core_evidence_ref": "stage2_3832490_D3",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "stage2_3832490_D1"
+        },
+        {
+          "dimension": "D2",
+          "evidence_ref": "stage2_3832490_D2"
+        },
+        {
+          "dimension": "D3",
+          "evidence_ref": "stage2_3832490_D3"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "기존 질문·항목 문구와 모든 필수 설명 유지. 영상 관찰은 특징 상태나 사용자 선호가 아님.",
+      "limitation": "가상 폴더 전투의 예시예요. 커서 아바타의 키보드·스틱 이동과 실제 마우스 포인터를 화면만으로 구분하지는 못해요.",
+      "scenes": [
+        {
+          "id": "x17-3832490-core-1",
+          "video_id": "steam:3832490:903665414",
+          "label": "무기 선택과 폴더 전투 보기",
+          "start": 25,
+          "end": 30,
+          "evidence_range": {
+            "start": 25,
+            "end": 30
+          },
+          "description": "무기 아이콘 Double-Click to Equip 도움말, 커서 아바타 주변의 위험·파일, 파일/강화 목록과 전투 화면.",
+          "limitations": [
+            "가상 폴더 전투의 예시예요. 커서 아바타의 키보드·스틱 이동과 실제 마우스 포인터를 화면만으로 구분하지는 못해요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/3832490-detail.jpg"
+        },
+        {
+          "id": "x17-3832490-core-2",
+          "video_id": "steam:3832490:903665414",
+          "label": "파일 보상과 강화 구성 보기",
+          "start": 50,
+          "end": 53,
+          "evidence_range": {
+            "start": 50,
+            "end": 53
+          },
+          "description": "무기 아이콘 Double-Click to Equip 도움말, 커서 아바타 주변의 위험·파일, 파일/강화 목록과 전투 화면.",
+          "limitations": [
+            "가상 폴더 전투의 예시예요. 커서 아바타의 키보드·스틱 이동과 실제 마우스 포인터를 화면만으로 구분하지는 못해요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/3832490-detail.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "core:337320:stage3_337320_D3",
+      "target_id": null,
+      "appid": 337320,
+      "kind": "core_experience",
+      "core_evidence_ref": "stage3_337320_D3",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "stage3_337320_D1"
+        },
+        {
+          "dimension": "D2",
+          "evidence_ref": "enrich_337320_beneath_dev"
+        },
+        {
+          "dimension": "D3",
+          "evidence_ref": "stage3_337320_D3"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "기존 질문·항목 문구와 모든 필수 설명 유지. 영상 관찰은 특징 상태나 사용자 선호가 아님.",
+      "limitation": "BENEATH라고 표시된 장면만 질문에 연결했어요. 이후에는 Scenario·Arena 등 질문 범위 밖 모드도 나와요. 모든 발차기 입력을 보여 주지는 않아요.",
+      "scenes": [
+        {
+          "id": "x17-337320-core-1",
+          "video_id": "steam:337320:389494",
+          "label": "Beneath 지하 탐색 보기",
+          "start": 34,
+          "end": 38,
+          "evidence_range": {
+            "start": 34,
+            "end": 38
+          },
+          "description": "영상 내 BENEATH 표기가 있는 지하 동굴·통로·몬스터와 근접 무기의 타격 및 복셀 파괴.",
+          "limitations": [
+            "BENEATH라고 표시된 장면만 질문에 연결했어요. 이후에는 Scenario·Arena 등 질문 범위 밖 모드도 나와요. 모든 발차기 입력을 보여 주지는 않아요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/337320-detail.jpg"
+        },
+        {
+          "id": "x17-337320-core-2",
+          "video_id": "steam:337320:389494",
+          "label": "Beneath의 적과 전투하기",
+          "start": 41,
+          "end": 46,
+          "evidence_range": {
+            "start": 41,
+            "end": 46
+          },
+          "description": "영상 내 BENEATH 표기가 있는 지하 동굴·통로·몬스터와 근접 무기의 타격 및 복셀 파괴.",
+          "limitations": [
+            "BENEATH라고 표시된 장면만 질문에 연결했어요. 이후에는 Scenario·Arena 등 질문 범위 밖 모드도 나와요. 모든 발차기 입력을 보여 주지는 않아요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/337320-detail.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "E_X30_BENEATH_CONTROL@1",
+      "target_id": "X30_BENEATH_CONTROL_a",
+      "appid": 337320,
+      "kind": "experience",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "stage3_337320_D1"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "기존 질문·항목 문구와 모든 필수 설명 유지. 영상 관찰은 특징 상태나 사용자 선호가 아님.",
+      "limitation": "BENEATH라고 표시된 장면만 질문에 연결했어요. 이후에는 Scenario·Arena 등 질문 범위 밖 모드도 나와요. 모든 발차기 입력을 보여 주지는 않아요.",
+      "scenes": [
+        {
+          "id": "x17-337320-control-1",
+          "video_id": "steam:337320:389494",
+          "label": "Beneath 근접 타격 보기",
+          "start": 42,
+          "end": 46,
+          "evidence_range": {
+            "start": 42,
+            "end": 46
+          },
+          "description": "영상 내 BENEATH 표기가 있는 지하 동굴·통로·몬스터와 근접 무기의 타격 및 복셀 파괴.",
+          "limitations": [
+            "BENEATH라고 표시된 장면만 질문에 연결했어요. 이후에는 Scenario·Arena 등 질문 범위 밖 모드도 나와요. 모든 발차기 입력을 보여 주지는 않아요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/337320-detail.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "core:1970030:stage3_1970030_D3",
+      "target_id": null,
+      "appid": 1970030,
+      "kind": "core_experience",
+      "core_evidence_ref": "stage3_1970030_D3",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "stage3_1970030_D1"
+        },
+        {
+          "dimension": "D2",
+          "evidence_ref": "stage3_1970030_D2"
+        },
+        {
+          "dimension": "D3",
+          "evidence_ref": "stage3_1970030_D3"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "기존 질문·항목 문구와 모든 필수 설명 유지. 영상 관찰은 특징 상태나 사용자 선호가 아님.",
+      "limitation": "감정별 능력의 시각적 예시예요. 전환 버튼의 입력 순간이나 모든 감정·아이템 조합까지 검증한 것은 아니에요.",
+      "scenes": [
+        {
+          "id": "x17-1970030-core-1",
+          "video_id": "steam:1970030:193295194",
+          "label": "횡스크롤 탐색과 전투 보기",
+          "start": 22,
+          "end": 24,
+          "evidence_range": {
+            "start": 22,
+            "end": 24
+          },
+          "description": "기본 코코로의 횡스크롤 전투에서 怒 표시와 큰 근접 공격, 哀 표시와 방어막 효과가 구분된다.",
+          "limitations": [
+            "감정별 능력의 시각적 예시예요. 전환 버튼의 입력 순간이나 모든 감정·아이템 조합까지 검증한 것은 아니에요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/1970030-detail.jpg"
+        },
+        {
+          "id": "x17-1970030-core-2",
+          "video_id": "steam:1970030:193295194",
+          "label": "감정에 따른 근접 전투 보기",
+          "start": 30,
+          "end": 32,
+          "evidence_range": {
+            "start": 30,
+            "end": 32
+          },
+          "description": "기본 코코로의 횡스크롤 전투에서 怒 표시와 큰 근접 공격, 哀 표시와 방어막 효과가 구분된다.",
+          "limitations": [
+            "감정별 능력의 시각적 예시예요. 전환 버튼의 입력 순간이나 모든 감정·아이템 조합까지 검증한 것은 아니에요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/1970030-detail.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "E_X30_EMOTION_CONTROL@1",
+      "target_id": "X30_EMOTION_CONTROL_a",
+      "appid": 1970030,
+      "kind": "experience",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "stage3_1970030_D1"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "기존 질문·항목 문구와 모든 필수 설명 유지. 영상 관찰은 특징 상태나 사용자 선호가 아님.",
+      "limitation": "감정별 능력의 시각적 예시예요. 전환 버튼의 입력 순간이나 모든 감정·아이템 조합까지 검증한 것은 아니에요.",
+      "scenes": [
+        {
+          "id": "x17-1970030-control-1",
+          "video_id": "steam:1970030:193295194",
+          "label": "분노 감정의 근접 공격 보기",
+          "start": 30,
+          "end": 32,
+          "evidence_range": {
+            "start": 30,
+            "end": 32
+          },
+          "description": "기본 코코로의 횡스크롤 전투에서 怒 표시와 큰 근접 공격, 哀 표시와 방어막 효과가 구분된다.",
+          "limitations": [
+            "감정별 능력의 시각적 예시예요. 전환 버튼의 입력 순간이나 모든 감정·아이템 조합까지 검증한 것은 아니에요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/1970030-detail.jpg"
+        },
+        {
+          "id": "x17-1970030-control-2",
+          "video_id": "steam:1970030:193295194",
+          "label": "슬픔 감정의 방어막 보기",
+          "start": 39,
+          "end": 41,
+          "evidence_range": {
+            "start": 39,
+            "end": 41
+          },
+          "description": "기본 코코로의 횡스크롤 전투에서 怒 표시와 큰 근접 공격, 哀 표시와 방어막 효과가 구분된다.",
+          "limitations": [
+            "감정별 능력의 시각적 예시예요. 전환 버튼의 입력 순간이나 모든 감정·아이템 조합까지 검증한 것은 아니에요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/1970030-detail.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "core:2097230:stage3_2097230_D3",
+      "target_id": null,
+      "appid": 2097230,
+      "kind": "core_experience",
+      "core_evidence_ref": "stage3_2097230_D3",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "stage3_2097230_D1"
+        },
+        {
+          "dimension": "D2",
+          "evidence_ref": "enrich_2097230_turnip_play"
+        },
+        {
+          "dimension": "D3",
+          "evidence_ref": "stage3_2097230_D3"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "기존 질문·항목 문구와 모든 필수 설명 유지. 영상 관찰은 특징 상태나 사용자 선호가 아님.",
+      "limitation": "기본 은행 강도의 짧은 예시예요. 도전 타이머 만료 후 압박 규칙과 모든 입력을 보여 주지는 않아요.",
+      "scenes": [
+        {
+          "id": "x17-2097230-core-1",
+          "video_id": "steam:2097230:648943",
+          "label": "은행의 전리품을 챙기기",
+          "start": 44,
+          "end": 47,
+          "evidence_range": {
+            "start": 44,
+            "end": 47
+          },
+          "description": "은행의 현금·귀중품 수집과 금액 표시, 경비·보스 주변 이동 및 총구/탄환·회피 장면.",
+          "limitations": [
+            "기본 은행 강도의 짧은 예시예요. 도전 타이머 만료 후 압박 규칙과 모든 입력을 보여 주지는 않아요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/2097230-detail.jpg"
+        },
+        {
+          "id": "x17-2097230-core-2",
+          "video_id": "steam:2097230:648943",
+          "label": "이동하며 총격전 벌이기",
+          "start": 18,
+          "end": 21,
+          "evidence_range": {
+            "start": 18,
+            "end": 21
+          },
+          "description": "은행의 현금·귀중품 수집과 금액 표시, 경비·보스 주변 이동 및 총구/탄환·회피 장면.",
+          "limitations": [
+            "기본 은행 강도의 짧은 예시예요. 도전 타이머 만료 후 압박 규칙과 모든 입력을 보여 주지는 않아요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/2097230-detail.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "E_X30_BANK_CONTROL@1",
+      "target_id": "X30_BANK_CONTROL_a",
+      "appid": 2097230,
+      "kind": "experience",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "stage3_2097230_D1"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "기존 질문·항목 문구와 모든 필수 설명 유지. 영상 관찰은 특징 상태나 사용자 선호가 아님.",
+      "limitation": "기본 은행 강도의 짧은 예시예요. 도전 타이머 만료 후 압박 규칙과 모든 입력을 보여 주지는 않아요.",
+      "scenes": [
+        {
+          "id": "x17-2097230-control-1",
+          "video_id": "steam:2097230:648943",
+          "label": "캐릭터 이동과 총격 보기",
+          "start": 18,
+          "end": 21,
+          "evidence_range": {
+            "start": 18,
+            "end": 21
+          },
+          "description": "은행의 현금·귀중품 수집과 금액 표시, 경비·보스 주변 이동 및 총구/탄환·회피 장면.",
+          "limitations": [
+            "기본 은행 강도의 짧은 예시예요. 도전 타이머 만료 후 압박 규칙과 모든 입력을 보여 주지는 않아요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/2097230-detail.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "E_X30_POT_CONTROL@1",
+      "target_id": "X30_POT_CONTROL_a",
+      "appid": 4914600,
+      "kind": "experience",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "stage3_4914600_D1"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "기존 질문·항목 문구와 모든 필수 설명 유지. 영상 관찰은 특징 상태나 사용자 선호가 아님.",
+      "limitation": "배치와 아이템 정보의 예시예요. 시간 구조의 계약 공백을 해소하거나 자동 core 질문을 추가하지 않아요.",
+      "scenes": [
+        {
+          "id": "x17-4914600-control-1",
+          "video_id": "steam:4914600:1066094340",
+          "label": "냄비 칸에 재료 배치하기",
+          "start": 14,
+          "end": 17,
+          "evidence_range": {
+            "start": 14,
+            "end": 17
+          },
+          "description": "Shop/Battle/Bag 격자 사이에서 물건 위치가 바뀌고 초록 배치 미리보기·아이템 효과 툴팁이 보인다.",
+          "limitations": [
+            "배치와 아이템 정보의 예시예요. 시간 구조의 계약 공백을 해소하거나 자동 core 질문을 추가하지 않아요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/4914600-detail.jpg"
+        },
+        {
+          "id": "x17-4914600-control-2",
+          "video_id": "steam:4914600:1066094340",
+          "label": "배치와 시너지 정보 보기",
+          "start": 26,
+          "end": 29,
+          "evidence_range": {
+            "start": 26,
+            "end": 29
+          },
+          "description": "Shop/Battle/Bag 격자 사이에서 물건 위치가 바뀌고 초록 배치 미리보기·아이템 효과 툴팁이 보인다.",
+          "limitations": [
+            "배치와 아이템 정보의 예시예요. 시간 구조의 계약 공백을 해소하거나 자동 core 질문을 추가하지 않아요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/4914600-detail.jpg"
+        }
+      ]
+    },
+    {
+      "question_id": "E_X30_SWORD_CONTROL@1",
+      "target_id": "X30_SWORD_CONTROL_a",
+      "appid": 1125240,
+      "kind": "experience",
+      "required_evidence": [
+        {
+          "dimension": "D1",
+          "evidence_ref": "stage3_1125240_D1"
+        }
+      ],
+      "assessment": "B",
+      "required_text_policy": "preserve_question_presentation_prompt_and_all_essential",
+      "required_text_reference": "기존 질문·항목 문구와 모든 필수 설명 유지. 영상 관찰은 특징 상태나 사용자 선호가 아님.",
+      "limitation": "VR 시점의 검격 예시예요. 실제 신체 수행·이동 편안함과 막기·던지기 전부를 보여 주지는 않아요. 자동 core 차단은 유지해요.",
+      "scenes": [
+        {
+          "id": "x17-1125240-control-1",
+          "video_id": "steam:1125240:364074",
+          "label": "VR 던전에서 검격 보기",
+          "start": 28,
+          "end": 30,
+          "evidence_range": {
+            "start": 28,
+            "end": 30
+          },
+          "description": "손에 든 검의 방향과 위치가 바뀌고 근거리 적에게 검격·피해가 발생하며 전리품·함정 주변을 이동한다.",
+          "limitations": [
+            "VR 시점의 검격 예시예요. 실제 신체 수행·이동 편안함과 막기·던지기 전부를 보여 주지는 않아요. 자동 core 차단은 유지해요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/1125240-detail.jpg"
+        },
+        {
+          "id": "x17-1125240-control-2",
+          "video_id": "steam:1125240:364074",
+          "label": "손의 무기와 던전 상호작용 보기",
+          "start": 32,
+          "end": 37,
+          "evidence_range": {
+            "start": 32,
+            "end": 37
+          },
+          "description": "손에 든 검의 방향과 위치가 바뀌고 근거리 적에게 검격·피해가 발생하며 전리품·함정 주변을 이동한다.",
+          "limitations": [
+            "VR 시점의 검격 예시예요. 실제 신체 수행·이동 편안함과 막기·던지기 전부를 보여 주지는 않아요. 자동 core 차단은 유지해요.",
+            "샘플 프레임 검수이며 음성·연속 실제 입력을 검증한 것은 아님"
+          ],
+          "playback_observation": "video-expansion-2026-12-04/evidence/1125240-detail.jpg"
+        }
+      ]
+    }
+  ]
+}

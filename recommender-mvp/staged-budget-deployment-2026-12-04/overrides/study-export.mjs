@@ -1,0 +1,26 @@
+import {readFileSync,readdirSync,lstatSync,writeFileSync,existsSync} from 'node:fs';
+import {join,resolve} from 'node:path';
+import {pathToFileURL} from 'node:url';
+const uuid=/^[a-f\d]{8}-[a-f\d]{4}-[a-f\d]{4}-[a-f\d]{4}-[a-f\d]{12}\.json$/;
+const evaluated=g=>['interest','familiarity','reason_fit','comment'].some(k=>g[k]!==null&&g[k]!==undefined&&g[k]!=='');
+export function studyCSV(result){
+ const columns=['session_id','policy','initial_budget','final_budget','questions_presented','answered_questions','completed_12','extended_12','completed_16','extended_16','completed_20','mid_question_stop','questions_exhausted','recommendation_completed','duration_ms','initial_games','after_games','initial_service','after_service'];
+ const cell=v=>{let s=String(v??'');if(/^[=+@-]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"';};
+ const rows=result.records.map(r=>({session_id:r.session_id,policy:r.policy?.id??'fine',initial_budget:r.question_budget?.initial??12,final_budget:r.question_budget?.final??r.policy?.question_limit??12,questions_presented:r.question_count,answered_questions:r.question_budget?.answered_questions??null,...r.question_budget,recommendation_completed:r.recommendation_completed,duration_ms:r.duration_ms,initial_games:JSON.stringify(r.initial?.games??[]),after_games:JSON.stringify(r.after?.games??[]),initial_service:JSON.stringify(r.initial?.service??{}),after_service:JSON.stringify(r.after?.service??{})}));
+ return '\uFEFF'+[columns.map(cell).join(','),...rows.map(r=>columns.map(k=>cell(r[k])).join(','))].join('\r\n')+'\r\n';
+}
+export function exportStudy({root,environment}){
+ if(!['production','synthetic','development'].includes(environment))throw Error('Explicit study environment required');
+ const directory=resolve(root),marker=JSON.parse(readFileSync(join(directory,'environment.json'),'utf8'));
+ if(marker.environment!==environment||marker.schema_version!=='presentation-user-test/1')throw Error('Study environment mismatch');
+ const records=readdirSync(directory,{withFileTypes:true}).filter(e=>e.isFile()&&uuid.test(e.name)&&!lstatSync(join(directory,e.name)).isSymbolicLink()).map(e=>JSON.parse(readFileSync(join(directory,e.name),'utf8')));
+ if(records.some(r=>r.schema_version!=='anonymous-user-study/1'||r.environment!==environment||r.synthetic!==(environment==='synthetic')||r.consent?.accepted!==true))throw Error('Mixed or unconsented study records');
+ const phases={};for(const phase of ['initial','after']){const gs=records.flatMap(r=>(r[phase]?.games??[]).filter(evaluated));phases[phase]={feedback_sessions:records.filter(r=>r[phase]).length,evaluated_recommended_game_records:gs.length,positive:gs.filter(g=>g.interest==='yes').length,negative:gs.filter(g=>g.interest==='no').length,interested_unsure:gs.filter(g=>g.interest==='maybe').length,known_or_played:gs.filter(g=>g.interest==='known').length,judgment_unknown:gs.filter(g=>g.interest==='unknown').length,interest_unanswered:gs.filter(g=>g.interest===null).length};}
+ const unknown={},problems={};for(const r of records){for(const q of r.questions??[]){const n=q.responses.filter(a=>a.value==='unknown').length;if(n){const c=unknown[q.key]??={response_events:0,session_ids:new Set()};c.response_events+=n;c.session_ids.add(r.session_id);}}for(const id of r.initial?.service?.hard_question_ids??[]){const q=r.questions.find(q=>q.exposure_id===id),key=q?.key??id;problems[key]=(problems[key]??0)+1;}}
+ const missing=records.flatMap(r=>(r.after?.omitted??[]).filter(g=>g.interest==='yes').map(g=>({session_id:r.session_id,...g}))),errors=records.flatMap(r=>r.errors??[]);
+ return {schema_version:'user-study-export/1',holdout_overlap:'not_checked',environment,unit:'anonymous consenting sessions; not unique people',summary:{started_sessions:records.length,recommendation_completed_sessions:records.filter(r=>r.recommendation_completed).length,feedback_sessions:records.filter(r=>r.initial||r.after).length,test_completed_sessions:records.filter(r=>r.test_completed).length,phases,interested_omitted_game_records:missing.length,unknown_by_question:Object.fromEntries(Object.entries(unknown).map(([k,v])=>[k,{response_events:v.response_events,sessions:v.session_ids.size}])),question_problem_reports:problems,error_sessions:records.filter(r=>r.errors?.length).length,error_events:errors.length},interested_omitted:missing,records};
+}
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
+ const args=process.argv.slice(2),values={};for(let i=0;i<args.length;i+=2){if(!['--root','--environment','--output','--csv'].includes(args[i])||!args[i+1])throw Error('Usage: node study-export.mjs --root PATH --environment production|synthetic --output NEW.json [--csv NEW.csv]');values[args[i].slice(2)]=args[i+1];}
+ if(!values.root||!values.environment||!values.output)throw Error('Explicit --root, --environment, --output required');const result=exportStudy(values);if(existsSync(values.output)||(values.csv&&existsSync(values.csv)))throw Error('Choose new export files');writeFileSync(resolve(values.output),JSON.stringify(result,null,2)+'\n',{flag:'wx',mode:0o600});if(values.csv)writeFileSync(resolve(values.csv),studyCSV(result),{flag:'wx',mode:0o600});console.log(JSON.stringify({output:resolve(values.output),environment:values.environment,summary:result.summary}));
+}

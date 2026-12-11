@@ -1,0 +1,7 @@
+{
+  "operating_release": "20261204-reviewed-video-hls-v2",
+  "assembly_sha256": "30733c9b3c6993cd2f4847c1a773fafe6e4b8f46697d183753d4e924cfbf637c",
+  "reference_manifest_sha256": "a87bf8ea65e7746c2f4432703461b211ce79826e67bf9ed53fb88fc72de739d8",
+  "assets_sha256": "9f0db5e7634e2aa1c595ea8dd46884842e3f8ed84a3574359f5135b6782ed544",
+  "provenance_sha256": "74ef5638b318c2dfec0ae8842983f50bea604fa94b402590c7f6008a539cca50"
+}

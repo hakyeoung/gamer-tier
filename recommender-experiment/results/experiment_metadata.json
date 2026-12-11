@@ -1,0 +1,111 @@
+{
+  "config": {
+    "seed": 20250923,
+    "top_n": 10,
+    "min_user_interactions": 5,
+    "min_game_interactions": 5,
+    "max_eval_users": 5000,
+    "knn_values": [
+      20,
+      50,
+      100
+    ],
+    "als_factors": 64,
+    "als_regularization": 0.01,
+    "als_iterations": 20,
+    "bpr_factors": 64,
+    "bpr_regularization": 0.01,
+    "bpr_learning_rate": 0.01,
+    "bpr_iterations": 50,
+    "playtime_alphas": [
+      1.0,
+      5.0
+    ]
+  },
+  "schema": {
+    "reviews_required_columns": {
+      "author_steamid": "string",
+      "appid": "int64",
+      "author_playtime_forever": "float64",
+      "voted_up": "boolean"
+    },
+    "applications_required_columns": {
+      "appid": "int64",
+      "name": "string",
+      "type": "string",
+      "release_date": "string"
+    },
+    "csv_header_inferred_types": {
+      "reviews": {
+        "appid": "object",
+        "author_steamid": "object",
+        "author_playtime_forever": "object",
+        "voted_up": "object"
+      },
+      "applications": {
+        "appid": "object",
+        "name": "object",
+        "type": "object",
+        "release_date": "object"
+      }
+    },
+    "playtime_unit": "minutes (Steam author_playtime_forever convention)"
+  },
+  "raw_profile": {
+    "reviews": 1048148,
+    "unique_users": 701884,
+    "unique_apps_in_reviews": 117311,
+    "applications": 239664,
+    "interaction_count_per_user": {
+      "mean": 1.4933350810105372,
+      "median": 1.0,
+      "p25": 1.0,
+      "p75": 1.0,
+      "max": 2392
+    },
+    "interaction_count_per_game": {
+      "mean": 8.934780199640272,
+      "median": 2.0,
+      "p25": 1.0,
+      "p75": 7.0,
+      "max": 100
+    },
+    "voted_up_ratio": 0.7609326163862355,
+    "zero_playtime_ratio": 0.16924136667722497,
+    "duplicate_user_app_rows": 8,
+    "rows_in_duplicate_user_app_groups": 14,
+    "has_duplicate_user_app_interactions": true,
+    "application_type_counts": {
+      "game": 150279,
+      "dlc": 53792,
+      "demo": 23521,
+      "music": 8713,
+      "<missing>": 2667,
+      "video": 692
+    }
+  },
+  "filtering": {
+    "type_filter": "applications.type == game (case-insensitive)",
+    "rows_after_game_type_filter": 865782,
+    "unique_pairs_after_deduplication": 865774,
+    "deduplicated_rows_removed": 8,
+    "min_user_interactions": 5,
+    "min_game_interactions": 5,
+    "iterative_filter_rounds": 19,
+    "final_interactions": 66455,
+    "final_users": 4748,
+    "final_games": 6324
+  },
+  "split": {
+    "method": "one random held-out interaction per user",
+    "seed": 20250923,
+    "train_interactions": 61707,
+    "test_interactions": 4748,
+    "evaluation_users": 4748,
+    "evaluation_user_sampling": "all eligible users"
+  },
+  "environment": {
+    "python": "3.12.5 (tags/v3.12.5:ff3bc82, Aug  6 2024, 20:45:27) [MSC v.1940 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0"
+  }
+}

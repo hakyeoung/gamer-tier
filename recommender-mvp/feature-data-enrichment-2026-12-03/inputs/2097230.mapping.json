@@ -1,0 +1,36 @@
+{
+  "document_type": "development_question_mapping_review",
+  "schema_version": "development-mapping-review/1",
+  "appid": 2097230,
+  "feature_sha256": "6155bafdc83cd0ce98c7fa307a3d96332aea55e19e791e7b5c6c6fd2e17697b5",
+  "bank_sha256": "30acbedc905f50cac89a0f23591cf12cc00535d006303dceac6a3ab916652253",
+  "reviews": [
+    {
+      "id": "reuse_Q02_a",
+      "target": {
+        "kind": "bank_facet",
+        "question_id": "Q02",
+        "facet_id": "Q02_a"
+      },
+      "disposition": "reuse_same_scope",
+      "semantic_text": "실시간으로 판단하고 반응하는 플레이",
+      "scope": "기본 은행 강도",
+      "reason": "기본 활성 전투·탐색에서 실시간 반응 범위만 연결. 조준·박자·전체 core·메뉴 정지로 확대하지 않음.",
+      "reviewer": {
+        "id": "codex",
+        "reference": "user-request:2026-12-03:D2-and-comparable-feature-enrichment"
+      },
+      "meaning_match": "same",
+      "scope_match": "same",
+      "basis": "documented_mechanic",
+      "claims": [
+        {
+          "dimension": "D2",
+          "evidence_ref": "enrich_2097230_turnip_play",
+          "scope": "기본 은행 강도",
+          "excerpt": "기본 은행 강도에서 이동·전투 중 실시간으로 탄을 피하고 대응하며, 도전 타이머가 줄어든다. 만료 뒤에는 추격 압박이 커지며 즉시 강제 종료로 동일시하지 않는다."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "schema_version": "reference-game-images/1",
+  "images": [
+    {
+      "appid": 250900,
+      "path": "/game-images/250900.jpg",
+      "source_url": "https://cdn.akamai.steamstatic.com/steam/apps/250900/library_600x900.jpg",
+      "kind": "steam_library_capsule",
+      "width": 300,
+      "height": 450,
+      "sha256": "30b38b6ba017287cb6e7f5a3e92932876a766d77ac6b7bd4c797d5816bd94221",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "appid": 1942280,
+      "path": "/game-images/1942280.jpg",
+      "source_url": "https://cdn.akamai.steamstatic.com/steam/apps/1942280/library_600x900.jpg",
+      "kind": "steam_library_capsule",
+      "width": 300,
+      "height": 450,
+      "sha256": "8a9ad1e241481b608ce4cc6aa6f078bd5e4eb2cab4103c4dc7375014618f6a5b",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "appid": 881100,
+      "path": "/game-images/881100.jpg",
+      "source_url": "https://cdn.akamai.steamstatic.com/steam/apps/881100/library_600x900.jpg",
+      "kind": "steam_library_capsule",
+      "width": 300,
+      "height": 450,
+      "sha256": "87dd4c08aa3273769ca28aedd2bba1823e8dd8d576595b6a1590a300ddd9c4c0",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "appid": 247080,
+      "path": "/game-images/247080.jpg",
+      "source_url": "https://cdn.akamai.steamstatic.com/steam/apps/247080/library_600x900.jpg",
+      "kind": "steam_library_capsule",
+      "width": 300,
+      "height": 450,
+      "sha256": "ef699e3e7ab38875613564b0be2a6e7e58b82107dfffc57a198f2045467c2965",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "appid": 2379780,
+      "path": "/game-images/2379780.jpg",
+      "source_url": "https://cdn.akamai.steamstatic.com/steam/apps/2379780/library_600x900.jpg",
+      "kind": "steam_library_capsule",
+      "width": 300,
+      "height": 450,
+      "sha256": "4c099ffabeed7c44697f225ee3d3a695eafb9f52b27fe4b4e6397c81c9f03e8b",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "appid": 646570,
+      "path": "/game-images/646570.jpg",
+      "source_url": "https://cdn.akamai.steamstatic.com/steam/apps/646570/library_600x900.jpg",
+      "kind": "steam_library_capsule",
+      "width": 300,
+      "height": 450,
+      "sha256": "ff50d553cfa131fa387e3bcc525a1f638d6c425152b7b981bee13b4ea988207e",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "appid": 590380,
+      "path": "/game-images/590380.jpg",
+      "source_url": "https://cdn.akamai.steamstatic.com/steam/apps/590380/library_600x900.jpg",
+      "kind": "steam_library_capsule",
+      "width": 300,
+      "height": 450,
+      "sha256": "0177be0a7b192b08c01898f07849576e7acf20dd6cc5eec9bbedf9ad0347382a",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "appid": 262060,
+      "path": "/game-images/262060.jpg",
+      "source_url": "https://cdn.akamai.steamstatic.com/steam/apps/262060/library_600x900.jpg",
+      "kind": "steam_library_capsule",
+      "width": 300,
+      "height": 450,
+      "sha256": "527d1d0894b24dc832a5b504013effb9fa24389d065b96b15feb18c7f05d4eaa",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "appid": 266510,
+      "path": "/game-images/266510.jpg",
+      "source_url": "https://cdn.akamai.steamstatic.com/steam/apps/266510/library_600x900.jpg",
+      "kind": "steam_library_capsule",
+      "width": 300,
+      "height": 450,
+      "sha256": "ac31989f0f6f05009a64d64d98581083a56200abec42ca5844d74a61398cd30e",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "appid": 1868140,
+      "path": "/game-images/1868140.jpg",
+      "source_url": "https://cdn.akamai.steamstatic.com/steam/apps/1868140/library_600x900.jpg",
+      "kind": "steam_library_capsule",
+      "width": 300,
+      "height": 450,
+      "sha256": "b512beb7232e4e6336e15cf4c7ff0cd7fb2e5da8a618c77877b5026f116aba28",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "appid": 588650,
+      "path": "/game-images/588650.jpg",
+      "source_url": "https://cdn.akamai.steamstatic.com/steam/apps/588650/library_600x900.jpg",
+      "kind": "steam_library_capsule",
+      "width": 300,
+      "height": 450,
+      "sha256": "8dca95e824178d0bce39a36a8bf2aa5b69a38190d953e410142a9655ed403903",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "appid": 692890,
+      "path": "/game-images/692890.jpg",
+      "source_url": "https://cdn.akamai.steamstatic.com/steam/apps/692890/library_600x900.jpg",
+      "kind": "steam_library_capsule",
+      "width": 300,
+      "height": 450,
+      "sha256": "c48f2f1dab7ef2fe32a6082b237173cc2b9bd4fbf78a7f22ff1218928fe8714a",
+      "checked_on": "2026-11-30"
+    },
+    {
+      "appid": 1102190,
+      "path": "/game-images/1102190.jpg",
+      "source_url": "https://cdn.akamai.steamstatic.com/steam/apps/1102190/library_600x900.jpg",
+      "kind": "steam_library_capsule",
+      "width": 300,
+      "height": 450,
+      "sha256": "b0b25cbbfc7608af4871a010fbf884ce3029b446f980a7843ac55c9e38609973",
+      "checked_on": "2026-11-30"
+    }
+  ]
+}

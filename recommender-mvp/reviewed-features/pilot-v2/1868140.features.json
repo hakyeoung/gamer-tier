@@ -1,0 +1,438 @@
+{
+  "document_type": "internal_game_features",
+  "schema_version": "0.10",
+  "dataset_role": "development_only",
+  "validation_games_accessed": false,
+  "games": [
+    {
+      "appid": 1868140,
+      "name": "DAVE THE DIVER",
+      "edition_scope": "기본 게임의 낮 잠수/밤 식당 루프. Roguelite는 Steam 사용자 태그; 게임 전체를 런 초기화 구조로 일반화하지 않음",
+      "dimensions": {
+        "D1": {
+          "description": "낮에는 직접 잠수해 작살·무기 등으로 어류를 포획하고, 밤에는 식당을 운영함. 두 국면의 조작을 하나로 합치지 않음.",
+          "status": "confirmed",
+          "scope": "낮 잠수 ↔ 밤 식당",
+          "note": "—",
+          "evidence_ref": "v09_1868140_D1"
+        },
+        "D2": {
+          "description": "기본 잠수에서는 물고기·위험에 맞춰 직접 이동·포획·탈출하는 실시간 반응을 수행한다. 저녁에는 메뉴를 준비한 뒤 손님에게 음식을 전달하는 시간 대응형 영업 서비스를 진행한다. 낮/밤의 일정 구분과 실제 잠수·영업 중 반응 시간 구조는 서로 다른 개념이다.",
+          "status": "confirmed",
+          "scope": "기본 PC 단독 일반 잠수의 이동·어획·위험 대응 / 초밥집 메뉴 준비와 영업 서비스의 단계 구분",
+          "note": "출시기 PC 플레이 서술에서 잠수와 영업 서비스의 시간 대응을 확인. 메뉴를 연 동안 배경이 정지하는지·정확한 영업 길이·모든 미니게임/DLC 시간 규칙은 미확인. 낮 잠수의 일반 선호 매핑을 식당 서비스 선호로 자동 확장하지 않음.",
+          "evidence_ref": "pilot_v2_1868140_D2_20261116"
+        },
+        "D3": {
+          "description": "해저 탐험·어획으로 얻은 자원을 초밥집 운영에 쓰고, 수익으로 장비를 강화하는 이중 루프.",
+          "status": "confirmed",
+          "scope": "잠수 ↔ 식당/강화",
+          "note": "—",
+          "evidence_ref": "v09_1868140_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "채집 자원과 식당 수익으로 장비를 업그레이드·제작함. 런별 조합형 빌드의 일반 규칙은 미확인.",
+            "status": "partial",
+            "scope": "다이빙 사이 장비 강화",
+            "note": "장기 장비 성장과 런 중 획득 아이템 조합을 동일시하지 않음.",
+            "evidence_ref": "v09_1868140_D4"
+          },
+          "growth_operations": [
+            {
+              "id": "1868140_growth_craft",
+              "targets": [
+                "equipment"
+              ],
+              "action": "acquire",
+              "phases": [
+                "between_dives",
+                "campaign_management"
+              ],
+              "unit_id": "operation",
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "partial",
+                  "value": "잠수 사이 장비를 제작함.",
+                  "evidence_refs": [
+                    "v09_1868140_D4"
+                  ],
+                  "limits": [
+                    "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                  ]
+                }
+              ],
+              "status": "partial",
+              "value": "채집 자원과 식당 수익으로 장비를 제작·확보함.",
+              "evidence_refs": [
+                "v09_1868140_D4"
+              ],
+              "limits": [
+                "이미 가진 장비의 강화와 별개인 제작. 런 중 무작위 아이템 획득으로 일반화하지 않음."
+              ]
+            },
+            {
+              "id": "1868140_growth_upgrade",
+              "targets": [
+                "equipment"
+              ],
+              "action": "upgrade",
+              "phases": [
+                "between_dives",
+                "campaign_management"
+              ],
+              "unit_id": "operation",
+              "results": [
+                {
+                  "type": "stat_change",
+                  "status": "unknown",
+                  "value": null,
+                  "evidence_refs": [
+                    "v09_1868140_D4"
+                  ],
+                  "limits": [
+                    "강화 항목별 수치·효과와 대체 행동의 변화는 미수집."
+                  ]
+                }
+              ],
+              "status": "partial",
+              "value": "잠수 사이 장비를 강화함.",
+              "evidence_refs": [
+                "v09_1868140_D4"
+              ],
+              "limits": [
+                "장기 장비 발전이며 런별 조합형 빌드와 동일하지 않음."
+              ]
+            }
+          ],
+          "unresolved_actions": [
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_1868140_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            },
+            {
+              "action": "remove_refine",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_1868140_D4"
+              ],
+              "limits": [
+                "해당 행위의 구체 규칙을 이번 근거 범위에서 확인하지 못함. 기능 부재가 아님."
+              ]
+            }
+          ],
+          "configuration_context": []
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "개별 잠수에서 산소가 소진되면 수집한 물고기·아이템을 잃는다고 명시. 장비 강화·식당 운영은 잠수 사이에 이어지지만 전체 캠페인 초기화는 확인되지 않음.",
+            "status": "partial",
+            "scope": "개별 잠수 ⊂ 장기 탐험/운영",
+            "note": "—",
+            "evidence_ref": "v09_1868140_D5"
+          },
+          "challenge_units": [
+            {
+              "id": "operation",
+              "kind": "ongoing_operation",
+              "parent_unit_id": null,
+              "status": "partial",
+              "value": "잠수와 식당·장비 운영이 이어지는 장기 진행.",
+              "evidence_refs": [
+                "v09_1868140_D5"
+              ],
+              "limits": [
+                "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+              ]
+            },
+            {
+              "id": "dive",
+              "kind": "dive",
+              "parent_unit_id": "operation",
+              "status": "partial",
+              "value": "장기 운영 안에서 수행하는 개별 잠수.",
+              "evidence_refs": [
+                "v09_1868140_D5"
+              ],
+              "limits": [
+                "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+              ]
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "1868140_reset_oxygen_depletion",
+              "trigger": "oxygen_depletion",
+              "unit_id": "dive",
+              "lost_state": {
+                "status": "partial",
+                "value": "해당 잠수에서 수집한 물고기·아이템을 잃는다고 원문에 기록됨.",
+                "evidence_refs": [
+                  "v09_1868140_D5"
+                ],
+                "limits": [
+                  "구출·회수 예외와 정확한 손실 목록은 미검증."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_1868140_D5"
+                ],
+                "limits": [
+                  "산소 소진 사건의 장비·자원별 보존 예외는 미확인."
+                ]
+              }
+            },
+            {
+              "id": "1868140_reset_failure",
+              "trigger": "failure",
+              "unit_id": "dive",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_1868140_D5"
+                ],
+                "limits": [
+                  "일반 실패 사건의 소실 상태는 별도 확인 필요. 다른 사건의 손실을 복사하지 않음."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_1868140_D5"
+                ],
+                "limits": [
+                  "일반 실패 사건의 유지 상태는 별도 확인 필요. 일반적인 다음 도전 접근 기록과 구별."
+                ]
+              }
+            },
+            {
+              "id": "1868140_reset_abandonment",
+              "trigger": "abandonment",
+              "unit_id": "dive",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_1868140_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 소실 상태는 별도 확인 필요. 다른 사건의 손실을 복사하지 않음."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_1868140_D5"
+                ],
+                "limits": [
+                  "중도 포기 사건의 유지 상태는 별도 확인 필요. 일반적인 다음 도전 접근 기록과 구별."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [
+            {
+              "id": "1868140_persistent_operation",
+              "kind": "existing_power",
+              "from_unit_id": "dive",
+              "to_unit_id": "operation",
+              "state": {
+                "status": "partial",
+                "value": "잠수 사이 장비 강화·식당 운영이 이어짐.",
+                "evidence_refs": [
+                  "v09_1868140_D5"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              },
+              "condition": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [
+                  "v09_1868140_D5"
+                ],
+                "limits": [
+                  "실패·포기별 모든 유지 예외는 미확인."
+                ]
+              }
+            }
+          ],
+          "progression": [
+            {
+              "id": "1868140_progression_equipment",
+              "kind": "power_development",
+              "unit_id": "operation",
+              "targets": [
+                "equipment"
+              ],
+              "condition": {
+                "status": "partial",
+                "value": "잠수 채집 자원·식당 수익을 사용함.",
+                "evidence_refs": [
+                  "v09_1868140_D3",
+                  "v09_1868140_D4"
+                ],
+                "limits": [
+                  "장비별 자원·스토리 접근 조건은 미수집."
+                ]
+              },
+              "effect": {
+                "status": "partial",
+                "value": "장기 운영에서 기존 장비를 강화함.",
+                "evidence_refs": [
+                  "v09_1868140_D4"
+                ],
+                "limits": [
+                  "원문에 명시된 범위만 기록하며 세부 규칙·예외는 미확인."
+                ]
+              }
+            }
+          ],
+          "unresolved": [
+            {
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [
+                "v09_1868140_D5"
+              ],
+              "limits": [
+                "새 콘텐츠의 구체적 해금 조건과 전체 운영 초기화는 미확인. 장비 강화만으로 해금 구조를 확정하지 않음."
+              ]
+            }
+          ]
+        },
+        "D6A": {
+          "description": "잠수 중 화면 HUD에 **남은 산소(O₂), 수심, 소지 중량/상한**이 수치·게이지로 나타나며, 산소 소진을 피하기 위한 귀환 판단에 활용할 수 있음. 미발견 어종·적 행동의 사전 예고나 숨겨진 장소 정보의 공개 정도는 미확인.",
+          "status": "partial",
+          "scope": "잠수 HUD",
+          "note": "출처: [초보자용 화면 안내](https://www.gamekimagure.work/entry/dave-the-diver-prologue), [다이빙 시스템 설명](https://teemo.dev/game-design/dave-the-diver/systems/diving-controls-oxygen-weapons/). UI 자료는 외부 공략이므로 구체 버전별 배치까지 보증하지 않음.",
+          "evidence_ref": "v09_1868140_D6A"
+        },
+        "D6B": {
+          "description": "변화하는 해저와 미스터리 탐색은 명시됨. 어떤 규칙이 숨겨지고 시행착오가 요구되는지는 미확인.",
+          "status": "partial",
+          "scope": "탐험",
+          "note": "—",
+          "evidence_ref": "v09_1868140_D6B"
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "v09_1868140_D1",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 1868140 / D1",
+      "excerpt": "| **D1 조작·자동화** | 낮에는 직접 잠수해 작살·무기 등으로 어류를 포획하고, 밤에는 식당을 운영함. 두 국면의 조작을 하나로 합치지 않음. | 확인 | 낮 잠수 ↔ 밤 식당 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_1868140_D3",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 1868140 / D3",
+      "excerpt": "| **D3 핵심 활동·판단 대상** | 해저 탐험·어획으로 얻은 자원을 초밥집 운영에 쓰고, 수익으로 장비를 강화하는 이중 루프. | 확인 | 잠수 ↔ 식당/강화 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_1868140_D4",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 1868140 / D4",
+      "excerpt": "| **D4 빌드 구성·능력 변화** | 채집 자원과 식당 수익으로 장비를 업그레이드·제작함. 런별 조합형 빌드의 일반 규칙은 미확인. | 부분 확인 | 다이빙 사이 장비 강화 | 장기 장비 성장과 런 중 획득 아이템 조합을 동일시하지 않음. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_1868140_D5",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 1868140 / D5",
+      "excerpt": "| **D5 도전 초기화·지속** | 개별 잠수에서 산소가 소진되면 수집한 물고기·아이템을 잃는다고 명시. 장비 강화·식당 운영은 잠수 사이에 이어지지만 전체 캠페인 초기화는 확인되지 않음. | 부분 확인 | 개별 잠수 ⊂ 장기 탐험/운영 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_1868140_D6A",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 1868140 / D6A",
+      "excerpt": "| **D6A 기본 제공 정보** | 잠수 중 화면 HUD에 **남은 산소(O₂), 수심, 소지 중량/상한**이 수치·게이지로 나타나며, 산소 소진을 피하기 위한 귀환 판단에 활용할 수 있음. 미발견 어종·적 행동의 사전 예고나 숨겨진 장소 정보의 공개 정도는 미확인. | 부분 확인 | 잠수 HUD | 출처: [초보자용 화면 안내](https://www.gamekimagure.work/entry/dave-the-diver-prologue), [다이빙 시스템 설명](https://teemo.dev/game-design/dave-the-diver/systems/diving-controls-oxygen-weapons/). UI 자료는 외부 공략이므로 구체 버전별 배치까지 보증하지 않음. |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "v09_1868140_D6B",
+      "kind": "legacy_feature",
+      "document": "questions/roguelike_10games_features_v09.md",
+      "document_sha256": "00e74f5af7dfb2e9618b0a04cf327f12dea4d90ae2c2ca0ff9b1963dc9fc17d4",
+      "locator": "App ID 1868140 / D6B",
+      "excerpt": "| **D6B 정보 발견** | 변화하는 해저와 미스터리 탐색은 명시됨. 어떤 규칙이 숨겨지고 시행착오가 요구되는지는 미확인. | 부분 확인 | 탐험 | — |",
+      "url": null,
+      "accessed_on": null,
+      "verification": "local_v09_row",
+      "limits": [
+        "원문의 확인 상태·판본·모드 범위를 승계하며 새 실측으로 간주하지 않음."
+      ]
+    },
+    {
+      "id": "pilot_v2_1868140_D2_20261116",
+      "kind": "external_mechanic",
+      "document": "recommender-mvp/reviewed-features/pilot-v2/1868140.review.json",
+      "document_sha256": "57933a035b066dd295d24158ecd90aa782b3fd8743b0f3054f02e2bee2c331c9",
+      "locator": "/facts/D2",
+      "excerpt": "기본 잠수에서는 물고기·위험에 맞춰 직접 이동·포획·탈출하는 실시간 반응을 수행한다. 저녁에는 메뉴를 준비한 뒤 손님에게 음식을 전달하는 시간 대응형 영업 서비스를 진행한다. 낮/밤의 일정 구분과 실제 잠수·영업 중 반응 시간 구조는 서로 다른 개념이다.",
+      "url": "https://store.steampowered.com/app/1868140/DAVE_THE_DIVER/?l=english",
+      "accessed_on": "2026-11-16",
+      "verification": "web_search_page_content",
+      "limits": [
+        "출시기 PC 플레이 서술에서 잠수와 영업 서비스의 시간 대응을 확인. 메뉴를 연 동안 배경이 정지하는지·정확한 영업 길이·모든 미니게임/DLC 시간 규칙은 미확인. 낮 잠수의 일반 선호 매핑을 식당 서비스 선호로 자동 확장하지 않음.",
+        "원문과 검수 기록의 명시된 범위. 직접 플레이·영상 실측이 아님."
+      ]
+    }
+  ]
+}

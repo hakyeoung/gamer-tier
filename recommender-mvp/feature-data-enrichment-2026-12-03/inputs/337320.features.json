@@ -1,0 +1,389 @@
+{
+  "document_type": "development_feature_packet",
+  "schema_version": "development-feature-packet/1",
+  "feature_definition_version": "0.10",
+  "dataset_role": "development_only",
+  "games": [
+    {
+      "appid": 337320,
+      "name": "Paint the Town Red",
+      "edition_scope": "Beneath 지하 전투",
+      "dimensions": {
+        "D1": {
+          "description": "주변 물건으로 적을 때리거나 차서 복셀 신체를 파괴한다.",
+          "status": "confirmed",
+          "scope": "Beneath 지하 전투",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_337320_D1"
+        },
+        "D2": {
+          "description": "Beneath의 기본 PC 단독 전투·탐색은 경과 시간 속에서 이동·타격·회피로 대응한다. 한 층에 오래 머물면 Pursuer가 등장한다. Scenario 전용 시간 변형 옵션은 포함하지 않는다.",
+          "status": "confirmed",
+          "scope": "Beneath 지하 전투",
+          "note": "활성 전투·탐색만 확인. 모든 메뉴·일시정지·특수 능력의 시간은 미확인. 원래 기록은 이전 릴리스에 보존.",
+          "evidence_ref": "enrich_337320_beneath_dev"
+        },
+        "D3": {
+          "description": "지하로 내려가 몬스터와 보스를 상대한다.",
+          "status": "confirmed",
+          "scope": "Beneath 지하 전투",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_337320_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "층의 상점에서 Gold를 내고 무기를 획득한다. 구입·보유와 실제 사용을 구분한다. 모든 교체·제거·강화 규칙은 미확인.",
+            "status": "partial",
+            "scope": "Beneath 지하 전투",
+            "note": "확인된 원자만 추가. 나머지 성장 조작·모든 중첩/소비 규칙은 미확인.",
+            "evidence_ref": "enrich_337320_beneath_dev"
+          },
+          "growth_operations": [
+            {
+              "id": "enrich_337320_acquire_0",
+              "action": "acquire",
+              "targets": [
+                "weapon"
+              ],
+              "phases": [
+                "in_run",
+                "shop"
+              ],
+              "unit_id": "run",
+              "status": "confirmed",
+              "value": "Gold로 무기를 구입한다.",
+              "evidence_refs": [
+                "enrich_337320_beneath_dev"
+              ],
+              "limits": [
+                "보유·선택 변화이며 모든 장착·적용·효과 중첩을 확정하지 않음."
+              ],
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "보유 무기 구성이 바뀐다.",
+                  "evidence_refs": [
+                    "enrich_337320_beneath_dev"
+                  ],
+                  "limits": []
+                }
+              ]
+            }
+          ],
+          "unresolved_actions": [
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 행위의 적용·비용·결과를 독립적으로 확인하지 않음. 부재 주장이 아님."
+              ]
+            },
+            {
+              "action": "upgrade",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 행위의 적용·비용·결과를 독립적으로 확인하지 않음. 부재 주장이 아님."
+              ]
+            },
+            {
+              "action": "remove_refine",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 행위의 적용·비용·결과를 독립적으로 확인하지 않음. 부재 주장이 아님."
+              ]
+            }
+          ],
+          "configuration_context": [
+            {
+              "status": "confirmed",
+              "value": "상점은 적 진입을 막지만 층 체류 시간의 추적 압박과는 구분한다.",
+              "evidence_refs": [
+                "enrich_337320_beneath_dev"
+              ],
+              "limits": []
+            }
+          ]
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "한 번의 Beneath 진행과 영구 강화를 구분한다. Shard/ Energy 지출로 후속 도전의 전력을 강화한다. 사망·포기의 재화별 손실은 미확인.",
+            "status": "partial",
+            "scope": "Beneath 지하 전투",
+            "note": "도전 단위, 진행과 보존을 분리. 조건별 손실표와 전체 영구 계승은 별도 미확인.",
+            "evidence_ref": "enrich_337320_beneath_dev"
+          },
+          "challenge_units": [
+            {
+              "id": "run",
+              "kind": "run",
+              "parent_unit_id": null,
+              "status": "confirmed",
+              "value": "클래스를 골라 지하를 진행하는 한 번의 Beneath 도전.",
+              "evidence_refs": [
+                "enrich_337320_beneath_dev"
+              ],
+              "limits": [
+                "한 도전의 식별이며 모든 종료/저장/계승 규칙의 확인이 아님."
+              ]
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "enrich_337320_failure",
+              "trigger": "failure",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 소지품·재화·예외 전체는 미검수."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 소지품·재화·예외 전체는 미검수."
+                ]
+              }
+            },
+            {
+              "id": "enrich_337320_new_attempt",
+              "trigger": "new_attempt",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 소지품·재화·예외 전체는 미검수."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 소지품·재화·예외 전체는 미검수."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [
+            {
+              "id": "enrich_337320_persist_0",
+              "kind": "existing_power",
+              "from_unit_id": "run",
+              "to_unit_id": "run",
+              "state": {
+                "status": "confirmed",
+                "value": "구매한 영구 강화",
+                "evidence_refs": [
+                  "enrich_337320_beneath_dev"
+                ],
+                "limits": []
+              },
+              "condition": {
+                "status": "confirmed",
+                "value": "영구 강화를 구매한 뒤 후속 도전을 시작함",
+                "evidence_refs": [
+                  "enrich_337320_beneath_dev"
+                ],
+                "limits": []
+              }
+            }
+          ],
+          "progression": [
+            {
+              "id": "enrich_337320_progress_0",
+              "kind": "power_development",
+              "unit_id": "run",
+              "targets": [
+                "character"
+              ],
+              "condition": {
+                "status": "confirmed",
+                "value": "강화에 필요한 Shard 또는 Energy를 지출함",
+                "evidence_refs": [
+                  "enrich_337320_beneath_dev"
+                ],
+                "limits": []
+              },
+              "effect": {
+                "status": "confirmed",
+                "value": "영구 강화로 후속 도전의 전력을 바꿈",
+                "evidence_refs": [
+                  "enrich_337320_beneath_dev"
+                ],
+                "limits": []
+              }
+            }
+          ],
+          "unresolved": [
+            {
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "종료 원인별 소지품·재화·예외 전체는 미검수."
+              ]
+            }
+          ]
+        },
+        "D6A": {
+          "description": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+          "status": "unknown",
+          "scope": "Beneath 지하 전투",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_337320_D6A"
+        },
+        "D6B": {
+          "description": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+          "status": "unknown",
+          "scope": "Beneath 지하 전투",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_337320_D6B"
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "stage3_337320_D1",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/337320/",
+      "locator": "About This Game; approved game 337320 play_description",
+      "excerpt": "주변 물건으로 적을 때리거나 차서 복셀 신체를 파괴한다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_337320_D2",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/337320/",
+      "locator": "About This Game; approved game 337320 play_description",
+      "excerpt": "전투 중 직접 타격한다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_337320_D3",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/337320/",
+      "locator": "About This Game; approved game 337320 play_description",
+      "excerpt": "지하로 내려가 몬스터와 보스를 상대한다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_337320_D4",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/337320/",
+      "locator": "About This Game; approved game 337320 play_description",
+      "excerpt": "클래스 능력과 강화를 해금한다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_337320_D5",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/337320/",
+      "locator": "About This Game; approved game 337320 play_description",
+      "excerpt": "시나리오 난투의 배치·초기화 규칙을 Beneath에 전이할 수 없다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_337320_D6A",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/337320/",
+      "locator": "About This Game; approved game 337320 play_description",
+      "excerpt": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_337320_D6B",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/337320/",
+      "locator": "About This Game; approved game 337320 play_description",
+      "excerpt": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "enrich_337320_beneath_dev",
+      "kind": "external_mechanic",
+      "document": "recommender-mvp/feature-data-enrichment-2026-12-03/evidence-ledger.json",
+      "document_sha256": "26ce1c0661135afad247c47ebc4b7509f345fd97302d48fc6a70157ad08cbfad",
+      "url": "https://store.steampowered.com/news/posts/?appids=337320&enddate=1578408176&feed=steam_community_announcements",
+      "locator": "Beneath release preview / Challenge Rooms, Shops, Pursuer, Shard Lords (2019)",
+      "excerpt": "층 체류 시간이 추적자를 부르며, 무기는 Gold로 사고 영구 강화는 별도 재화로 구매한다.",
+      "accessed_on": "2026-12-03",
+      "verification": "web_search_page_content",
+      "limits": [
+        "한국어 의역. 문서를 읽었으며 직접 플레이·영상 프레임 관찰·사용자 선호가 아니다.",
+        "기본 PC 단독 범위. 개별 장치/옵션/모든 실패·포기 손실표와 실제 만족은 별도 미확인."
+      ]
+    },
+    {
+      "id": "enrich_337320_beneath_changes",
+      "kind": "external_mechanic",
+      "document": "recommender-mvp/feature-data-enrichment-2026-12-03/evidence-ledger.json",
+      "document_sha256": "26ce1c0661135afad247c47ebc4b7509f345fd97302d48fc6a70157ad08cbfad",
+      "url": "https://steamcommunity.com/app/337320/discussions/0/490125737463968387/",
+      "locator": "Beneath v0.9.x: Pursuer timings, speed over five minutes; enemy movement/combat updates",
+      "excerpt": "Beneath의 경과 시간 기반 추적과 움직이는 적 전투를 대조했다.",
+      "accessed_on": "2026-12-03",
+      "verification": "web_search_page_content",
+      "limits": [
+        "한국어 의역. 문서를 읽었으며 직접 플레이·영상 프레임 관찰·사용자 선호가 아니다.",
+        "기본 PC 단독 범위. 개별 장치/옵션/모든 실패·포기 손실표와 실제 만족은 별도 미확인."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "document_type": "development_feature_packet",
+  "schema_version": "development-feature-packet/1",
+  "feature_definition_version": "0.10",
+  "dataset_role": "development_only",
+  "games": [
+    {
+      "appid": 1125240,
+      "name": "Ancient Dungeon",
+      "edition_scope": "VR 던전 전투",
+      "dimensions": {
+        "D1": {
+          "description": "실제 손으로 칼을 휘두르고 막거나 던져 싸운다.",
+          "status": "confirmed",
+          "scope": "VR 던전 전투",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_1125240_D1"
+        },
+        "D2": {
+          "description": "VR 던전의 활성 전투·탐색에서 실제 손으로 검격·막기·던지기와 회피를 한다. 실시간 진행의 반응과 VR 장치·신체 수행·이동 편안함은 독립 조건이다.",
+          "status": "confirmed",
+          "scope": "VR 던전 전투",
+          "note": "PC VR 기본 단독. 호환 장치 이용 및 이동 방식 적합성의 기존 계약이 없어 runtime 매핑은 보류. 원래 기록은 이전 릴리스에 보존.",
+          "evidence_ref": "enrich_1125240_ancient_store"
+        },
+        "D3": {
+          "description": "함정이 있는 방을 탐색해 전리품을 얻고 적을 상대한다.",
+          "status": "confirmed",
+          "scope": "VR 던전 전투",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_1125240_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "던전에서 Relic을 얻어 능력치나 사용 가능한 능력을 바꾼다. 아이템 획득과 모든 아이템의 적용·중첩 규칙은 구분한다.",
+            "status": "partial",
+            "scope": "VR 던전 전투",
+            "note": "확인된 원자만 추가. 나머지 성장 조작·모든 중첩/소비 규칙은 미확인.",
+            "evidence_ref": "enrich_1125240_ancient_store"
+          },
+          "growth_operations": [
+            {
+              "id": "enrich_1125240_acquire_0",
+              "action": "acquire",
+              "targets": [
+                "relic"
+              ],
+              "phases": [
+                "in_run"
+              ],
+              "unit_id": "run",
+              "status": "confirmed",
+              "value": "던전에서 Relic을 얻는다.",
+              "evidence_refs": [
+                "enrich_1125240_ancient_store"
+              ],
+              "limits": [
+                "보유·선택 변화이며 모든 장착·적용·효과 중첩을 확정하지 않음."
+              ],
+              "results": [
+                {
+                  "type": "stat_change",
+                  "status": "confirmed",
+                  "value": "일부 Relic이 능력치를 바꾼다.",
+                  "evidence_refs": [
+                    "enrich_1125240_ancient_store"
+                  ],
+                  "limits": []
+                },
+                {
+                  "type": "available_actions_change",
+                  "status": "confirmed",
+                  "value": "일부 Relic이 새 능력을 준다.",
+                  "evidence_refs": [
+                    "enrich_1125240_ancient_store"
+                  ],
+                  "limits": []
+                }
+              ]
+            }
+          ],
+          "unresolved_actions": [
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 행위의 적용·비용·결과를 독립적으로 확인하지 않음. 부재 주장이 아님."
+              ]
+            },
+            {
+              "action": "upgrade",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 행위의 적용·비용·결과를 독립적으로 확인하지 않음. 부재 주장이 아님."
+              ]
+            },
+            {
+              "action": "remove_refine",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "이 행위의 적용·비용·결과를 독립적으로 확인하지 않음. 부재 주장이 아님."
+              ]
+            }
+          ],
+          "configuration_context": []
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "매 도전의 던전 재생성과 무기·층·유물 등의 영구 접근 해금을 구분한다. 개별 해금 조건·실패 시 소지품 유지표는 미확인.",
+            "status": "partial",
+            "scope": "VR 던전 전투",
+            "note": "도전 단위, 진행과 보존을 분리. 조건별 손실표와 전체 영구 계승은 별도 미확인.",
+            "evidence_ref": "enrich_1125240_ancient_store"
+          },
+          "challenge_units": [
+            {
+              "id": "run",
+              "kind": "run",
+              "parent_unit_id": null,
+              "status": "confirmed",
+              "value": "재생성된 던전을 탐험하는 한 번의 도전.",
+              "evidence_refs": [
+                "enrich_1125240_ancient_store"
+              ],
+              "limits": [
+                "한 도전의 식별이며 모든 종료/저장/계승 규칙의 확인이 아님."
+              ]
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "enrich_1125240_failure",
+              "trigger": "failure",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 소지품·재화·예외 전체는 미검수."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 소지품·재화·예외 전체는 미검수."
+                ]
+              }
+            },
+            {
+              "id": "enrich_1125240_new_attempt",
+              "trigger": "new_attempt",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "confirmed",
+                "value": "새 도전 때 던전 배치를 다시 생성한다.",
+                "evidence_refs": [
+                  "enrich_1125240_ancient_store"
+                ],
+                "limits": []
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "종료 원인별 소지품·재화·예외 전체는 미검수."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [
+            {
+              "id": "enrich_1125240_persist_0",
+              "kind": "content_access",
+              "from_unit_id": "run",
+              "to_unit_id": "run",
+              "state": {
+                "status": "confirmed",
+                "value": "영구 해금된 콘텐츠 접근",
+                "evidence_refs": [
+                  "enrich_1125240_ancient_store"
+                ],
+                "limits": []
+              },
+              "condition": {
+                "status": "partial",
+                "value": "개별 해금/보존 조건을 충족함",
+                "evidence_refs": [
+                  "enrich_1125240_ancient_store"
+                ],
+                "limits": [
+                  "종료 원인별 모든 계승 조건은 미확인."
+                ]
+              }
+            }
+          ],
+          "progression": [
+            {
+              "id": "enrich_1125240_progress_0",
+              "kind": "content_unlock",
+              "unit_id": "run",
+              "targets": [
+                "weapon",
+                "route",
+                "relic"
+              ],
+              "condition": {
+                "status": "partial",
+                "value": "각 콘텐츠의 해금 조건을 충족함",
+                "evidence_refs": [
+                  "enrich_1125240_ancient_store"
+                ],
+                "limits": [
+                  "구체적 해금 조건별 목록 미확인."
+                ]
+              },
+              "effect": {
+                "status": "confirmed",
+                "value": "무기·층·유물 등의 영구 접근을 얻음",
+                "evidence_refs": [
+                  "enrich_1125240_ancient_store"
+                ],
+                "limits": []
+              }
+            }
+          ],
+          "unresolved": [
+            {
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "종료 원인별 소지품·재화·예외 전체는 미검수."
+              ]
+            }
+          ]
+        },
+        "D6A": {
+          "description": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+          "status": "unknown",
+          "scope": "VR 던전 전투",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_1125240_D6A"
+        },
+        "D6B": {
+          "description": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+          "status": "unknown",
+          "scope": "VR 던전 전투",
+          "note": "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증.",
+          "evidence_ref": "stage3_1125240_D6B"
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "stage3_1125240_D1",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/1125240/",
+      "locator": "About This Game; approved game 1125240 play_description",
+      "excerpt": "실제 손으로 칼을 휘두르고 막거나 던져 싸운다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_1125240_D2",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/1125240/",
+      "locator": "About This Game; approved game 1125240 play_description",
+      "excerpt": "움직이며 검격과 회피로 대응한다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_1125240_D3",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/1125240/",
+      "locator": "About This Game; approved game 1125240 play_description",
+      "excerpt": "함정이 있는 방을 탐색해 전리품을 얻고 적을 상대한다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_1125240_D4",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/1125240/",
+      "locator": "About This Game; approved game 1125240 play_description",
+      "excerpt": "유물이 능력을 강화하거나 새 능력을 준다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_1125240_D5",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/1125240/",
+      "locator": "About This Game; approved game 1125240 play_description",
+      "excerpt": "새 도전에서 던전이 달라지며 무기와 층 등 영구 해금이 있다. 개별 조건은 미확인이다.",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_1125240_D6A",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/1125240/",
+      "locator": "About This Game; approved game 1125240 play_description",
+      "excerpt": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "stage3_1125240_D6B",
+      "kind": "external_mechanic",
+      "document": "roguelike-dataset/data-store/experiments/development_input.json",
+      "document_sha256": "6629a4af211f852fea304a804d3698a5b2aeaba8573ea897e630828ad280bd99",
+      "url": "https://store.steampowered.com/app/1125240/",
+      "locator": "About This Game; approved game 1125240 play_description",
+      "excerpt": "위험 정보 공개 및 행동 유도의 세부 범위 미확인",
+      "accessed_on": "2026-12-02",
+      "verification": "web_search_page_content",
+      "limits": [
+        "승인 개발 입력의 상점 설명과 공식 상점 페이지 문서 검수. 개별 장치 호환, 종료별 손실, 실제 만족도 미검증."
+      ]
+    },
+    {
+      "id": "enrich_1125240_ancient_store",
+      "kind": "external_mechanic",
+      "document": "recommender-mvp/feature-data-enrichment-2026-12-03/evidence-ledger.json",
+      "document_sha256": "26ce1c0661135afad247c47ebc4b7509f345fd97302d48fc6a70157ad08cbfad",
+      "url": "https://store.steampowered.com/app/1125240/Ancient_Dungeon/",
+      "locator": "About This Game / Real Movement, Relics, Permanent Unlocks",
+      "excerpt": "VR 검격·회피, 유물 효과와 영구 콘텐츠 접근을 구분했다.",
+      "accessed_on": "2026-12-03",
+      "verification": "web_search_page_content",
+      "limits": [
+        "한국어 의역. 문서를 읽었으며 직접 플레이·영상 프레임 관찰·사용자 선호가 아니다.",
+        "기본 PC 단독 범위. 개별 장치/옵션/모든 실패·포기 손실표와 실제 만족은 별도 미확인."
+      ]
+    }
+  ]
+}

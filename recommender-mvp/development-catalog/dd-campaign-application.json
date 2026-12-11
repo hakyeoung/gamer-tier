@@ -1,0 +1,34 @@
+{
+  "record_version": 1,
+  "profile_id": "current-user-reported",
+  "source_profile_version": 13,
+  "baseline_profile_version": 14,
+  "preference_id": "dd_campaign_progression",
+  "appid": 262060,
+  "documents": {
+    "bank": {
+      "document": "questions/roguelike_question_bank_v03.json",
+      "sha256": "30acbedc905f50cac89a0f23591cf12cc00535d006303dceac6a3ab916652253"
+    },
+    "profile": {
+      "document": "recommender-mvp/experiments/game-mechanism-diagnostics-2026-11-14/responses.development.json",
+      "sha256": "d8048cf87a6820270988f431e4a979d330c6202c755cd34f12ac730c97df1a17"
+    },
+    "baseline_profile": {
+      "document": "recommender-mvp/experiments/noita-d1d2-audit-2026-11-14/responses.recovered.development.json",
+      "sha256": "0e698429750943f93ddd711f62ad81ef056fda7d9aa021d117d63cfa69d9dbd9"
+    },
+    "preferences": {
+      "document": "recommender-mvp/profiles/current-user-game-mechanisms.json",
+      "sha256": "435ff76507d45dddcefaf2814870e4ec5a5f6ce735d4b247f97102db2a6b2c51"
+    },
+    "reviews": {
+      "document": "recommender-mvp/development-catalog/dd-mechanism-applicability.v2.json",
+      "sha256": "b95fd143c3e0c6688b5060d9eab7a59b8cc968b0e07f5f7f60a675a668e4043e"
+    },
+    "confirmation": {
+      "document": "recommender-mvp/experiments/dd-campaign-application-2026-11-15/scope-confirmation.json",
+      "sha256": "a97fa3cd2625bd8657e03a25c45242bb3d20caa095900d469b49f3e9c3506de9"
+    }
+  }
+}

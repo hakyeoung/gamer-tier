@@ -1,0 +1,35 @@
+{
+  "document_type": "development_question_mapping_review",
+  "schema_version": "development-mapping-review/1",
+  "appid": 4914600,
+  "feature_sha256": "52a8af90484d9e71da8ce9ad8367b91716b9422e3360a2bdd474acfa184a4241",
+  "bank_sha256": "30acbedc905f50cac89a0f23591cf12cc00535d006303dceac6a3ab916652253",
+  "reviews": [
+    {
+      "id": "automatic_resolution_time_contract_pending",
+      "target": {
+        "kind": "unexpressed_experience",
+        "experience_id": "study.time_4914600/1"
+      },
+      "disposition": "not_expressible",
+      "semantic_text": "상점·노드에서 아이템을 선택하고 제한된 냄비 칸에 배치한다. 효과는 재사용 주기에 따라 자동 발동하고 MSG가 주기를 줄인다. 자동 시간 경과를 전투 차례나 필수 실시간 반응과 동일시하지 않는다.",
+      "scope": "냄비 내부 배치",
+      "reason": "준비·배치 선택과 자동 효과의 시간 구조를 E_TURN 전투 차례나 E_REALTIME 필수 반응으로 동일시할 수 없다.",
+      "reviewer": {
+        "id": "codex",
+        "reference": "user-request:2026-12-03:D2-and-comparable-feature-enrichment"
+      },
+      "meaning_match": "different",
+      "scope_match": "different",
+      "basis": "documented_mechanic",
+      "claims": [
+        {
+          "dimension": "D2",
+          "evidence_ref": "enrich_4914600_pot_store",
+          "scope": "냄비 내부 배치",
+          "excerpt": "상점·노드에서 아이템을 선택하고 제한된 냄비 칸에 배치한다. 효과는 재사용 주기에 따라 자동 발동하고 MSG가 주기를 줄인다. 자동 시간 경과를 전투 차례나 필수 실시간 반응과 동일시하지 않는다."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": "catalog-release-index/1",
+  "releases": [
+    {
+      "id": "reviewed-ten-v1",
+      "document": "recommender-mvp/catalog-releases/reviewed-ten-v1.json",
+      "sha256": "ac35c471b5d7929d37bbfb7c308428e92efd58818c47173f853b1d4ae1d504df",
+      "legacy_input_fingerprint": "af1f3819cfd4102c74f9cd091cd81f6a622ff3e12a4c4f0a79e3585e73ae6627"
+    },
+    {
+      "id": "reviewed-thirteen-v1",
+      "document": "recommender-mvp/catalog-releases/reviewed-thirteen-v1.json",
+      "sha256": "68c9d1343692c2131117b050c38fd2d8c1831067085d84bae824547abdc156d2"
+    }
+  ]
+}

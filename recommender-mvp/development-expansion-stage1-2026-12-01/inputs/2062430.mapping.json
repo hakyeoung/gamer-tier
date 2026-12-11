@@ -1,0 +1,36 @@
+{
+  "document_type": "development_question_mapping_review",
+  "schema_version": "development-mapping-review/1",
+  "appid": 2062430,
+  "feature_sha256": "df6efb758d27989028b07e33c168d40d9e3daab74a83288076a395c50873c33d",
+  "bank_sha256": "30acbedc905f50cac89a0f23591cf12cc00535d006303dceac6a3ab916652253",
+  "reviews": [
+    {
+      "id": "reuse_Q02_a",
+      "target": {
+        "kind": "bank_facet",
+        "question_id": "Q02",
+        "facet_id": "Q02_a"
+      },
+      "disposition": "reuse_same_scope",
+      "semantic_text": "실시간으로 판단하고 반응하는 플레이",
+      "scope": "원작 PC 솔로 / 기본 실시간 사냥꾼 전투·New Ballbylon",
+      "reason": "검수한 같은 국면의 조작/시간 의미만 현재 질문과 연결한다. 게임 전체 호감·세부 경험 만족을 추론하지 않는다.",
+      "reviewer": {
+        "id": "codex",
+        "reference": "user-request:2026-12-01:development-thirty-stage-one"
+      },
+      "meaning_match": "same",
+      "scope_match": "same",
+      "basis": "documented_mechanic",
+      "claims": [
+        {
+          "dimension": "D2",
+          "evidence_ref": "stage1_2062430_D2",
+          "excerpt": "기본 실시간 사냥꾼의 전투에서는 적이 접근하는 동안 공을 쏘고 대응한다. 시간 구조를 바꾸는 특수 캐릭터는 이 범위에서 제외한다.",
+          "scope": "원작 PC 솔로 / 기본 실시간 사냥꾼 전투·New Ballbylon"
+        }
+      ]
+    }
+  ]
+}

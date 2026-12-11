@@ -1,0 +1,43 @@
+{
+  "schema_version": "scoped-core-feature-review/1",
+  "appid": 881100,
+  "recorded_on": "2026-11-14",
+  "scope": "출시기 1.0 PC 키보드·마우스 단독 기본 플레이의 활성 동굴 탐험·전투. 현재 설치본·모든 모드·입력 재설정은 검증하지 않음.",
+  "facts": {
+    "D1": {
+      "description": "키보드로 캐릭터의 이동·부유를 직접 조작하고, 마우스로 조준하여 지팡이 마법을 발사하며 동굴을 탐험·전투한다. 주문이 발동한 뒤의 효과 진행과 플레이어의 이동·조준·발사 입력을 구분한다.",
+      "status": "confirmed",
+      "scope": "출시기 1.0 PC 키보드·마우스 단독 기본 플레이 / 활성 동굴 탐험·전투의 이동·조준·지팡이 발사",
+      "note": "2020-12-31 PC 실제 플레이 서술의 키보드 이동·부유 및 마우스 조준·발사 설명과 공식 1.0 영상의 캐릭터·지팡이 행동을 대조. 정확한 기본 마우스 버튼 배치, 모든 자동 발동 주문·특전·변신·컨트롤러·리바인딩은 이 confirmed의 대상이 아님.",
+      "evidence_ref": "noita_20261114_base_D1"
+    },
+    "D2": {
+      "description": "활성 동굴 탐험·전투에서는 캐릭터와 적·발사체·불·물질 등의 환경이 실시간으로 함께 진행하며 이동·조준·발사에 대응한다. 이 확인은 메뉴·편집·획득 확인창의 시간 규칙이나 정지 중 명령 예약 기능의 존재·부재를 확정하지 않는다.",
+      "status": "confirmed",
+      "scope": "출시기 1.0 PC 단독 기본 플레이 / 메뉴·선택창이 열리지 않은 활성 동굴 탐험·전투",
+      "note": "공식 1.0 출시 영상의 같은 숏 내부에서 캐릭터·마법·불·물질의 연속 진행을 관찰. 편집된 영상의 서로 다른 숏을 연속 플레이로 취급하지 않음. 정지 중 전술 명령의 전역적 부재는 미확인으로 유지.",
+      "evidence_ref": "noita_20261114_base_D2"
+    }
+  },
+  "sources": [
+    { "id": "official_store", "url": "https://store.steampowered.com/app/881100/Noita/", "role": "공식 제품의 Windows·단독 플레이·출시일 연결. 조작 키·국면별 시간 규칙의 단독 근거가 아님." },
+    { "id": "official_press", "url": "https://noitagame.com/press/index.html", "role": "개발사가 제공한 1.0 출시 영상의 제품·출처·출시일 확인. 홍보 설명만으로 입력이나 시간 규칙을 확정하지 않음." },
+    { "id": "official_launch_video", "url": "https://www.youtube.com/watch?v=0cDkmQ0F0Jw", "download_url": "https://cdn.akamai.steamstatic.com/steam/apps/256804553/movie480.mp4", "role": "공식 1.0 실제 게임 장면 관찰. 편집 영상이므로 메뉴/정지/모든 기능 부재의 근거로 사용하지 않음." },
+    { "id": "firsthand_pc_2020", "url": "https://automaton-media.com/articles/columnjp/20201231-147753/", "locator": "Noita section, Mizuki Kashiwagi, PC; movement/space/mouse sentence", "role": "PC로 직접 플레이한 저자의 입력 채널 서술. 저자의 호감·난이도·튜토리얼·해금에 관한 총평은 특징에 반영하지 않음." },
+    { "id": "developer_interview_2019", "url": "https://www.gamedeveloper.com/game-platforms/road-to-the-igf-nolla-games-i-noita-i-", "locator": "Born with Bloody Zombies; WASD + mouse prototype", "role": "개발자 직접 인터뷰의 입력 채널 배경. 2013 프로토타입 회고이므로 단독으로 출시판 기본 키 배치를 확정하지 않음." },
+    { "id": "official_release_notes", "url": "https://noitagame.com/release_notes/", "role": "컨트롤러·입력 변경·비활성창 일시정지 등 옵션 범위가 존재함을 확인. 전역 일시정지/예약 기능 부재의 근거가 아님." }
+  ],
+  "evidence_support": {
+    "D1": { "method": "firsthand PC input-channel description plus observation of publisher-provided gameplay", "directly_checked": ["키보드 캐릭터 이동·부유 채널", "마우스 조준·지팡이 발사 채널", "영상에서 캐릭터 이동·지팡이 방향 및 마법 사용"], "not_a_local_input_test": true },
+    "D2": { "method": "same-shot frame sequence in retained official video, checked against PC gameplay account and official product context", "observations": [{ "range_seconds": [0.0, 0.5], "claim": "같은 숏에서 캐릭터·주문/발사체·폭발/환경이 변화한다." }, { "range_seconds": [1.0, 2.0], "claim": "같은 숏에서 떠 있는 캐릭터와 넓게 번지는 불/입자 환경이 함께 변화한다." }, { "range_seconds": [35.5, 36.0], "claim": "같은 숏에서 캐릭터와 마법·발사체·물질이 함께 진행한다." }], "exclusions": ["0.5~1.0, 2.0~2.5 및 34~36.5 전체는 컷 전환을 포함하므로 한 연속 장면으로 해석하지 않음", "주문 편집 확대 장면만으로 월드 일시정지를 확정하지 않음"] }
+  },
+  "remaining_unknowns": [
+    { "topic": "정확한 기본 버튼 배치·입력 재설정·컨트롤러의 상세", "status": "unknown", "blocks_reviewed_scope": false },
+    { "topic": "인벤토리·지팡이 편집·획득 확인창별 시간 진행", "status": "unknown", "blocks_reviewed_scope": false },
+    { "topic": "정지 중 행동 명령 입력·예약의 전역적 존재·부재", "status": "unknown", "blocks_reviewed_scope": false },
+    { "topic": "모든 주문·특전·변신·모드·현재 설치판", "status": "unknown", "blocks_reviewed_scope": false }
+  ],
+  "decision": "기존 partial은 당시 입력 채널 근거 부족이라는 점에서 타당했다. 추가 근거로 기본 입력 채널과 활성 탐험·전투의 실시간 구조를 범위 한정 confirmed로 검수한다. 범위 밖 선택 UI·예약·옵션의 미확인을 지우지 않으며, 원본 특징·충분성 규칙은 유지한다.",
+  "preference_data_used_as_fact_evidence": false,
+  "validation_twenty_accessed": false
+}

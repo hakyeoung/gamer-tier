@@ -1,0 +1,11 @@
+import assert from 'node:assert/strict';
+import {createReadStream,createWriteStream,statSync} from 'node:fs';
+import {pipeline} from 'node:stream/promises';
+import {createGzip,createGunzip} from 'node:zlib';
+import {createHash} from 'node:crypto';
+import {here,read,save} from './common.mjs';
+const input=new URL('results.jsonl',here),output=new URL('results.jsonl.gz',here);
+await pipeline(createReadStream(input),createGzip({level:9}),createWriteStream(output));
+const digest=createHash('sha256');for await(const chunk of createReadStream(output).pipe(createGunzip()))digest.update(chunk);
+const actual=digest.digest('hex');assert.equal(actual,read('run-manifest.json').results_sha256);
+save('compression.json',{passed:true,original_bytes:statSync(input).size,gzip_bytes:statSync(output).size,decompressed_sha256:actual,full_results_unchanged:true});console.log(JSON.stringify(read('compression.json')));

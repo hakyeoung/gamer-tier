@@ -1,0 +1,86 @@
+{
+  "schema_version": "experience-questions/1",
+  "questions": [
+    {
+      "id": "E_ORIENTATION", "version": 1, "title": "먼저 넓은 취향을 알려 주세요",
+      "prompt": "아직 해 보지 않은 게임을 고른다고 생각하고, 다음 활동이 얼마나 마음에 들 것 같은지 각각 답해 주세요.",
+      "targets": [
+        { "question_id": "Q04", "facet_id": "Q04_a", "text": "직접 움직이고 반응·타이밍·회피가 재미의 중심인 활동" },
+        { "question_id": "Q04", "facet_id": "Q04_b", "text": "전술·구성·계산·자원 배분이 재미의 중심인 활동" }
+      ],
+      "followups": []
+    },
+    {
+      "id": "E_REALTIME", "version": 1, "title": "진행 중 판단하고 반응하기",
+      "prompt": "상황이 실시간으로 진행되는 동안 판단하고 반응하는 플레이는 어떤가요?",
+      "targets": [{ "question_id": "Q02", "facet_id": "Q02_a", "text": "실시간으로 상황을 판단하고 반응하기" }],
+      "followups": [{ "facet_id": "Q04_a", "ratings": ["like"] }]
+    },
+    {
+      "id": "E_TURN", "version": 1, "title": "차례마다 다음 수를 계획하기",
+      "prompt": "차례에 따라 다음 행동을 고르고 계산하는 전투는 어떤가요? 모든 게임에 시간 제한이 없다는 뜻은 아닙니다.",
+      "targets": [{ "question_id": "Q02", "facet_id": "Q02_b", "text": "차례 기반 전투에서 다음 수를 계산하기" }],
+      "followups": [{ "facet_id": "Q04_b", "ratings": ["like"] }, { "facet_id": "Q02_a", "ratings": ["avoid"] }]
+    },
+    {
+      "id": "E_MANUAL", "version": 1, "title": "이동과 공격을 직접 조작하기",
+      "prompt": "캐릭터의 이동과 공격 타이밍을 직접 조작하는 방식은 어떤가요?",
+      "targets": [{ "question_id": "Q01", "facet_id": "Q01_a", "text": "이동과 공격 타이밍을 직접 조작하기" }],
+      "followups": [{ "facet_id": "Q02_a", "ratings": ["like"] }]
+    },
+    {
+      "id": "E_AUTO_MOVE", "version": 1, "title": "공격은 자동, 이동과 회피는 직접",
+      "prompt": "공격은 주로 자동으로 이루어지고, 직접 이동하며 적을 피하고 위치를 고르는 방식은 어떤가요?",
+      "targets": [{ "question_id": "Q01", "facet_id": "Q01_b", "text": "자동 공격 중 이동·회피·위치 선정에 집중하기" }],
+      "followups": [{ "facet_id": "Q04_a", "ratings": ["unknown"], "purpose": "clarify" }, { "facet_id": "Q01_a", "ratings": ["avoid", "neutral"] }]
+    },
+    {
+      "id": "E_BEAT", "version": 1, "title": "박자에 맞춰 이동하고 공격하기",
+      "prompt": "정해진 음악 박자에 맞춰 이동하거나 공격하는 플레이는 어떤가요?",
+      "targets": [{ "question_id": "Q02", "facet_id": "Q02_c", "text": "정해진 박자에 맞춰 행동하기" }],
+      "followups": []
+    },
+    {
+      "id": "E_BEAT_COMFORT", "version": 1, "title": "필수 박자 입력의 편안함 확인",
+      "prompt": "박자에 맞춘 이동·공격이 꼭 필요한 방식이라면, 관심과 조작의 편안함은 어떤가요?",
+      "targets": [{ "question_id": "Q02-R" }],
+      "followups": [{ "facet_id": "Q02_c", "ratings": ["like", "neutral", "unknown"] }]
+    },
+    {
+      "id": "E_PREPARE", "version": 1, "title": "출발 전에 위험에 대비하기",
+      "prompt": "시작 전에 위험을 예상하고 필요한 준비를 해 두는 활동은 어떤가요?",
+      "targets": [{ "question_id": "Q05", "facet_id": "Q05_a", "text": "위험을 예측하고 미리 준비하기" }],
+      "followups": [{ "facet_id": "Q04_b", "ratings": ["like"] }, { "facet_id": "Q05_b", "ratings": ["avoid", "neutral"] }]
+    },
+    {
+      "id": "E_RESPOND", "version": 1, "title": "상황이 생긴 뒤 가진 수단으로 대응하기",
+      "prompt": "상황이 발생한 뒤 지금 가진 수단으로 즉석에서 대응하는 활동은 어떤가요? 빠른 손놀림이 반드시 필요하다는 뜻은 아닙니다.",
+      "targets": [{ "question_id": "Q05", "facet_id": "Q05_b", "text": "발생한 상황에 가진 수단으로 대응하기" }],
+      "followups": [{ "facet_id": "Q05_a", "ratings": ["avoid", "neutral"] }]
+    },
+    {
+      "id": "E_FORECAST", "version": 1, "title": "표시된 다음 공격을 보고 계획하기",
+      "prompt": "상대의 예정된 공격이나 위험을 표시로 미리 확인하고 대응을 고르는 방식은 어떤가요?",
+      "targets": [{ "question_id": "Q10", "facet_id": "Q10_a", "text": "공격·위험을 표시나 안내로 미리 알아보기" }],
+      "followups": [{ "facet_id": "Q02_b", "ratings": ["like", "neutral"] }]
+    },
+    {
+      "id": "E_MOTION", "version": 1, "title": "움직임과 연출에서 위험 알아차리기",
+      "prompt": "상대의 움직임이나 연출을 관찰해 다가올 위험을 알아차리는 방식은 어떤가요?",
+      "targets": [{ "question_id": "Q10", "facet_id": "Q10_b", "text": "상대의 움직임·연출에서 위험 알아차리기" }],
+      "followups": [{ "facet_id": "Q01_a", "ratings": ["like"] }]
+    },
+    {
+      "id": "E_LIMIT_ACTION", "version": 1, "title": "상대의 행동 선택을 제한하기",
+      "prompt": "상대가 할 수 있는 행동이나 선택지를 제한하거나 유도하는 전술은 어떤가요?",
+      "targets": [{ "question_id": "Q13", "facet_id": "Q13_a", "text": "상대가 선택할 수 있는 행동을 제한·유도하기" }],
+      "followups": [{ "facet_id": "Q05_a", "ratings": ["like"] }]
+    },
+    {
+      "id": "E_REDIRECT", "version": 1, "title": "예고된 공격의 결과 바꾸기",
+      "prompt": "상대의 공격을 예상하고 위치 이동이나 방어를 이용해 공격의 결과를 바꾸는 전술은 어떤가요?",
+      "targets": [{ "question_id": "Q13", "facet_id": "Q13_b", "text": "위치·방어를 이용해 예상한 공격 결과 바꾸기" }],
+      "followups": [{ "facet_id": "Q10_a", "ratings": ["like"] }]
+    }
+  ]
+}

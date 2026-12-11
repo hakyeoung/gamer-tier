@@ -1,0 +1,316 @@
+{
+  "schema_version": "catalog-release/1",
+  "id": "development-thirty-stage-three-v1",
+  "legacy_without_release": false,
+  "holdout_overlap": "not_checked",
+  "contract": {
+    "session": "pilot-web/1",
+    "response": "response-profile/1",
+    "activity": "fine",
+    "question_schema": "experience-questions/2",
+    "question_limit": 12
+  },
+  "base": {
+    "catalog": {
+      "document": "recommender-mvp/development-catalog/catalog.json",
+      "sha256": "046f7a558f624bf8c08b9a3e74496398e27e340b3d65f6a3fcf23fa2d11985f0"
+    },
+    "bank": {
+      "document": "questions/roguelike_question_bank_v03.json",
+      "sha256": "30acbedc905f50cac89a0f23591cf12cc00535d006303dceac6a3ab916652253"
+    },
+    "reviewed_features": {
+      "document": "recommender-mvp/reviewed-features/v2.json",
+      "sha256": "7a1c30ff845e367b8f5f58bb2dee3a51b33364fe61435864fab2ce180cd56121"
+    },
+    "reviewed_version": 2
+  },
+  "question_inputs": [
+    {
+      "document": "recommender-mvp/experience-questions-v1.json",
+      "sha256": "82f4bd9b0f7237a795ccd137f772a4e0755c7d3b3ff31244573f333161c7f8cd"
+    },
+    {
+      "document": "recommender-mvp/experience-questions-v2.json",
+      "sha256": "e6850025382c2042f7828850258ba8168a4f88b3e2935a15c8c9ee1825db2774"
+    },
+    {
+      "document": "recommender-mvp/information-experiences.json",
+      "sha256": "243f8d7f1b7ff200e3f657786fc64992f201dddf42a98a328fbc7c0e92e04b26"
+    }
+  ],
+  "groups": {
+    "document": "recommender-mvp/development-expansion-stage3-2026-12-02/inputs/activity-registry.json",
+    "sha256": "cd684bb793991985b9334e79dc70f2f70bb395a8174aca8464b40b26f64d5124"
+  },
+  "expansion": {
+    "id": "development-thirty-stage-three-v1",
+    "authorization_reference": "user-request:2026-12-02:development-thirty",
+    "control_questions": {
+      "document": "recommender-mvp/development-expansion-stage3-2026-12-02/inputs/control-questions.json",
+      "sha256": "5a644699ed79094053b7a255ae3c62d4e185e79083f526a29333c49397ebfb03"
+    },
+    "additions": [
+      {
+        "appid": 588650,
+        "features": {
+          "document": "recommender-mvp/experiments/isolated-13-fine-2026-11-23/inputs/588650.features.json",
+          "sha256": "e221fd1cc0e171a7c86adf1c68588afae8389db87eb283c6997017864165af87"
+        },
+        "mapping": {
+          "document": "recommender-mvp/experiments/isolated-13-fine-2026-11-23/inputs/588650.mapping.json",
+          "sha256": "483b0ca8bac15ef02662b79be1f141d18e51a496e50497e0c4778acd643ae65e"
+        }
+      },
+      {
+        "appid": 692890,
+        "features": {
+          "document": "recommender-mvp/experiments/isolated-13-fine-2026-11-23/inputs/692890.features.json",
+          "sha256": "3bda38ed5928206978a307c1e532023b5bfdaf671676214278591aec7fd5f243"
+        },
+        "mapping": {
+          "document": "recommender-mvp/experiments/isolated-13-fine-2026-11-23/inputs/692890.mapping.json",
+          "sha256": "93be6961caa9884eb6da9259b77dd55a2d07758c1676dbe2ebb004e8b07b2c15"
+        }
+      },
+      {
+        "appid": 1102190,
+        "features": {
+          "document": "recommender-mvp/experiments/isolated-13-fine-2026-11-23/inputs/1102190.features.json",
+          "sha256": "45c2447e7bd01225fd2118076abd56055be355354ac53bf93f03c57de6da4341"
+        },
+        "mapping": {
+          "document": "recommender-mvp/experiments/isolated-13-fine-2026-11-23/inputs/1102190.mapping.json",
+          "sha256": "7173d863add21ed0fd3a1c20693335f3b5a3e130064e1a6e05df695e976c8436"
+        }
+      },
+      {
+        "appid": 2726450,
+        "features": {
+          "document": "recommender-mvp/development-expansion-stage1-2026-12-01/inputs/2726450.features.json",
+          "sha256": "a10535451d86b1c11c9f9680d2627bb698a0fa8cb038177b23d5ac0d0630ad58"
+        },
+        "mapping": {
+          "document": "recommender-mvp/development-expansion-stage1-2026-12-01/inputs/2726450.mapping.json",
+          "sha256": "b8a13e9027c56b4ded8f859fecfcd7a66fa587ce392cc8e2ed736c45055efe86"
+        }
+      },
+      {
+        "appid": 2062430,
+        "features": {
+          "document": "recommender-mvp/development-expansion-stage1-2026-12-01/inputs/2062430.features.json",
+          "sha256": "df6efb758d27989028b07e33c168d40d9e3daab74a83288076a395c50873c33d"
+        },
+        "mapping": {
+          "document": "recommender-mvp/development-expansion-stage1-2026-12-01/inputs/2062430.mapping.json",
+          "sha256": "ead94ce467980208b8377c471cb1bf11735d8de05485bef293e8fac75005b425"
+        }
+      },
+      {
+        "appid": 4314560,
+        "features": {
+          "document": "recommender-mvp/development-expansion-stage1-2026-12-01/inputs/4314560.features.json",
+          "sha256": "76d7b78a41454ed87767440cf14b169ea89afbae927e0ab117963adf8733bfdd"
+        },
+        "mapping": {
+          "document": "recommender-mvp/development-expansion-stage1-2026-12-01/inputs/4314560.mapping.json",
+          "sha256": "2965dbd642905c2bc86948afbd22b0f2477de1bc4f5e78d6a4bed222f7b533a5"
+        }
+      },
+      {
+        "appid": 2607060,
+        "features": {
+          "document": "recommender-mvp/development-expansion-stage1-2026-12-01/inputs/2607060.features.json",
+          "sha256": "9f4e90989071349576d1ef29ad0cdf72f2015a09cc6e66730735b5b00697daad"
+        },
+        "mapping": {
+          "document": "recommender-mvp/development-expansion-stage1-2026-12-01/inputs/2607060.mapping.json",
+          "sha256": "48775b76dd7f7c887e45dc4f164b1a3115cd9dd17c7fe2493ff8c4ab2f94ccc3"
+        }
+      },
+      {
+        "appid": 4957110,
+        "features": {
+          "document": "recommender-mvp/development-expansion-stage1-2026-12-01/inputs/4957110.features.json",
+          "sha256": "bd13d65a1986819788dd8cd8d808bdcc0c3083d7fcb5506d4c79fe02c4319f1a"
+        },
+        "mapping": {
+          "document": "recommender-mvp/development-expansion-stage1-2026-12-01/inputs/4957110.mapping.json",
+          "sha256": "18050479cfa2d2d2115d338d7c78edc51cebc41a289c2a44bc6ad803aa953726"
+        }
+      },
+      {
+        "appid": 3444020,
+        "features": {
+          "document": "recommender-mvp/development-expansion-stage2-2026-12-01/inputs/3444020.features.json",
+          "sha256": "b31eef909c463c43647c6fa46445149ea593de25bb431a95875ee31a1d1b8cfe"
+        },
+        "mapping": {
+          "document": "recommender-mvp/development-expansion-stage2-2026-12-01/inputs/3444020.mapping.json",
+          "sha256": "8b4735b465a6fdae458b540d195b27f10885ce044e0f37a870a017544926a138"
+        }
+      },
+      {
+        "appid": 3103780,
+        "features": {
+          "document": "recommender-mvp/development-expansion-stage2-2026-12-01/inputs/3103780.features.json",
+          "sha256": "8add2ed691d7453b1fd8bf3b03780aa04d039c75d757c27aff9d7b089eea7d5b"
+        },
+        "mapping": {
+          "document": "recommender-mvp/development-expansion-stage2-2026-12-01/inputs/3103780.mapping.json",
+          "sha256": "5824db27a2b3a0c31074092e7c846fb28778dca81830b5bcf9f93e421add8e77"
+        }
+      },
+      {
+        "appid": 2074480,
+        "features": {
+          "document": "recommender-mvp/development-expansion-stage2-2026-12-01/inputs/2074480.features.json",
+          "sha256": "71672e7632b51520ce5d10b97c8bf7843c4777f924673f9b42a09b62b0246fe8"
+        },
+        "mapping": {
+          "document": "recommender-mvp/development-expansion-stage2-2026-12-01/inputs/2074480.mapping.json",
+          "sha256": "fd147b766c0754d97223328ffcc032495974d05350eeafc159a9e56cadcf5ad2"
+        }
+      },
+      {
+        "appid": 3832490,
+        "features": {
+          "document": "recommender-mvp/development-expansion-stage2-2026-12-01/inputs/3832490.features.json",
+          "sha256": "b73b8dabc81844703541b7aaa6d1bd848ba5160c9235d8572ec9d515417aa066"
+        },
+        "mapping": {
+          "document": "recommender-mvp/development-expansion-stage2-2026-12-01/inputs/3832490.mapping.json",
+          "sha256": "34bf84926ea3070b42c942bb75ad34b56d42a10f5db5e50210a2b0a28939fd94"
+        }
+      },
+      {
+        "appid": 2849680,
+        "features": {
+          "document": "recommender-mvp/development-expansion-stage2-2026-12-01/inputs/2849680.features.json",
+          "sha256": "1c8cbdc1f639a8db2829d93494f1d00f9e945a9077ad31205895a38fa625abb3"
+        },
+        "mapping": {
+          "document": "recommender-mvp/development-expansion-stage2-2026-12-01/inputs/2849680.mapping.json",
+          "sha256": "c2227a6c81d44735bf81605527f4b0f42d8f4491f7cfd973b16d467ffe06fdfb"
+        }
+      },
+      {
+        "appid": 337320,
+        "features": {
+          "document": "recommender-mvp/development-expansion-stage3-2026-12-02/inputs/337320.features.json",
+          "sha256": "77180052d52192aac9abfa89bb875bbb74c7a0235b92148d935056366c9784a7"
+        },
+        "mapping": {
+          "document": "recommender-mvp/development-expansion-stage3-2026-12-02/inputs/337320.mapping.json",
+          "sha256": "fcd5016fdca45bd767096296c3f9fb8096ed181cab5a0557383db11d79674444"
+        }
+      },
+      {
+        "appid": 1970030,
+        "features": {
+          "document": "recommender-mvp/development-expansion-stage3-2026-12-02/inputs/1970030.features.json",
+          "sha256": "ed59b88732b0d971edffb2b364484cda5b4e6ed4c3cf325ae6f5224f069e664e"
+        },
+        "mapping": {
+          "document": "recommender-mvp/development-expansion-stage3-2026-12-02/inputs/1970030.mapping.json",
+          "sha256": "b23207e034f136708754078d9d9297aa5f551b845e9c36b3a06927eace0c1bae"
+        }
+      },
+      {
+        "appid": 2097230,
+        "features": {
+          "document": "recommender-mvp/development-expansion-stage3-2026-12-02/inputs/2097230.features.json",
+          "sha256": "e3649801c3b4908b82e5350ef1aff8799025deaee9d83a5499f1a0e6ec5aa472"
+        },
+        "mapping": {
+          "document": "recommender-mvp/development-expansion-stage3-2026-12-02/inputs/2097230.mapping.json",
+          "sha256": "6a9ba5de9c006e11d107abc19b0717aba4e80032c6aa76fd0ea6ddd65a7fce8a"
+        }
+      },
+      {
+        "appid": 3383040,
+        "features": {
+          "document": "recommender-mvp/development-expansion-stage3-2026-12-02/inputs/3383040.features.json",
+          "sha256": "375944ea14d61b89a5a56ef40d63b6ee92dcb761855bcd7963a74b203f38ef10"
+        },
+        "mapping": {
+          "document": "recommender-mvp/development-expansion-stage3-2026-12-02/inputs/3383040.mapping.json",
+          "sha256": "876815c5985d78a226f4b821587a2d4f2df4660e9cc3ffcab13e66a3fc22510e"
+        }
+      },
+      {
+        "appid": 4914600,
+        "features": {
+          "document": "recommender-mvp/development-expansion-stage3-2026-12-02/inputs/4914600.features.json",
+          "sha256": "a4b861f564546b0f703d80829c1c2446c76ee32454d68c0286f9d2ed6e38682f"
+        },
+        "mapping": {
+          "document": "recommender-mvp/development-expansion-stage3-2026-12-02/inputs/4914600.mapping.json",
+          "sha256": "2297dc5f47dfedfdbae7a8d8eb3f7663478210eb71c7ecfda451b6ee6a0ac5f4"
+        }
+      },
+      {
+        "appid": 615120,
+        "features": {
+          "document": "recommender-mvp/development-expansion-stage3-2026-12-02/inputs/615120.features.json",
+          "sha256": "a391e092ef97cc597acf6a92eb818ce1641c1c9fad6a393e6711a93fa318195c"
+        },
+        "mapping": {
+          "document": "recommender-mvp/development-expansion-stage3-2026-12-02/inputs/615120.mapping.json",
+          "sha256": "16fc4ee8df9b59e161767d107f6a2ff6cded7cbd90235fac982c4ab8895391ea"
+        }
+      },
+      {
+        "appid": 1125240,
+        "features": {
+          "document": "recommender-mvp/development-expansion-stage3-2026-12-02/inputs/1125240.features.json",
+          "sha256": "a8d249e35bd1e84f86f2b5ec259cbe828e78957abcec73b087adf8cf3f80cfb3"
+        },
+        "mapping": {
+          "document": "recommender-mvp/development-expansion-stage3-2026-12-02/inputs/1125240.mapping.json",
+          "sha256": "bf19186f79934f20b97b577ea2bf8a4d11d36ea5f09b638583e0bcab03bd39ff"
+        }
+      }
+    ]
+  },
+  "appids": [
+    250900,
+    1942280,
+    881100,
+    247080,
+    2379780,
+    646570,
+    590380,
+    262060,
+    266510,
+    1868140,
+    588650,
+    692890,
+    1102190,
+    2726450,
+    2062430,
+    4314560,
+    2607060,
+    4957110,
+    3444020,
+    3103780,
+    2074480,
+    3832490,
+    2849680,
+    337320,
+    1970030,
+    2097230,
+    3383040,
+    4914600,
+    615120,
+    1125240
+  ],
+  "fingerprints": {
+    "catalog": "f542e9a6c2b4a76712c462f17de4d623dbd7df216d24429c716e2f62d50fda6c",
+    "features": "87d12f27f9bc419b0819e84cf084cdbbd7c6f5b53af7b95d35dbc3880ba1f870",
+    "groups": "75cdc90c6c4193136a29811c7a782670b906ef66bd08a4a6a5f8b7958a0cd65b",
+    "group_schema": "activity-groups/isolated/1",
+    "question_registry": "020b4cd01129c81e31fec941f65031fefd43db12ea0f46c738f24100da29b6b9",
+    "web_input": "691bfb75ed4622e09038b068030409d36b5b7e80372c731e7b6e928aa6e0fa3f"
+  }
+}

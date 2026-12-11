@@ -1,0 +1,14 @@
+.steam-profile-help { margin: 12px 0 16px; }
+.steam-profile-help .steam-profile-help-toggle { color: var(--green); }
+.steam-profile-help .steam-profile-help-toggle[aria-expanded='true'] { background: var(--soft); }
+.steam-profile-help-panel { margin-top: 12px; padding: 18px; border: 1px solid var(--line); border-radius: 12px; background: var(--soft); }
+.steam-profile-help-panel[hidden] { display: none; }
+.steam-profile-help-panel h3 { margin: 0 0 12px; font-size: 1.0625rem; }
+.steam-profile-help-panel ol { padding-left: 24px; margin: 0 0 14px; font-size: 1rem; }
+.steam-profile-help-panel li { margin: 8px 0; }
+.steam-profile-help-note { color: var(--green); font-size: 1rem; font-weight: 650; }
+.steam-profile-help figure { margin: 16px 0 0; }
+.steam-profile-help figure a { display: block; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: #fff; cursor: zoom-in; }
+.steam-profile-help img { display: block; width: 100%; height: auto; }
+.steam-profile-help figcaption { margin-top: 8px; color: var(--muted); font-size: .9375rem; }
+@media (max-width: 480px) { .steam-profile-help-panel { padding: 14px; } }

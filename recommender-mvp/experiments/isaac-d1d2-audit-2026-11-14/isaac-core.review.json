@@ -1,0 +1,83 @@
+{
+  "schema_version": "scoped-existing-game-feature-review/1",
+  "reviewed_on": "2026-11-14",
+  "appid": 250900,
+  "dataset_role": "existing_development_game_review",
+  "default_feature_file_modified": false,
+  "scope": "출시기 Rebirth v1.0으로 표시된 PC 단독 Normal, 기본 캐릭터 Isaac의 일반 이동·눈물 전투와 일반 일시정지 메뉴. DLC·모드·특수 공격/시간 변경 효과 및 현재 설치판 동일성은 포함하지 않음.",
+  "method": "공식 제품 소개, 출시일의 플레이어 조작 기록, PC로 표기된 실제 플레이 영상의 시간 위치별 프레임을 대조. 에이전트가 게임을 직접 실행하거나 키를 눌러 시험한 것은 아님.",
+  "sources": [
+    {
+      "id": "official_store",
+      "kind": "official_product_description",
+      "url": "https://store.steampowered.com/app/250900/?l=english",
+      "locator": "About This Game",
+      "supports": "Rebirth 제품과 액션 슈터·던전 활동의 정체성",
+      "limits": "키 배치, 정지 중 명령, 아이템별 시간 규칙은 제품 소개만으로 확인하지 않음"
+    },
+    {
+      "id": "launch_controls",
+      "kind": "firsthand_player_controls_record",
+      "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=336806525",
+      "title": "Rebirth Controls",
+      "author": "Skud",
+      "published_on": "2014-11-04",
+      "locator": "Controls: Walk / Shoot / Pause",
+      "short_anchors": ["Walk Up: W", "Shoot Up: Up", "Pause: P"],
+      "supports": "기본 키보드의 이동 WASD, 발사 방향키, 일시정지 입력을 명시한 출시일 조작 기록",
+      "limits": "공식 매뉴얼이 아니며 현재 페이지에는 호환성 경고가 있음. 출시기 기본값 설명으로만 사용하고 최신판·사용자 재설정·패드 배치로 일반화하지 않음"
+    },
+    {
+      "id": "launch_play",
+      "kind": "firsthand_gameplay_video_frame_observation",
+      "url": "https://www.youtube.com/watch?v=uV-w-Zf-mc8",
+      "title": "The Binding of Isaac: Rebirth - Gameplay Walkthrough Part 1 - Isaac First Run (PC)",
+      "upload_date_from_extractor": "2014-11-05",
+      "version_visible": "v1.0 at 00:30; Rebirth title; Normal and Isaac at 05:30",
+      "device_evidence": "PC는 업로더 제목의 표기. 화면에는 패드 안내가 보임. 정확한 OS·패드 모델·물리 입력 로그는 미확인. 키보드 직접 실험 자료가 아님.",
+      "method": "공개 영상의 선두 바이트 범위만 임시 수집해 480p 실제 프레임을 디코딩. 아래 시간 구간을 1초 간격 및 전후 프레임으로 관찰. 전체 런의 모든 프레임을 검수한 것이 아님.",
+      "supports": "이동·발사 분리, 실시간 전투·이동, 일반 메뉴 정지·재개 및 관찰한 아이템방 국면",
+      "limits": "프레임 샘플은 입력 키의 누름/해제를 직접 기록하지 않으며 모든 메뉴·아이템·모드의 부재 주장을 증명하지 않음"
+    }
+  ],
+  "observations": [
+    {"time": "00:30 / 05:30", "fact": "Rebirth v1.0 제목과 Normal의 Isaac 선택이 보인다.", "status": "confirmed", "source": "launch_play"},
+    {"time": "05:40–06:24", "fact": "시작 방에서 위치·방향을 바꾸면서 눈물이 서로 다른 방향으로 발사된다. 바닥 안내도 이동과 공격을 구분한다.", "status": "confirmed", "source": "launch_play"},
+    {"time": "05:47–05:52", "fact": "일반 일시정지 메뉴 진입 뒤 05:49–05:51의 같은 배경 투사체/충돌 흔적 위치가 유지되고, 05:52에는 이동·발사가 재개된다.", "status": "confirmed", "source": "launch_play"},
+    {"time": "05:55–05:56", "fact": "추가 메뉴 정지와 재개 장면이 보인다. 표시된 메뉴 항목은 옵션·재개·종료이며 전술 명령 목록은 보이지 않는다.", "status": "confirmed", "source": "launch_play"},
+    {"time": "06:28–07:30", "fact": "일반 방에서 캐릭터·적·투사체가 같은 실행 국면에 움직이고 충돌·피격/제거가 이어진다.", "status": "confirmed", "source": "launch_play"},
+    {"time": "08:00–09:00", "fact": "방 사이 이동과 아이템방 진입·접촉을 거쳐 캐릭터 외형이 바뀐 상태의 일반 이동이 보인다.", "status": "confirmed", "source": "launch_play"}
+  ],
+  "unknowns": [
+    "키보드·패드의 물리 입력 재현, 재설정·마우스 조작·자동화 옵션 및 모든 특수 공격",
+    "아이템 접촉 애니메이션의 정확한 프레임 정지 길이와 모든 보상/선택 화면의 규칙",
+    "일반 메뉴 외에 정지 중 행동을 예약할 수 있는 모든 기능의 존재·부재",
+    "DLC·모드·특수 시간 효과·다른 캐릭터와 현행 설치판의 동일성"
+  ],
+  "facts": {
+    "D1": {
+      "description": "Rebirth 기본 PC 단독 Normal의 Isaac은 이동과 공격 방향 입력을 분리하여 캐릭터 이동과 기본 눈물 발사를 직접 조작한다. 기본 키보드 배치는 이동 WASD, 공격 방향키로 기록되어 있다. 반복 투사체 발사는 각 탄마다 별도 클릭을 해야 한다는 뜻이 아니다.",
+      "status": "confirmed",
+      "scope": "출시기 Rebirth v1.0 / PC 단독 Normal / Isaac의 기본 이동·눈물 공격. 기본 키보드 배치는 기록 대조, 동작 영상은 패드 안내 표시.",
+      "note": "기본 채널의 문서·실제 화면 대조에 한정. 에이전트의 직접 입력 실험이 아니다. 특수 아이템의 자동 공격·차지·조준, 재설정·마우스·DLC·모드·현행 설치판은 미검수이며 자동화가 전혀 없다고 주장하지 않는다.",
+      "evidence_ref": "isaac_pc_D1_review_20261114"
+    },
+    "D2": {
+      "description": "검수한 Rebirth PC 단독 Normal의 일반 방 이동·탐색과 전투는 실시간으로 실행된다. 일반 일시정지 메뉴에서는 보이는 월드 투사체 위치가 유지되고 재개 뒤 실행이 이어진다. 관찰한 아이템방에서는 필드 이동·접촉으로 아이템에 접근하며 이를 턴제 선택 국면으로 분류하지 않는다.",
+      "status": "confirmed",
+      "scope": "출시기 Rebirth v1.0 / PC 단독 Normal / 일반 방 이동·전투, 관찰한 아이템방과 일반 메뉴 정지·재개. 특수 시간 효과·모드 제외.",
+      "note": "일반 메뉴 정지를 전술 명령 예약 기능으로 세지 않는다. 모든 메뉴에서 명령 예약이 불가능하다는 전역 부재 주장은 미확인. 아이템 접촉 애니메이션의 세부 정지 프레임과 모든 선택 화면은 미측정이며, 항상 시간이 흐른다는 주장도 하지 않는다.",
+      "evidence_ref": "isaac_pc_D2_review_20261114"
+    }
+  },
+  "evidence_support": {
+    "D1": {"source_ids": ["official_store", "launch_controls", "launch_play"], "observation_times": ["05:40–06:24"], "decision": "핵심 조작 채널과 범위를 구체화하고 설명 근거를 실제 화면과 대조하여 해당 범위 confirmed. 미검수 자동화 전체를 설명에 포함하지 않음."},
+    "D2": {"source_ids": ["launch_controls", "launch_play"], "observation_times": ["05:47–05:56", "06:28–07:30", "08:00–09:00"], "decision": "기본 실시간 실행과 관찰한 메뉴/아이템 국면을 확인. 선택적 모드·전역 명령 예약 부재를 핵심 주장으로 요구하지 않고 제외 범위로 명시."}
+  },
+  "classification": [
+    "기존 partial은 당시 근거의 구체성이 부족했다는 점에서 타당했다.",
+    "기본 범위와 모든 예외를 한 상태로 섞으면 과도한 partial이 생길 수 있다.",
+    "추가 근거와 명시한 좁은 범위에서는 D1·D2 confirmed를 평가할 수 있다. 기존 파일의 값을 근거 없이 일괄 승격하지 않는다.",
+    "다른 confirmed 기록의 일관성 문제는 감사 보고서에 별도로 남기며 이번 두 값의 승격 근거로 사용하지 않는다."
+  ]
+}

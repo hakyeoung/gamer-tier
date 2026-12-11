@@ -1,0 +1,100 @@
+{
+  "schema_version": "reviewed-feature-set/1",
+  "version": 2,
+  "recorded_on": "2026-11-16",
+  "base": {
+    "document": "questions/roguelike_10games_features_v010.json",
+    "sha256": "afef4294a672cb88708796243e02a347bc7f708af1e12379a2a01f2aa639eca4"
+  },
+  "reviews": [
+    {
+      "appid": 250900,
+      "dimensions": [
+        "D1",
+        "D2"
+      ],
+      "packet": {
+        "document": "recommender-mvp/experiments/isaac-d1d2-audit-2026-11-14/features.reviewed.runtime.json",
+        "sha256": "e10092ec2eef883e42cf3b786b26bbf3c6dd98a1a34e5b225543a6e72de2f137"
+      },
+      "review": {
+        "document": "recommender-mvp/experiments/isaac-d1d2-audit-2026-11-14/isaac-core.review.json",
+        "sha256": "9ea496752bfe9aca31f669dfc5d8172351f909870263a5dde71074acf80b76ae"
+      }
+    },
+    {
+      "appid": 881100,
+      "dimensions": [
+        "D1",
+        "D2"
+      ],
+      "packet": {
+        "document": "recommender-mvp/experiments/noita-d1d2-audit-2026-11-14/features.reviewed.runtime.json",
+        "sha256": "9cbb5d2034cd036dc97306552ecb304a50e23f5d87814846600b76cb53882100"
+      },
+      "review": {
+        "document": "recommender-mvp/experiments/noita-d1d2-audit-2026-11-14/noita-core.review.json",
+        "sha256": "464c8cfd9906712713595b220d4cab45ebec4a5b83666ec3693efe4c8ddae2a7"
+      }
+    },
+    {
+      "appid": 2379780,
+      "dimensions": [
+        "D2"
+      ],
+      "packet": {
+        "document": "recommender-mvp/reviewed-features/pilot-v2/2379780.features.json",
+        "sha256": "d7982d4e33830503c80d2a18bc97a2c67aca04793ed434f096e3303c31c29b59"
+      },
+      "review": {
+        "document": "recommender-mvp/reviewed-features/pilot-v2/2379780.review.json",
+        "sha256": "a75edbddcbdf26c2d39a5f65e8f5e597f3b08f2022d132dcf9c4db4456765465"
+      }
+    },
+    {
+      "appid": 646570,
+      "dimensions": [
+        "D2",
+        "D3"
+      ],
+      "packet": {
+        "document": "recommender-mvp/reviewed-features/pilot-v2/646570.features.json",
+        "sha256": "99529b1d81b0420974efb32ae2523d995dcde21145b4aa9af26480135be584d0"
+      },
+      "review": {
+        "document": "recommender-mvp/reviewed-features/pilot-v2/646570.review.json",
+        "sha256": "0a43bc7b35253d292401d71ce2de4df9690b4ce0f39ff94e4432f65e62079062"
+      }
+    },
+    {
+      "appid": 266510,
+      "dimensions": [
+        "D2"
+      ],
+      "packet": {
+        "document": "recommender-mvp/reviewed-features/pilot-v2/266510.features.json",
+        "sha256": "9869ef10c9384d05bad0179e9fcade4b69c9b42dd0bee06042948befa85200cf"
+      },
+      "review": {
+        "document": "recommender-mvp/reviewed-features/pilot-v2/266510.review.json",
+        "sha256": "544a1388510c11c6d66a7abd8953a51e897782b40dd7b4c60d0b110801337db2"
+      }
+    },
+    {
+      "appid": 1868140,
+      "dimensions": [
+        "D2"
+      ],
+      "packet": {
+        "document": "recommender-mvp/reviewed-features/pilot-v2/1868140.features.json",
+        "sha256": "e1c492c7f5ccf5da562c13d60f859a1f0d12a9a4fc40d139d08054e9d8b760af"
+      },
+      "review": {
+        "document": "recommender-mvp/reviewed-features/pilot-v2/1868140.review.json",
+        "sha256": "57933a035b066dd295d24158ecd90aa782b3fd8743b0f3054f02e2bee2c331c9"
+      }
+    }
+  ],
+  "purpose": "existing_development_ten_pilot_objective_completion",
+  "holdout_overlap": "not_checked"
+}

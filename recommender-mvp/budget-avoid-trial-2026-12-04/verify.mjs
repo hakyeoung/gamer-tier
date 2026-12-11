@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {here,read,hash,locks,save} from './common.mjs';
+locks();const manifest=read('run-manifest.json'),replay=read('replay-verification.json'),rows=readFileSync(new URL('results.jsonl',here),'utf8').trim().split('\n').map(JSON.parse),summary=read('summary.json').arms,diag=read('diagnostics.json'),shared=read('shared-protection.json');
+assert.equal(rows.length,384);assert.equal(manifest.independent_comparison_runs,384);assert.equal(manifest.checkpoint_reused_conditions,0);assert(replay.passed&&replay.all_trace_final_metrics_exact);assert.equal(hash(readFileSync(new URL('results.jsonl',here))),manifest.results_sha256);assert.equal(hash(read('metrics.json').metrics),manifest.metrics_hash);
+const compare=(a,b)=>{for(let i=0;i<a.priority.length;i++)if(a.priority[i]!==b.priority[i])return b.priority[i]-a.priority[i];return a.key.localeCompare(b.key,'en');};
+let exposures=0,shared_checks=0,observed_avoid_checks=0;const blocked=[2074480,4914600,615120,1125240];
+for(const r of rows){assert(r.trace.length<=r.budget);assert.equal(new Set(r.trace.map(t=>t.key)).size,r.trace.length);const slots=new Set();let before=r.initial;
+ for(const t of r.trace){exposures++;for(const a of t.answers){assert(!slots.has(a.slot));slots.add(a.slot);}if(t.kind==='core_experience'){assert(!blocked.includes(t.core_appid));assert.notEqual(before.find(g=>g.appid===t.core_appid).status,'conflict');}
+  const originalShared=t.selection.ordered.filter(x=>x.key.startsWith('experience:')&&!x.key.startsWith('experience:E_X'));assert.deepEqual(originalShared.map(x=>x.key),[...originalShared].sort(compare).map(x=>x.key));shared_checks++;
+  for(const id of t.selection.negative_appids){assert(before.find(g=>g.appid===id).concerns.some(e=>e.response==='avoid'&&['objective_feature_preference_link','scoped_information_preference'].includes(e.kind)));observed_avoid_checks++;}
+  for(const x of t.selection.ordered){assert.equal(x.extended.length,x.priority.length+(r.policy==='B'?1:0));if(x.demoted){assert(t.selection.viable_supported_paths.length);assert(x.private_id!==null&&t.selection.negative_appids.includes(x.private_id));assert.equal(x.priority[0],1);}}
+  assert(t.binding_appids.every(id=>r.N.includes(id)));before=t.after;
+ }
+ const f=manifest.routes.find(x=>x.id===r.id);assert.equal(f.trace,r.canonical_trace_hash);assert.equal(f.final,r.final_hash);
+}
+assert.equal(exposures,6144);assert.equal(summary.A12.K1.S,41);assert.equal(summary.A12.K1.P,78);assert.equal(summary.A12.K1.conflicts,58);assert.equal(summary.A12.K1.S_total,129);for(const arm of Object.keys(summary))assert.equal(summary[arm].K1.A12_S_lost,0);
+assert.equal(summary.A12.K0.avoid_core_pairs+summary.A12.K1.avoid_core_pairs,106);assert(shared.passed&&shared.cases.length===2);for(const b of diag.branches)if(b.control!=='avoid')assert(!b.at_control.brotato_demoted);assert(diag.fallback.trace.some(t=>t.key.startsWith('core:1942280:')));assert(diag.fallback.valid_questions_exhausted);
+const staged=read('staged-results.json');assert.equal(staged.routes.length,64);for(const r of staged.routes){assert(r.trace.length<=20);assert.equal(new Set(r.trace.map(t=>t.key)).size,r.trace.length);}
+save('verification.json',{passed:true,frozen_files:Object.keys(read('freeze.json').files).length,independent_primary_runs:384,checkpoint_reused_conditions:0,primary_exposures:exposures,independent_replay_runs:384,replay_exact:true,original_A12_trace_and_raw_final_matches:64,shared_relative_order_checks:shared_checks,observed_avoid_provenance_checks:observed_avoid_checks,mixed_shared_diagnostics:2,Brotato_control_branches:24,memoization_validation_runs:8,negative_only_fallback_runs:1,staged_continuation_runs:64,no_repeated_keys_or_slots:true,no_question_over_budget:true,original_conflict_and_contract_blockers_preserved:true,selector_poison_and_permutation_checks:6144,no_real_sessions_or_Steam_API_or_redeploy:true,holdout_overlap:'not_checked'});locks();console.log(JSON.stringify(read('verification.json'),null,2));

@@ -1,0 +1,36 @@
+{
+  "document_type": "development_question_mapping_review",
+  "schema_version": "development-mapping-review/1",
+  "appid": 692890,
+  "feature_sha256": "3bda38ed5928206978a307c1e532023b5bfdaf671676214278591aec7fd5f243",
+  "bank_sha256": "30acbedc905f50cac89a0f23591cf12cc00535d006303dceac6a3ab916652253",
+  "reviews": [
+    {
+      "id": "reuse_Q02_a",
+      "target": {
+        "kind": "bank_facet",
+        "question_id": "Q02",
+        "facet_id": "Q02_a"
+      },
+      "disposition": "reuse_same_scope",
+      "semantic_text": "실시간으로 판단하고 반응하는 플레이",
+      "scope": "기본 PC 솔로 정규 런 / 활성 전투·레벨 이동",
+      "reason": "검수 초안 D2가 직접 확인한 활성 시간 구조를 같은 의미의 질문에 연결한다.",
+      "reviewer": {
+        "id": "codex",
+        "reference": "user-request:2026-11-23:isolated-13-game-comparison"
+      },
+      "meaning_match": "same",
+      "scope_match": "same",
+      "basis": "documented_mechanic",
+      "claims": [
+        {
+          "dimension": "D2",
+          "evidence_ref": "rq_D2",
+          "excerpt": "정규 런의 교전과 레벨 이동은 실시간이다. 적이 움직이고 탄을 쏘는 동안 이동·점프·조준·사격을 동시에 조절한다.",
+          "scope": "기본 PC 솔로 정규 런 / 활성 전투·레벨 이동"
+        }
+      ]
+    }
+  ]
+}

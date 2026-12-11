@@ -1,0 +1,35 @@
+{
+  "document_type": "development_question_mapping_review",
+  "schema_version": "development-mapping-review/1",
+  "appid": 337320,
+  "feature_sha256": "77180052d52192aac9abfa89bb875bbb74c7a0235b92148d935056366c9784a7",
+  "bank_sha256": "30acbedc905f50cac89a0f23591cf12cc00535d006303dceac6a3ab916652253",
+  "reviews": [
+    {
+      "id": "time_gap",
+      "target": {
+        "kind": "unexpressed_experience",
+        "experience_id": "study.time_337320/1"
+      },
+      "disposition": "not_expressible",
+      "semantic_text": "전투 중 직접 타격한다.",
+      "scope": "Beneath 지하 전투",
+      "reason": "이 국면의 시간·조작 제약을 공유 질문으로 판단할 근거가 부족하다.",
+      "reviewer": {
+        "id": "codex",
+        "reference": "user-request:2026-12-02:development-thirty"
+      },
+      "meaning_match": "different",
+      "scope_match": "different",
+      "basis": "documented_mechanic",
+      "claims": [
+        {
+          "dimension": "D2",
+          "evidence_ref": "stage3_337320_D2",
+          "scope": "Beneath 지하 전투",
+          "excerpt": "전투 중 직접 타격한다."
+        }
+      ]
+    }
+  ]
+}

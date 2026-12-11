@@ -1,0 +1,699 @@
+{
+  "document_type": "development_feature_packet",
+  "schema_version": "development-feature-packet/1",
+  "feature_definition_version": "0.10",
+  "dataset_role": "development_only",
+  "games": [
+    {
+      "appid": 1102190,
+      "name": "Monster Train",
+      "edition_scope": "기본판 PC 솔로 표준 런. 기본 클랜과 무료 업데이트의 공통 전투 구조, 변이 규칙 미적용. Steam PC 원작 기본판 계열. 2020 정식판과 Wild Mutations·Friends & Foes 정식 공지를 기준으로 대조. 실행 빌드 번호는 미측정.",
+      "dimensions": {
+        "D1": {
+          "description": "플레이어는 손에서 유닛·주문 카드를 직접 선택한다. 유닛을 놓을 층과 그 층의 앞뒤 위치, 주문의 대상 또는 적용 층을 고른다. 턴을 마치면 각 층 유닛의 공격은 자동 처리된다.",
+          "status": "confirmed",
+          "scope": "기본 PC 솔로 표준 런 / 전투 카드 입력·자동 해결",
+          "note": "앞뒤 배치는 mt_D1, 자동 해결은 mt_D2. 대상 지정이 필요한 카드의 범위에 한정.",
+          "evidence_ref": "mt_D1"
+        },
+        "D2": {
+          "description": "전투는 턴제로, 플레이어가 손의 카드로 배치·주문을 선택한 뒤 턴 종료를 누르면 양쪽 유닛들의 교전이 처리된다. 살아남은 일반 적은 위층으로 이동하고 다음 선택 국면이 온다.",
+          "status": "confirmed",
+          "scope": "기본 PC 솔로 표준 런 / 전투의 선택과 해결",
+          "note": "개별 공격·Relentless의 모든 순서는 미검수. Hell Rush의 경쟁 시간 제한은 범위 밖.",
+          "evidence_ref": "mt_D2"
+        },
+        "D3": {
+          "description": "유닛 카드로 세 방어 층의 용량과 앞뒤 순서를 고려해 방어선을 만들고, 남은 적이 Pyre로 접근하면 주문으로 그 층의 전투를 보조한다. Dripfall 같은 위치 주문은 이동 가능한 적을 아래층으로 내려 위층 위협에 대응하며 Dazed도 별도로 적용한다. 전투 사이에는 갈림길에서 카드·유물·강화에 접근할 경로를 고른다.",
+          "status": "confirmed",
+          "scope": "기본 PC 솔로 표준 런 / 다층 배치·적 위치 개입·전투 사이 경로",
+          "note": "직접 배치 mt_D1·mt_capacity, 이동과 Dazed mt_D3·mt_positions, 경로 mt_floor·mt_D4.",
+          "evidence_ref": "mt_D3"
+        },
+        "D4": {
+          "legacy_v09": {
+            "description": "런 안에서 유닛·카드·유물을 얻고, 전투 사이에 카드를 제거·강화·복제할 수 있다. 특정 유물/주문 및 같은 층 배치 사례에 효과 상호작용이 있다.",
+            "status": "partial",
+            "scope": "기본 PC 솔로 표준 런 / 덱 구성 및 전투 효과의 연계",
+            "note": "전반의 처리 순서·같은 효과의 범용 중첩 및 별도 카드 결합 절차는 미확인.",
+            "evidence_ref": "mt_D4"
+          },
+          "growth_operations": [
+            {
+              "id": "mt_acquire",
+              "targets": [
+                "card",
+                "relic"
+              ],
+              "action": "acquire",
+              "phases": [
+                "in_run",
+                "between_regions"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "새 유닛·주문이 덱에 추가되어 이후 전투에서 내는 선택지가 달라진다.",
+                  "evidence_refs": [
+                    "mt_D4",
+                    "mt_floor"
+                  ],
+                  "limits": []
+                }
+              ],
+              "status": "confirmed",
+              "value": "런 경로·보상에서 유닛·주문 카드와 패시브 유물을 얻을 수 있다.",
+              "evidence_refs": [
+                "mt_D4",
+                "mt_floor",
+                "mt_mode_rules"
+              ],
+              "limits": []
+            },
+            {
+              "id": "mt_copy",
+              "targets": [
+                "card",
+                "deck"
+              ],
+              "action": "acquire",
+              "phases": [
+                "in_run",
+                "between_regions"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "강화된 카드를 복제한 원작 사례에서 복제본에도 강화가 남는다.",
+                  "evidence_refs": [
+                    "mt_purge"
+                  ],
+                  "limits": []
+                }
+              ],
+              "status": "confirmed",
+              "value": "복제 지점에서 일부 카드를 복제한다.",
+              "evidence_refs": [
+                "mt_D4",
+                "mt_purge"
+              ],
+              "limits": []
+            },
+            {
+              "id": "mt_upgrade",
+              "targets": [
+                "card",
+                "hero"
+              ],
+              "action": "upgrade",
+              "phases": [
+                "in_run",
+                "between_regions"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "available_actions_change",
+                  "status": "confirmed",
+                  "value": "특정 유닛의 Endless 강화로 같은 유닛을 다시 소환할 수 있는 사례가 있다.",
+                  "evidence_refs": [
+                    "mt_combo"
+                  ],
+                  "limits": []
+                }
+              ],
+              "status": "confirmed",
+              "value": "같은 카드에 강화를 붙이거나 챔피언의 능력을 강화할 수 있다.",
+              "evidence_refs": [
+                "mt_D4",
+                "mt_upgrade_copy",
+                "mt_combo"
+              ],
+              "limits": []
+            },
+            {
+              "id": "mt_remove",
+              "targets": [
+                "card",
+                "deck"
+              ],
+              "action": "remove_refine",
+              "phases": [
+                "in_run",
+                "between_regions"
+              ],
+              "unit_id": "run",
+              "results": [
+                {
+                  "type": "composition_change",
+                  "status": "confirmed",
+                  "value": "제거된 카드는 이후 덱 구성에서 빠진다.",
+                  "evidence_refs": [
+                    "mt_purge"
+                  ],
+                  "limits": []
+                }
+              ],
+              "status": "confirmed",
+              "value": "일부 분기 지점에서 보유 카드를 덱에서 제거한다.",
+              "evidence_refs": [
+                "mt_purge"
+              ],
+              "limits": []
+            }
+          ],
+          "unresolved_actions": [
+            {
+              "action": "replace",
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "카드 제거와 신규 획득은 확인했다. 한 연산에서 기존 카드를 다른 카드로 교체하는 기본판 규칙은 미확인.",
+                "표준 런의 변환형 이벤트에서 대상 카드와 결과 카드의 동시 변경을 관찰."
+              ]
+            }
+          ],
+          "configuration_context": [
+            {
+              "status": "confirmed",
+              "value": "전투 사이에 새 카드를 추가하고 제거·강화·복제를 선택해 이번 런의 덱을 바꾼다.",
+              "evidence_refs": [
+                "mt_D4",
+                "mt_purge"
+              ],
+              "limits": []
+            },
+            {
+              "status": "confirmed",
+              "value": "선택한 덱은 이후 전투에 내는 유닛·주문을 바꿔, 어느 층에 방어선을 놓고 어떤 효과를 적용할 수 있는지 좌우한다.",
+              "evidence_refs": [
+                "mt_D4",
+                "mt_floor",
+                "mt_D1"
+              ],
+              "limits": []
+            },
+            {
+              "status": "confirmed",
+              "value": "층의 용량 안에서 유닛이 여러 개 공존할 수 있다.",
+              "evidence_refs": [
+                "mt_capacity"
+              ],
+              "limits": []
+            },
+            {
+              "status": "confirmed",
+              "value": "Advanced Prototype의 Train Steward 공격·체력 변경은 유물 효과 적용의 예다. Rally는 해당 층에서 유닛 카드를 플레이할 때의 발동 예다.",
+              "evidence_refs": [
+                "mt_interaction"
+              ],
+              "limits": []
+            },
+            {
+              "status": "confirmed",
+              "value": "원작 사례에서는 특정 임프의 방어력 부여, 재소환 강화, 희생 주문이 한 덱에서 작동했다.",
+              "evidence_refs": [
+                "mt_combo"
+              ],
+              "limits": [
+                "예시 덱의 효과 연계."
+              ]
+            },
+            {
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "같은 효과의 덮어쓰기·최대 중첩 및 별도 조합 절차의 적용 범위는 미확인.",
+                "기본판에서 카드 강화·복제·전투 발동·강제 이동을 각각 추적."
+              ]
+            }
+          ]
+        },
+        "D5": {
+          "legacy_v09": {
+            "description": "한 런은 여러 링의 전투와 중간 경로 선택을 포함한다. Pyre 파괴는 런 패배이며 새로운 도전의 클랜 기반 시작 덱과 계정의 카드 해금은 별개다.",
+            "status": "partial",
+            "scope": "기본 PC 솔로 표준 런 / 전투·런·클랜 진행",
+            "note": "패배·포기의 세부 XP 정산과 Covenant 단계별 조건은 미확인.",
+            "evidence_ref": "mt_D5"
+          },
+          "challenge_units": [
+            {
+              "id": "run",
+              "kind": "run",
+              "parent_unit_id": null,
+              "status": "confirmed",
+              "value": "표준 런은 클랜·시작 덱을 고른 뒤 열차 경로와 전투를 이어 최종 보스에 도전한다.",
+              "evidence_refs": [
+                "mt_D4",
+                "mt_D5"
+              ],
+              "limits": []
+            },
+            {
+              "id": "battle",
+              "kind": "battle",
+              "parent_unit_id": "run",
+              "status": "confirmed",
+              "value": "개별 링의 전투는 런 안의 단위로, 위층 Pyre를 보호하며 적 웨이브를 처리한다.",
+              "evidence_refs": [
+                "mt_D2",
+                "mt_floor",
+                "mt_D6A"
+              ],
+              "limits": []
+            }
+          ],
+          "reset_events": [
+            {
+              "id": "mt_defeat",
+              "trigger": "failure",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "confirmed",
+                "value": "Pyre가 파괴되면 현재 런이 끝나며, 새 런은 이전 런에서 변경한 덱 대신 클랜 기반 시작 덱으로 출발한다.",
+                "evidence_refs": [
+                  "mt_D5",
+                  "mt_progress",
+                  "mt_restart"
+                ],
+                "limits": [
+                  "해당 런의 전투·덱 진행. 개별 자원 정산은 별도."
+                ]
+              },
+              "retained_state": {
+                "status": "partial",
+                "value": "이미 얻은 클랜 카드 접근권은 이후 런 선택에 쓰인다.",
+                "evidence_refs": [
+                  "mt_progress"
+                ],
+                "limits": [
+                  "패배한 시도의 신규 XP·마스터리 지급 기준은 미검수.",
+                  "같은 클랜으로 패배 후 XP·해금과 새 덱을 비교."
+                ]
+              }
+            },
+            {
+              "id": "mt_restart_run",
+              "trigger": "new_attempt",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "confirmed",
+                "value": "정지 메뉴 런 재시작 시 랜덤으로 설정한 클랜 슬롯은 다시 추첨된다.",
+                "evidence_refs": [
+                  "mt_restart"
+                ],
+                "limits": [
+                  "주·보조 클랜 랜덤 선택 사례."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "정지 메뉴 재시작에서 당해 런 XP와 방금 달성한 해금 반영 여부는 미확인.",
+                  "표준 런의 재시작과 메뉴 포기, Pyre 파괴를 나누어 확인."
+                ]
+              }
+            },
+            {
+              "id": "mt_abandonment",
+              "trigger": "abandonment",
+              "unit_id": "run",
+              "lost_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "수동 포기 시 런 내 자원 손실·종료 절차의 정확한 동작은 미확인.",
+                  "재시작 버튼과 포기 버튼의 동작을 나누어 관찰."
+                ]
+              },
+              "retained_state": {
+                "status": "unknown",
+                "value": null,
+                "evidence_refs": [],
+                "limits": [
+                  "수동 포기할 때 계정 XP·마스터리 정산은 미확인.",
+                  "Pyre 파괴와 수동 포기의 종료 요약을 비교."
+                ]
+              }
+            }
+          ],
+          "persistent_state": [
+            {
+              "id": "mt_clan_cards",
+              "kind": "content_access",
+              "from_unit_id": "run",
+              "to_unit_id": "run",
+              "state": {
+                "status": "confirmed",
+                "value": "클랜 레벨로 해금된 카드는 그 클랜을 사용하는 후속 런에도 접근할 수 있다.",
+                "evidence_refs": [
+                  "mt_progress",
+                  "mt_D5"
+                ],
+                "limits": []
+              },
+              "condition": {
+                "status": "confirmed",
+                "value": "해당 클랜의 레벨을 올려 카드를 해금한다.",
+                "evidence_refs": [
+                  "mt_progress"
+                ],
+                "limits": []
+              }
+            }
+          ],
+          "progression": [
+            {
+              "id": "mt_clan_growth",
+              "kind": "content_unlock",
+              "unit_id": "run",
+              "targets": [
+                "card"
+              ],
+              "condition": {
+                "status": "confirmed",
+                "value": "해당 클랜을 진행해 해금 레벨에 도달한다.",
+                "evidence_refs": [
+                  "mt_progress"
+                ],
+                "limits": []
+              },
+              "effect": {
+                "status": "confirmed",
+                "value": "해당 클랜의 카드 접근 범위가 넓어진다.",
+                "evidence_refs": [
+                  "mt_progress"
+                ],
+                "limits": []
+              }
+            },
+            {
+              "id": "mt_covenant_unlock",
+              "kind": "difficulty_unlock",
+              "unit_id": "run",
+              "targets": [
+                "difficulty"
+              ],
+              "condition": {
+                "status": "partial",
+                "value": "표준 런의 Covenant 진행으로 상위 난도 단계에 접근한다.",
+                "evidence_refs": [
+                  "mt_progress",
+                  "mt_mode_rules"
+                ],
+                "limits": [
+                  "Covenant별 구체적 승리 조건과 해금 시점은 미검수.",
+                  "표준 난도 승리 직후 다음 Covenant 선택 가능 여부를 확인."
+                ]
+              },
+              "effect": {
+                "status": "confirmed",
+                "value": "Covenant는 여러 단계의 난도를 제공한다.",
+                "evidence_refs": [
+                  "mt_progress",
+                  "mt_mode_rules"
+                ],
+                "limits": []
+              }
+            }
+          ],
+          "unresolved": [
+            {
+              "status": "unknown",
+              "value": null,
+              "evidence_refs": [],
+              "limits": [
+                "패배·포기 시 XP·카드 마스터리의 정산 차이 및 자동 저장 경계는 미확인.",
+                "DLC·변이 없이 동일한 조건으로 종료 유형별 비교."
+              ]
+            }
+          ]
+        },
+        "D6A": {
+          "description": "전투 중 적 웨이브 카운터와 층별 전투 미리보기가 제공된다. 런 시작 시 3·6번째 링의 보스를 미리 볼 수 있다.",
+          "status": "partial",
+          "scope": "기본 PC 솔로 표준 런 / 전투 전 정보와 런 시작 보스 정보",
+          "note": "전투 미리보기는 mt_mode_rules·mt_D2 출처도 대조. 예상 피해와 모든 적 발동·대상 정보의 표시 경계는 미확인.",
+          "evidence_ref": "mt_D6A"
+        },
+        "D6B": {
+          "description": "전투 결과와 화면의 예측을 대조하면서 적 효과의 발동과 카드 연계 결과를 학습한 사례가 있다.",
+          "status": "partial",
+          "scope": "기본 PC 솔로 표준 런 / 발동 원인 및 카드·유닛 연계 학습",
+          "note": "직접 플레이 기사 mt_D6B·mt_combo 사례. 현 PC 빌드에 표시되는 툴팁·대상·발동 순서와 관찰로만 알 수 있는 조건은 미확인.",
+          "evidence_ref": "mt_D6B"
+        }
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "id": "mt_D1",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "본문의 deploy minions / which row / in front of or behind 단락",
+      "excerpt": "플레이어가 손의 유닛 카드로 열차 층과 앞뒤 위치를 선택하고, 카드 선택을 통해 전투에 개입한다.",
+      "url": "https://www.pcgamer.com/monster-train-is-a-deckbuilder-that-tries-to-do-it-all-and-actually-pulls-it-off/",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "기존 조사 출처 재확인 · PC Gamer 원작 직접 플레이 · 턴 종료 후의 자동 해결은 mt_D2에 별도 기록."
+      ]
+    },
+    {
+      "id": "mt_D2",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "SGM 36쪽 Monster Train > When enemies enter... 단락 및 End Turn 화면",
+      "excerpt": "턴마다 유닛 배치·주문 시전 단계를 거친 뒤 End Turn으로 같은 층의 전투를 해결한다. 살아남은 보통 적은 위층으로 간다.",
+      "url": "https://cdnc.heyzine.com/files/uploaded/v2/70987432926d41f8398f587d3ec8e261e41f6934.pdf",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "SGM 원작 직접 플레이 및 기사 스크린샷 · 본문이 시간 순서를 설명하고 정지 화면은 버튼과 배치 상태만 뒷받침한다. 보스별 처리와 상세 발동 순서는 별도."
+      ]
+    },
+    {
+      "id": "mt_D3",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Wild Mutations 전체 패치 > Clanless Gameplay Changes > Iron Dropcage / Dripfall 항목",
+      "excerpt": "Dripfall과 적 층 이동, 이동할 수 없는 바닥층에서도 유지되는 유물 발동의 사례를 구분한다.",
+      "url": "https://store.steampowered.com/news/posts/?appids=1102190&enddate=1602708373&feed=steam_community_announcements",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "개발사 Steam 패치 노트 · 일부 적에게 쓰이는 기존 위치 대응 사례. 모든 클랜·카드에 일반화하지 않음. mt_positions와 대조."
+      ]
+    },
+    {
+      "id": "mt_positions",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Wild Mutations > Melting Remnant Gameplay Changes > Dripfall",
+      "excerpt": "Dripfall은 Dazed를 적용하는 주문이다. 다른 공식 노트의 아래층 이동 조건과 함께 읽으면 적을 아래층으로 보내고, 위치·행동 위협에 개입할 수 있다.",
+      "url": "https://store.steampowered.com/news/posts/?appids=1102190&enddate=1598377452&feed=steam_community_announcements",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "개발사 Steam 패치 노트 + PC Gamer 배치 사례 대조 · Dazed와 층 이동은 각각의 효과로 취급. 대상과 이동 면역에 예외 가능."
+      ]
+    },
+    {
+      "id": "mt_floor",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "본문의 four levels / Combo wombo 및 전투 사이 분기 설명",
+      "excerpt": "3개 방어 층에 유닛을 놓아 위로 올라가는 적을 막고 맨 위 Pyre를 보호한다. 런 경로는 덱 구성 기회를 바꾼다.",
+      "url": "https://www.pcgamer.com/monster-train-review/",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "PC Gamer 원작 직접 플레이 · 원작 기본 전투와 런의 직접 관찰. 실제 층 처리 순서는 mt_D2."
+      ]
+    },
+    {
+      "id": "mt_capacity",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "본문의 three chambers / room capacity 설명",
+      "excerpt": "각 층에 플레이한 유닛은 해당 층의 수용량을 차지하며 공존시킬 유닛 조합에 영향을 준다.",
+      "url": "https://www.pcgamer.com/best-card-game-2020-monster-train/",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "PC Gamer 원작 직접 플레이 · 아군 카드 배치 국면. 강제 이동에 따른 용량 초과 등의 예외는 미확인."
+      ]
+    },
+    {
+      "id": "mt_D4",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "About This Game > Visit powerful locations / Strategize to fit your playstyle",
+      "excerpt": "경로와 두 클랜을 고르며 런 중 유닛 획득·카드 강화·복제·패시브 보너스 획득을 선택한다.",
+      "url": "https://store.steampowered.com/app/1102190/Monster_Train/",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "공식 Steam · 실제 시설과 카드별 제한은 mt_purge·mt_upgrade_copy 사례에 한정."
+      ]
+    },
+    {
+      "id": "mt_purge",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Combo wombo 다음 분기 예시 > purge two cards / duplicated cards",
+      "excerpt": "전투 사이 분기에서 카드를 덱에서 제거할 수 있으며, 다른 분기에서는 강화한 카드를 복제할 수 있다.",
+      "url": "https://www.pcgamer.com/monster-train-review/",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "PC Gamer 원작 직접 플레이 + 개발사 패치 노트 대조 · 특정 경로 예. 제거 비용과 복제 불가 카드의 전체 조건은 미확인."
+      ]
+    },
+    {
+      "id": "mt_upgrade_copy",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Friends & Foes 계열 기록 > General Gameplay Changes / Merchants 및 Wild Mutations의 reward packs·unit banners",
+      "excerpt": "일부 카드·적용 대상에 업그레이드가 붙으며 단일 카드의 적용 결과가 달라질 수 있다.",
+      "url": "https://store.steampowered.com/news/posts/?appids=1102190&enddate=1602708373&feed=steam_community_announcements",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "개발사 Steam 패치 노트 · 상점 설명과 mt_purge의 강화 복제 관찰을 보강. paid DLC 합성은 제외."
+      ]
+    },
+    {
+      "id": "mt_interaction",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Wild Mutations > gameplay changes > Advanced Prototype / Iron Dropcage · Friends & Foes > Rally",
+      "excerpt": "Advanced Prototype은 Train Steward의 공격과 체력에 영향을 주고, Iron Dropcage는 Dripfall 등 위치 효과와 연동한다. Rally는 같은 층 유닛 카드 사용 시 발동한다.",
+      "url": "https://store.steampowered.com/news/posts/?appids=1102190&enddate=1602708373&feed=steam_community_announcements",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "개발사 Steam 패치 노트 + 원작 직접 플레이 대조 · 적용 대상·발동 각각의 사례. 동일 효과 전반의 중첩이나 발동 우선순위는 별도."
+      ]
+    },
+    {
+      "id": "mt_combo",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Combo wombo > Hellhorned run 예시",
+      "excerpt": "특정 임프의 배치 대상 방어력 부여, Endless를 통한 재소환, 희생 주문 및 챔피언 처치 능력의 조합을 관찰했다.",
+      "url": "https://www.pcgamer.com/monster-train-review/",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "PC Gamer 원작 직접 플레이 · 한 덱의 효과 상호작용과 활용 사례. 전체 카드의 합성 기능이나 튜토리얼 상태로 확대하지 않음."
+      ]
+    },
+    {
+      "id": "mt_D5",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "본문의 Pyre defeat / fewer fights rewards / clans and starter decks 단락",
+      "excerpt": "파이어가 파괴되면 도전에서 패배한다. 전투 사이 보상으로 덱을 바꾸고, 새 런은 클랜 기반 덱으로 출발한다.",
+      "url": "https://www.pcgamer.com/monster-train-is-a-deckbuilder-that-tries-to-do-it-all-and-actually-pulls-it-off/",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "기존 조사 출처 재확인 · PC Gamer 원작 직접 플레이 · 파이어 손실과 런 단위. 포기 시 계정 XP 정산은 확인하지 못함."
+      ]
+    },
+    {
+      "id": "mt_progress",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "About This Game > Strategize to fit your playstyle / No playthrough is ever the same",
+      "excerpt": "주·보조 클랜을 고르며 클랜 레벨에 따라 카드가 해금된다. Covenant 난도 단계가 있다.",
+      "url": "https://store.steampowered.com/app/1102190/Monster_Train/",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "공식 Steam · 저장되는 접근권. 세부 XP 또는 순차 해금 수치 미검수."
+      ]
+    },
+    {
+      "id": "mt_restart",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Friends & Foes / General Gameplay Changes > restart your run from the pause menu",
+      "excerpt": "정지 메뉴에서 런을 다시 시작할 수 있고, 무작위 주·보조 클랜 설정에서 다시 시작하면 다시 추첨된다.",
+      "url": "https://store.steampowered.com/news/posts/?appids=1102190&enddate=1602708373&feed=steam_community_announcements",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "개발사 Steam 패치 노트 · 랜덤 클랜 설정의 구체적 사례. 종료 메뉴 전반과 계정 정산은 별도."
+      ]
+    },
+    {
+      "id": "mt_D6A",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "2020-09-03 / Friends & Foes > 전투 적 웨이브 카운터와 시작 시 Ring 3 및 6 보스 미리보기",
+      "excerpt": "전투 중 적의 웨이브 수를 확인하고 출발 시 지정된 보스를 미리 볼 수 있다.",
+      "url": "https://store.steampowered.com/news/posts/?appids=1102190&enddate=1602873619&feed=steam_community_announcements",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "개발사 Steam 패치 노트 · 층별 전투 프리뷰 지원은 mt_mode_rules 및 mt_D2 출처도 대조."
+      ]
+    },
+    {
+      "id": "mt_D6B",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "SGM 36쪽 Monster Train > preview와 발동·공격 대상 가시성에 대한 문단",
+      "excerpt": "리뷰어는 전투 프리뷰가 있어도 적 효과의 발동이나 공격 대상이 어떻게 달라지는지 배우기 어려웠던 경험을 보고했다.",
+      "url": "https://cdnc.heyzine.com/files/uploaded/v2/70987432926d41f8398f587d3ec8e261e41f6934.pdf",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "SGM 원작 직접 플레이 및 PC Gamer 원작 사례 대조 · 리뷰어 경험. 현재 PC 빌드에서 모든 발동 정보가 숨겨져 있다는 증거는 아님."
+      ]
+    },
+    {
+      "id": "mt_mode_rules",
+      "kind": "external_mechanic",
+      "document": null,
+      "document_sha256": null,
+      "locator": "Wild Mutations > Major New Features / The Math Challenge / Expert Challenges",
+      "excerpt": "특정 변이는 층 전투 예측을 끌 수 있고 변이를 쓰면 XP·마스터리·Covenant 해금이 제한된다. Covenant 25 승리 시 Expert Challenges를 연다.",
+      "url": "https://store.steampowered.com/news/posts/?appids=1102190&enddate=1598377452&feed=steam_community_announcements",
+      "accessed_on": "2026-11-23",
+      "verification": "web_search_page_content",
+      "limits": [
+        "개발사 Steam 패치 노트 · 모드 예외와 구체적 해금 조건 참고. 표준 런 XP 지급량이나 모든 실패 시점은 별도."
+      ]
+    }
+  ]
+}

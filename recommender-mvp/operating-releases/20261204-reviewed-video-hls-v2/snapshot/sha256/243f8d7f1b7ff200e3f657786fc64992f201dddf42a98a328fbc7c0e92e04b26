@@ -1,0 +1,47 @@
+{
+  "schema_version": "information-experiences/1",
+  "experiences": [
+    {
+      "id": "combat.attack_cue/1", "question_id": "E_ATTACK_CUE", "legacy_facets": ["Q10_b"],
+      "bindings": [
+        { "appid": 247080, "scope": "다음 박자 공격 직전 적 모션 전조", "basis": "documented_cue",
+          "claims": [{ "dimension": "D6A", "excerpt": "적이 다음 박자에 공격할 전조가 **적 모션**으로 나타남" }],
+          "limits": ["패턴 학습 선호나 모든 적의 예고로 확대하지 않음"] }
+      ],
+      "deferred": [{ "appid": 266510, "reason": "화면 공격 신호는 기록됐지만 모션 전조인지 별도 UI 표시인지 구별되지 않음" }]
+    },
+    {
+      "id": "combat.pattern_prediction/1", "question_id": "E_PATTERN_PREDICTION", "legacy_facets": ["Q12_a"],
+      "bindings": [
+        { "appid": 247080, "scope": "박자 전투의 적별 이동·공격 박자와 접근·모션 패턴", "basis": "bounded_rule_inference",
+          "claims": [{ "dimension": "D6B", "excerpt": "관찰과 반복 경험으로 적별 패턴을 익혀야 하는 구조" }],
+          "limits": ["익힌 박자·행동 패턴으로 다음 행동을 가늠하는 제한적 연결", "예측 성공률·모든 적의 확정 행동·안내 부재는 미확인"] },
+        { "appid": 262060, "scope": "특정 위치에서 행동 선택이 하나로 정해지는 일부 적", "basis": "bounded_rule_inference",
+          "claims": [
+            { "dimension": "D6B", "excerpt": "적의 위치별 기술·행동 제약을 학습하고 행동을 유도할 수 있다" },
+            { "dimension": "D3", "excerpt": "일부 적은 특정 위치에서 행동이 하나로 정해질 수 있다" }
+          ],
+          "limits": ["조건 학습만이 아니라 단일 행동으로 정해지는 별도 근거와 함께 연결", "모든 적·상황의 다음 행동 예측을 뜻하지 않음"] }
+      ],
+      "deferred": [{ "appid": 646570, "reason": "일부 조건으로 현재 의도가 바뀜은 기록됐지만 이후 행동을 스스로 예측하는 관계까지 확인되지 않음" }]
+    },
+    {
+      "id": "combat.action_disclosure/1", "question_id": "E_ACTION_DISCLOSURE", "legacy_facets": ["Q10_a"],
+      "bindings": [
+        { "appid": 646570, "scope": "턴 전투에서 표시되는 적의 현재 행동 의도", "basis": "documented_intent",
+          "claims": [{ "dimension": "D6A", "excerpt": "적의 현재 행동 의도**가 표시됨" }],
+          "limits": ["특정 조건에서 의도가 바뀔 수 있으며 최종 결과 보장이 아님", "공격 위치·범위 표시로 확대하지 않음"] }
+      ],
+      "deferred": [{ "appid": 590380, "reason": "공격 위치·방향 예고는 확인되지만 그것만으로 다음 행동 내용 전체의 UI 공개를 일반화하지 않음" }]
+    },
+    {
+      "id": "combat.attack_location/1", "question_id": "E_ATTACK_LOCATION", "legacy_facets": ["Q10_a"],
+      "bindings": [
+        { "appid": 590380, "scope": "전술 전투에서 예고되는 선언된 공격 위치·방향", "basis": "documented_location",
+          "claims": [{ "dimension": "D6A", "excerpt": "적의 선언된 공격 위치·방향이 행동 전에 예고된다" }],
+          "limits": ["모든 환경 위험·임무 정보·모든 공격 범위의 공개를 뜻하지 않음", "다음 행동 내용 전체의 공개 선호로 확대하지 않음"] }
+      ],
+      "deferred": [{ "appid": 646570, "reason": "현재 행동 의도 표시는 기록됐지만 공간적 위험 위치·범위 표시의 근거는 없음" }]
+    }
+  ]
+}
